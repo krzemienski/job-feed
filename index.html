@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Scout Feed</title>
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--muted:#666;--line:#e3e3e3;--accent:#0b5fff;--warn:#a15c00}
+@media (prefers-color-scheme:dark){:root{--bg:#121212;--fg:#ececec;--muted:#9a9a9a;--line:#2c2c2c;--accent:#7aa7ff;--warn:#f0b35a}}
+body{margin:0;padding:16px;background:var(--bg);color:var(--fg);font:14px/1.45 system-ui,sans-serif}
+h1{font-size:20px;margin:0 0 4px} .meta,.sub{color:var(--muted);font-size:12px}
+input,label{margin:12px 8px 12px 0;font:inherit} input[type=search]{padding:6px 8px;width:min(320px,100%)}
+.wrap{overflow-x:auto} table{border-collapse:collapse;width:100%;min-width:720px}
+th,td{text-align:left;vertical-align:top;padding:8px;border-bottom:1px solid var(--line)}
+a{color:var(--accent)} .fit{font-weight:600} .why{max-width:420px} .flags{color:var(--warn);font-size:12px}
+tr[data-status=closed]{opacity:.5}
+</style></head><body>
+<h1>Job Scout Feed</h1>
+<div class="meta">0 open · 0 closed · run seed · generated 2026-12-02T07:54:29-05:00 · <a href="feed.json">feed.json</a></div>
+<input type="search" id="q" placeholder="Filter by company, title, lane…" aria-label="Filter">
+<label><input type="checkbox" id="closed"> show closed</label>
+<div class="wrap"><table><thead><tr><th>Fit</th><th>Role</th><th>Comp</th><th>Why it fits</th><th>Lane</th><th>Status</th></tr></thead>
+<tbody></tbody></table></div>
+<script>
+const q=document.getElementById('q'),c=document.getElementById('closed');
+function f(){const t=q.value.toLowerCase();for(const r of document.querySelectorAll('tbody tr')){
+r.hidden=(!c.checked&&r.dataset.status==='closed')||!r.textContent.toLowerCase().includes(t)}}
+q.oninput=c.onchange=f;f();
+</script></body></html>
