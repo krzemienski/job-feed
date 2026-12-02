@@ -1,0 +1,220 @@
+{
+ "run_id": "2026-12-02",
+ "generated_at": "2026-12-02T09:12:03-05:00",
+ "angles": [
+  {
+   "angle": "agent-tooling-evals",
+   "name": "Agent tooling and evals",
+   "sourced": 11,
+   "kept": 8,
+   "dropped": 3,
+   "dropped_by_reason": {
+    "application_deadline_passed": 3
+   }
+  },
+  {
+   "angle": "ai-x-media",
+   "name": "AI x media",
+   "sourced": 7,
+   "kept": 6,
+   "dropped": 1,
+   "dropped_by_reason": {
+    "fetch_error": 1
+   }
+  },
+  {
+   "angle": "applied-ai-fde",
+   "name": "Applied AI / forward-deployed",
+   "sourced": 16,
+   "kept": 14,
+   "dropped": 2,
+   "dropped_by_reason": {
+    "capped_or_excluded": 1,
+    "rule_no_ai_policy": 1
+   }
+  },
+  {
+   "angle": "fubo-network",
+   "name": "fuboTV peer and vendor network",
+   "sourced": 16,
+   "kept": 16,
+   "dropped": 0,
+   "dropped_by_reason": {}
+  },
+  {
+   "angle": "funding-90d",
+   "name": "Funding news, last 90 days",
+   "sourced": 12,
+   "kept": 10,
+   "dropped": 2,
+   "dropped_by_reason": {
+    "fetch_error": 2
+   }
+  },
+  {
+   "angle": "nyc-companies",
+   "name": "NYC AI and media companies",
+   "sourced": 10,
+   "kept": 4,
+   "dropped": 6,
+   "dropped_by_reason": {
+    "manager_no_handson": 2,
+    "core_model_training": 1,
+    "core_stack_rails": 1,
+    "rule_arbitration": 2
+   }
+  },
+  {
+   "angle": "vc-yc-boards",
+   "name": "VC portfolio boards and YC",
+   "sourced": 10,
+   "kept": 10,
+   "dropped": 0,
+   "dropped_by_reason": {}
+  },
+  {
+   "angle": "video-infra",
+   "name": "Video infrastructure",
+   "sourced": 9,
+   "kept": 4,
+   "dropped": 5,
+   "dropped_by_reason": {
+    "duplicate_in_run": 3,
+    "manager_no_handson": 2
+   }
+  }
+ ],
+ "totals": {
+  "sourced": 91,
+  "sent_to_verify": 78,
+  "new": 72,
+  "reverified": 0,
+  "closed": 0,
+  "failed_first_verification": 6,
+  "open_in_feed": 72,
+  "closed_in_feed": 0
+ },
+ "top_fail_reasons": [
+  {
+   "reason": "fetch_error",
+   "count": 3
+  },
+  {
+   "reason": "rule_arbitration",
+   "count": 2
+  },
+  {
+   "reason": "rule_no_ai_policy",
+   "count": 1
+  }
+ ],
+ "pre_verify_drops": [
+  {
+   "reason": "manager_no_handson",
+   "count": 4
+  },
+  {
+   "reason": "application_deadline_passed",
+   "count": 3
+  },
+  {
+   "reason": "duplicate_in_run",
+   "count": 3
+  },
+  {
+   "reason": "capped_or_excluded",
+   "count": 1
+  },
+  {
+   "reason": "core_model_training",
+   "count": 1
+  },
+  {
+   "reason": "core_stack_rails",
+   "count": 1
+  }
+ ],
+ "stale_rows_reverified": {
+  "eligible": 0,
+  "note": "first run: feed.json had no rows before this run, so no open rows were older than 3 days"
+ },
+ "angle_skip_rule": "no prior runs/*.json, so no angle was skipped",
+ "notes": [
+  "Firecrawl API returned 401 (invalid token) all run; rendered-page checks used plain curl plus local headless Chromium",
+  "Rows failing standing rules after verification (arbitration agreement, AI-drafted-application disqualification policy) were not published"
+ ],
+ "new_keys": [
+  "ashby|yaklabs|c607977d-820e-4be0-b0ac-9d09d04c677c",
+  "ashby|supabase|3b5d54ca-741b-45ac-bd3f-31605a0d3541",
+  "ashby|lyzr|4eebecc9-5d3c-4033-b0c3-bd0624abb272",
+  "ashby|sema4.ai|129e2f40-6923-439b-a125-87ae85531fa4",
+  "greenhouse|voyagertechnologiesinc|4509297009",
+  "ashby|resolveai|ed7c8fa4-1412-4de7-9249-83b39c355203",
+  "ashby|inngest|37d1d560-465b-40eb-8add-493894ab268d",
+  "ashby|clickup|b8ff5d05-8158-42bb-8d87-296848a0e99f",
+  "lever|qvest.us|d1c1a38b-05be-4922-bb3f-51582cc985e1",
+  "ashby|elevenlabs|6a530871-b6c6-4783-ac6b-69cc3b084192",
+  "ashby|david-ai|111cd71f-99c3-48ad-9cdc-73354f7ff0b9",
+  "ashby|david-ai|5d727f24-c97a-4344-9a7c-f2da5220f86e",
+  "yc|cloudglue|j9Xc587",
+  "yc|koyal|N7tedzJ",
+  "ashby|rula|5e096733-d677-41f2-ab52-1d215352fe46",
+  "ashby|forgd-ai|e961724b-82ee-4f86-a75c-ac534bfb82a4",
+  "ashby|tenexlabs|f27221d6-a9b7-47db-9d30-f90487eab01a",
+  "ashby|arthur-ai|71fdd6b2-93c5-47bd-91e5-e83084fb0d6a",
+  "greenhouse|stackblitz|4005254009",
+  "greenhouse|venncity|4733824005",
+  "ashby|taktile|5a16ec1c-d81d-44b2-8c24-19e832e49c38",
+  "greenhouse|pallet|5282402007",
+  "greenhouse|gradial|4471805009",
+  "ashby|ramp|09360e92-fc95-4ba6-9611-dfefd60b13ce",
+  "ashby|david-ai|57b91ae0-0fd8-42f2-b91f-5224ef3f177c",
+  "ashby|edison scientific|a19fe38e-8b14-4ee5-90bc-a133f3a1d4d7",
+  "greenhouse|savantbio|8162822",
+  "ashby|tribe-ai|674bb613-e240-40a9-a6f0-dc5443b00b11",
+  "workday|nba.wd108.myworkdayjobs.com/nba/nbacareers|JR001167",
+  "greenhouse|thetradedesk|5301298007",
+  "greenhouse|thetradedesk|5297281007",
+  "successfactors|careers.paramount.com|1389235900",
+  "successfactors|careers.paramount.com|1389662800",
+  "successfactors|careers.paramount.com|1450294100",
+  "successfactors|careers.paramount.com|1388434000",
+  "successfactors|careers.paramount.com|1384676800",
+  "successfactors|careers.paramount.com|1406780400",
+  "gem|samba|a0a1f3cc-9b2e-4440-b5c1-45ea050cf0b1",
+  "workday|directv.wd1.myworkdayjobs.com/directv/Careers|R260311",
+  "amazon|amazon.jobs|10478838",
+  "phenom|join.disneycareers.com|10165134",
+  "phenom|join.disneycareers.com|10162145",
+  "phenom|join.disneycareers.com|10163810",
+  "phenom|join.disneycareers.com|10164682",
+  "pinpoint|reactor-inc|572316",
+  "yc|paradev|Nd9luiP",
+  "ashby|nousresearch|1bbb2850-2e17-4868-bf07-ea15d75db402",
+  "ashby|town|8e5d8f50-6e3b-452c-8be3-020ee2c489c3",
+  "ashby|aiuc|12baf2c7-5ad3-406f-b875-f9d27691666c",
+  "ashby|aiuc|84ae5a63-7a10-45ae-940f-3733ffaefd49",
+  "ashby|aiuc|2816bb05-2a1f-4600-8780-deb152ac11ad",
+  "greenhouse|kalepa|6111232004",
+  "ashby|firecrawl|25092c0e-9a32-4191-af79-050738213704",
+  "pinpoint|reactor-inc|504106",
+  "greenhouse|mongodb|8366703",
+  "greenhouse|mongodb|8348102",
+  "ashby|reflectionai|8b97b583-3cc6-4834-ae2c-d5aecf22ed7d",
+  "ashby|parloa|73ec6a00-b521-475b-a58b-c55fa23dbd31",
+  "ashby|blooming-health|a3ef9ed6-bfe0-4974-b1a7-2462a0769d64",
+  "ashby|fieldguide|f4f0aea0-826d-451f-bd17-b04772e221cc",
+  "ashby|concurrence|b52018f9-e9e7-4da3-9148-caa43aded0f4",
+  "ashby|code-metal|108e4472-03d2-44dd-8d5c-78c075036b2d",
+  "ashby|antithesis|40832045-9804-41a9-a211-24bb5dddea68",
+  "ashby|bubble|32a3ade2-1e62-4ad9-9ab8-32036d6f7b6b",
+  "ashby|docker|370dbdf5-79f3-4885-beb4-dc3b16cfcd5b",
+  "ashby|docker|ed0ec3c2-aa74-4d81-97d9-f99e6b47d078",
+  "ashby|recall|7b02811e-bc91-4ef2-925d-f56a5acac13b",
+  "ashby|judgmentlabs|d6613cd7-9b73-4ebb-85be-d6aa0584f1ee",
+  "greenhouse|simplisafe|8239676",
+  "amazon-jobs|amazon.jobs|10597300",
+  "successfactors|careers.paramount.com|1449155600",
+  "successfactors|careers.paramount.com|1388774900"
+ ]
+}
