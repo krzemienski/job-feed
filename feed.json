@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T09:52:01-05:00",
- "run_id": "2026-12-02",
+ "generated_at": "2026-12-03T06:22:26-05:00",
+ "run_id": "2026-12-03",
  "rows": [
   {
    "key": "ashby|yaklabs|c607977d-820e-4be0-b0ac-9d09d04c677c",
@@ -3691,6 +3691,533 @@
     "checked_at": "2026-12-02T09:46:18-05:00"
    },
    "level_inferred": false
+  },
+  {
+   "key": "greenhouse|stabilityai|5057663101",
+   "company": "Stability AI",
+   "title": "Senior Backend Engineer, Platform & API",
+   "location": "United States (remote-first)",
+   "url": "https://job-boards.eu.greenhouse.io/stabilityai/jobs/5057663101",
+   "ats": "greenhouse",
+   "board": "stabilityai",
+   "job_id": "5057663101",
+   "comp": "$161,000 - $215,000 USD base",
+   "fit": 7,
+   "why_fit": "Senior backend/API platform role for a generative-media company on AWS Kubernetes with TypeScript/Go/Python, matching Nick's AWS-backed API and K8s work; gaps are the billing/credits/identity focus and no GPU-serving experience.",
+   "jd_evidence": [
+    [
+     "Our platform services currently run on a combination of AWS services in Kubernetes along with Cloudflare Workers, utilizing a mix of Typescript, Go, and Python.",
+     "inputs/master_cv.md:27"
+    ],
+    [
+     "Rebuild and evolve our API layer to be more reliable and to scale with demand, from how requests enter the API to how they reach our models on GPUs.",
+     "inputs/master_cv.md:79"
+    ],
+    [
+     "Some of that work was in a public API used by outside developers, authentication and identity, or billing or payments.",
+     "inputs/master_cv.md:73"
+    ]
+   ],
+   "red_flags": [
+    "Core of role is auth/billing/credits platform rather than media pipelines",
+    "Greenhouse questions ask US work authorization and sponsorship only; no arbitration/attestation seen",
+    "Greenhouse board exposes ai_opt_out_request_url (applications may be AI-screened)"
+   ],
+   "us_eligibility_basis": "structured: Greenhouse location.name 'United States', office 'Remote'; jd_text: salary range applies to candidates hired within the United States; application asks 'Are you legally authorized to work in the United States'",
+   "lane": "ai-x-media",
+   "status": "open",
+   "first_seen": "2026-12-03",
+   "last_verified": "2026-12-03T06:20:22-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-03T06:20:22-05:00"
+   }
+  },
+  {
+   "key": "greenhouse|stabilityai|5054495101",
+   "company": "Stability AI",
+   "title": "Senior Software Engineer, Audio",
+   "location": "United States (remote-first)",
+   "url": "https://job-boards.eu.greenhouse.io/stabilityai/jobs/5054495101",
+   "ats": "greenhouse",
+   "board": "stabilityai",
+   "job_id": "5054495101",
+   "comp": "$161,000 - $215,000 USD base (stated in the posting's pay text)",
+   "fit": 7,
+   "why_fit": "Backend for Stable Audio (generation/post-processing pipelines on EKS, FastAPI, Claude-Code-native team) lines up with Nick's pipeline reliability and Claude Code harness work; the gap is the 'built and shipped audio or music software' ask and Python/FastAPI rather than his Go/TS.",
+   "jd_evidence": [
+    [
+     "We build almost entirely with LLM coding tools like Claude Code.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Design and run long-running async workloads such as multi-stem generation, audio post-processing and analysis, with a focus on reliability and throughput.",
+     "inputs/master_cv.md:54"
+    ],
+    [
+     "Docker on Kubernetes (EKS with ArgoCD)",
+     "inputs/master_cv.md:47"
+    ]
+   ],
+   "red_flags": [
+    "JD asks for shipped audio/music software experience Nick lacks",
+    "Application has free-text questions: link to something audio-related built, and a music-tool frustration (not attestations)",
+    "Greenhouse board exposes ai_opt_out_request_url (applications may be AI-screened)"
+   ],
+   "us_eligibility_basis": "structured: Greenhouse location.name 'United States', office 'Remote'; application asks 'Are you legally authorized to work in the United States'",
+   "lane": "ai-x-media",
+   "status": "open",
+   "first_seen": "2026-12-03",
+   "last_verified": "2026-12-03T06:20:24-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-03T06:20:24-05:00"
+   }
+  },
+  {
+   "key": "ashby|Replicant|2808a97f-582c-408a-becd-c4c3825f451e",
+   "company": "Replicant",
+   "title": "Senior Software Engineer",
+   "location": "United States (Remote)",
+   "url": "https://jobs.ashbyhq.com/Replicant/2808a97f-582c-408a-becd-c4c3825f451e",
+   "ats": "ashby",
+   "board": "Replicant",
+   "job_id": "2808a97f-582c-408a-becd-c4c3825f451e",
+   "comp": "$130K-$190K + equity (US and Canada ranges, all levels)",
+   "fit": 7,
+   "why_fit": "Senior full-stack role on a voice-AI contact-center platform (ASR/TTS/LLM calls at scale) with on-call production ownership and TypeScript/Python on Kubernetes, which matches Nick's pipeline reliability and validation work; gaps are no speech-AI product experience and the GCP/React-heavy product-UI share.",
+   "jd_evidence": [
+    [
+     "5+ years of full-stack software engineering experience, ideally in SaaS, AI, or complex real-time systems",
+     "inputs/master_cv.md:10"
+    ],
+    [
+     "Our stack includes TypeScript, Node.js, React, and Python in Kubernetes on GCP.",
+     "inputs/master_cv.md:27"
+    ],
+    [
+     "Demonstrated experience designing and implementing quality testing for systems you’ve built, including automated, manual, and AI",
+     "inputs/master_cv.md:23"
+    ],
+    [
+     "Participate in regular on-call rotations, monitoring live production systems",
+     "inputs/master_cv.md:59"
+    ]
+   ],
+   "red_flags": [
+    "JD says travel required for company office events",
+    "Posting comp range is shared across US/Canada and all levels",
+    "Not obviously AI-media-native: contact-center voice AI",
+    "Posting first published 2026-08-05 (older than 60 days, still live on Ashby today)"
+   ],
+   "us_eligibility_basis": "structured: Ashby location 'United States', address country 'United States', workplaceType Remote, isRemote True, secondaryLocations Canada",
+   "lane": "ai-x-media",
+   "status": "open",
+   "first_seen": "2026-12-03",
+   "last_verified": "2026-12-03T06:20:26-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-03T06:20:26-05:00"
+   }
+  },
+  {
+   "key": "yc|manufact|Dh6PYP5-senior-infrastructure-engineer",
+   "company": "Manufact",
+   "title": "Senior Infrastructure Engineer",
+   "location": "San Francisco, CA",
+   "url": "https://www.ycombinator.com/companies/manufact/jobs/Dh6PYP5-senior-infrastructure-engineer",
+   "ats": "yc",
+   "board": "manufact",
+   "job_id": "Dh6PYP5-senior-infrastructure-engineer",
+   "comp": "$100K-$180K + 0.10%-0.70% equity",
+   "fit": 7,
+   "why_fit": "First infra owner for an MCP/agent dev-tools cloud: Kubernetes, multi-tenant containers and observability map to Nick's fuboTV K8s pipelines; gap: lower comp and SF relocation.",
+   "jd_evidence": [
+    [
+     "Experience standing up the observability stack that keeps a cloud healthy: logs, metrics, traces, dashboards, and alerting at scale.",
+     "inputs/master_cv.md:59"
+    ],
+    [
+     "Kubernetes or Terraform, and containerized multi-tenant systems.",
+     "inputs/master_cv.md:48"
+    ]
+   ],
+   "red_flags": [
+    "Comp band $100K-$180K is low for Nick",
+    "Must be in or relocate to San Francisco",
+    "Interview process includes a paid trial with the team (amount not stated)"
+   ],
+   "us_eligibility_basis": "structured: props.job.location 'San Francisco, CA, US', visa 'US citizen/visa only'",
+   "lane": "founding-agent-startups",
+   "status": "open",
+   "first_seen": "2026-12-03",
+   "last_verified": "2026-12-03T06:20:32-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-03T06:20:32-05:00"
+   }
+  },
+  {
+   "key": "yc|traceroot|xLdkDw5-founding-engineer",
+   "company": "TraceRoot",
+   "title": "Founding Engineer",
+   "location": "San Francisco, CA (in person 3+ days/week)",
+   "url": "https://www.ycombinator.com/companies/traceroot/jobs/xLdkDw5-founding-engineer",
+   "ats": "yc",
+   "board": "traceroot",
+   "job_id": "xLdkDw5-founding-engineer",
+   "comp": "$120K-$220K + 0.50%-2.00% equity",
+   "fit": 7,
+   "why_fit": "Founding engineer at an open-source agent observability/tracing platform; TypeScript stack and agent reliability work match Nick, gap is React-heavy full-stack scope and lower comp band.",
+   "jd_evidence": [
+    [
+     "Improve our AI agents’ performance, reliability, and edge-case handling",
+     "inputs/master_cv.md:41"
+    ],
+    [
+     "for our end-to-end platform to power millions of telemetry events",
+     "inputs/master_cv.md:59"
+    ],
+    [
+     "Strong full-stack experience with React, TypeScript, and Node.js",
+     "inputs/master_cv.md:27"
+    ]
+   ],
+   "red_flags": [
+    "In person with founders at least 3 days a week in SF",
+    "Comp band $120K-$220K is modest for a principal-level candidate",
+    "10-20% of time on user support"
+   ],
+   "us_eligibility_basis": "structured: props.job.location 'San Francisco, CA, US', visa 'Will sponsor'",
+   "lane": "founding-agent-startups",
+   "status": "open",
+   "first_seen": "2026-12-03",
+   "last_verified": "2026-12-03T06:20:35-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-03T06:20:35-05:00"
+   }
+  },
+  {
+   "key": "greenhouse|wurljobs|4731769006",
+   "company": "Wurl (AppLovin)",
+   "title": "Senior Software Engineer, Ad Platform",
+   "location": "Remote - United States",
+   "url": "https://job-boards.greenhouse.io/wurljobs/jobs/4731769006",
+   "ats": "greenhouse",
+   "board": "wurljobs",
+   "job_id": "4731769006",
+   "comp": "$160,000-$242,000 base (other states); $188,000-$282,000 CA/NY/WA",
+   "fit": 7,
+   "why_fit": "Go/AWS/Kubernetes real-time services for a FAST/CTV platform and 'good judgment with AI coding agents' match Nick's fuboTV K8s/AWS pipeline work and agentic practice; gap: OpenRTB/VAST ad-bidding domain is not in the fact base and the core is ad tech, not video pipelines.",
+   "jd_evidence": [
+    [
+     "Hands-on experience operating services on AWS and Kubernetes.",
+     "inputs/master_cv.md:48"
+    ],
+    [
+     "5+ years of professional experience building high-scale production systems, with deep experience in Go.",
+     "inputs/master_cv.md:10"
+    ],
+    [
+     "Good judgment with AI coding agents.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Lead the design and delivery of features for our real-time bidding platform that connects our supply and demand partners with contextual signals.",
+     "inputs/master_cv.md:46"
+    ]
+   ],
+   "red_flags": [
+    "application asks consent to interview recording via BrightHire (unusual consent box; recorded not dropped)",
+    "core domain is real-time ad bidding (OpenRTB/VAST), not video infrastructure"
+   ],
+   "us_eligibility_basis": "structured: Greenhouse location.name 'Remote - United States', office 'Remote - United States'",
+   "lane": "fubo-network",
+   "status": "open",
+   "first_seen": "2026-12-03",
+   "last_verified": "2026-12-03T06:20:36-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-03T06:20:36-05:00"
+   }
+  },
+  {
+   "key": "ashby|st-labs|830e7210-dfd1-4601-a1ad-b583db2a116e",
+   "company": "Standard Template Labs (STLabs)",
+   "title": "Team Lead, Software Engineer",
+   "location": "New York, NY",
+   "url": "https://jobs.ashbyhq.com/st-labs/830e7210-dfd1-4601-a1ad-b583db2a116e",
+   "ats": "ashby",
+   "board": "st-labs",
+   "job_id": "830e7210-dfd1-4601-a1ad-b583db2a116e",
+   "comp": "$160,000-$230,000 (JD states estimated yearly salary range)",
+   "fit": 7,
+   "why_fit": "Hands-on tech lead over a small team for an AI-first platform in NYC, matching Nick's lead-while-coding history (fuboTV leads, 10-engineer team) and 12+ years; gap: the JD names no stack and the product is enterprise service management, not video.",
+   "jd_evidence": [
+    [
+     "8+ years building production software.",
+     "inputs/master_cv.md:10"
+    ],
+    [
+     "Previous experience leading or mentoring engineers.",
+     "inputs/master_cv.md:64"
+    ],
+    [
+     "Strong background in distributed systems and cloud-native architecture.",
+     "inputs/master_cv.md:47"
+    ],
+    [
+     "Spend the majority of your time designing and building production software.",
+     "inputs/master_cv.md:46"
+    ]
+   ],
+   "red_flags": [
+    "onsite 5 days/week in Midtown Manhattan",
+    "salary range stated only as 'estimated yearly salary' in text, no structured comp",
+    "AI service-management product, off the video/streaming angle"
+   ],
+   "us_eligibility_basis": "structured: Ashby location 'NYC, NY', address country 'United States', workplaceType OnSite, isRemote False",
+   "lane": "fubo-network",
+   "status": "open",
+   "first_seen": "2026-12-03",
+   "last_verified": "2026-12-03T06:20:38-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-03T06:20:38-05:00"
+   }
+  },
+  {
+   "key": "greenhouse|baselayer|5494878008",
+   "company": "Baselayer",
+   "title": "Forward Deployed Engineer",
+   "location": "San Francisco, California (4 days/week in office)",
+   "url": "https://job-boards.greenhouse.io/baselayer/jobs/5494878008",
+   "ats": "greenhouse",
+   "board": "baselayer",
+   "job_id": "5494878008",
+   "comp": "$160,000 - $230,000 + Equity",
+   "fit": 8,
+   "why_fit": "Agent-facing FDE building MCP server, verification APIs and partner integrations in TypeScript/Python, matching Nick's agent tooling and verification work; gap is SF in-office and no fintech/identity background.",
+   "jd_evidence": [
+    [
+     "Hands-on with the modern agent stack: MCP, LLM tool-calling, agent frameworks",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Can take a demo from idea to working in days, and an integration to production in weeks",
+     "inputs/master_cv.md:39"
+    ],
+    [
+     "5+ years shipping production software; strong TypeScript and/or Python",
+     "inputs/master_cv.md:27"
+    ]
+   ],
+   "red_flags": [
+    "onsite SF 4 days/week, no relocation stated",
+    "title has no level; level from '5+ years shipping production software' line",
+    "Greenhouse board exposes ai_opt_out_request_url (applications may be AI-screened)"
+   ],
+   "us_eligibility_basis": "structured: Greenhouse location.name 'San Francisco, California' (in-office, 4 days/week); application asks US work authorization",
+   "lane": "funding-90d",
+   "status": "open",
+   "first_seen": "2026-12-03",
+   "last_verified": "2026-12-03T06:20:41-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-03T06:20:41-05:00"
+   },
+   "level_inferred": true
+  },
+  {
+   "key": "ashby|Kastle|a65585b2-6a98-4c5c-8557-b7e0c3a4679e",
+   "company": "Kastle",
+   "title": "Staff Engineer",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/Kastle/a65585b2-6a98-4c5c-8557-b7e0c3a4679e",
+   "ats": "ashby",
+   "board": "Kastle",
+   "job_id": "a65585b2-6a98-4c5c-8557-b7e0c3a4679e",
+   "comp": "$250K - $320K + equity",
+   "fit": 7,
+   "why_fit": "Staff-level owner of real-time AI voice agent backend (Python, Kubernetes, distributed systems, reliability), which maps to Nick's streaming-pipeline reliability and agent work; gap is SF on-site and fintech domain, not agent verification tooling.",
+   "jd_evidence": [
+    [
+     "Architect and own core systems that power real-time AI voice and compliance workflows",
+     "inputs/master_cv.md:46"
+    ],
+    [
+     "Deploy, operate, scale, resilient systems using Kubernetes and distributed sub-systems",
+     "inputs/master_cv.md:48"
+    ],
+    [
+     "Deep understanding of distributed systems, reliability, and fault tolerance.",
+     "inputs/master_cv.md:12"
+    ]
+   ],
+   "red_flags": [
+    "SF on-site, no remote or relocation stated",
+    "Posting first published 2025-09-09 (older than 60 days, still live on Ashby today)"
+   ],
+   "us_eligibility_basis": "structured: Ashby location 'San Francisco', address country 'United States', workplaceType OnSite, isRemote False",
+   "lane": "funding-90d",
+   "status": "open",
+   "first_seen": "2026-12-03",
+   "last_verified": "2026-12-03T06:20:42-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-03T06:20:42-05:00"
+   }
+  },
+  {
+   "key": "ashby|armadin|f3be2b09-77d6-42c8-b126-f5cfe6aa0811",
+   "company": "Armadin",
+   "title": "Member of Technical Staff - Agent",
+   "location": "Palo Alto, CA (in-person)",
+   "url": "https://jobs.ashbyhq.com/armadin/f3be2b09-77d6-42c8-b126-f5cfe6aa0811",
+   "ats": "ashby",
+   "board": "armadin",
+   "job_id": "f3be2b09-77d6-42c8-b126-f5cfe6aa0811",
+   "comp": "not stated",
+   "fit": 8,
+   "why_fit": "Builds the agentic platform (orchestration, tool use, planning loops, memory) plus evaluation and observability for non-deterministic agents, which is Nick's harness and verification core; gap is Palo Alto in-person and security domain.",
+   "jd_evidence": [
+    [
+     "Build the Agentic Platform: Design the orchestration, tool use, planning loops, and memory that let agents reason autonomously over complex data",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Own the LLM Stack & Evals: Build evaluation and observability systems with domain experts so agent behavior is measurable, safe, and always improving.",
+     "inputs/master_cv.md:23"
+    ],
+    [
+     "Deep expertise in backend and distributed systems, with experience running high-stakes production environments.",
+     "inputs/master_cv.md:12"
+    ]
+   ],
+   "red_flags": [
+    "title has no level; level_inferred from scope lines ('Deep expertise in backend and distributed systems, with experience running high-stakes production environments', 'own it from design to operational health') with no years stated",
+    "Palo Alto in-person only, no remote or relocation stated"
+   ],
+   "us_eligibility_basis": "structured: Ashby location 'Palo Alto', address country 'United States', workplaceType OnSite, isRemote False",
+   "lane": "funding-90d",
+   "status": "open",
+   "first_seen": "2026-12-03",
+   "last_verified": "2026-12-03T06:20:45-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-03T06:20:45-05:00"
+   },
+   "level_inferred": true
+  },
+  {
+   "key": "ashby|Rox-Data-Corp|54b69df7-e82e-45f1-a854-08dd5594d2cf",
+   "company": "Rox",
+   "title": "Foundations Engineer (Agents, SF In Office)",
+   "location": "San Francisco, CA (in office)",
+   "url": "https://jobs.ashbyhq.com/Rox-Data-Corp/54b69df7-e82e-45f1-a854-08dd5594d2cf",
+   "ats": "ashby",
+   "board": "Rox-Data-Corp",
+   "job_id": "54b69df7-e82e-45f1-a854-08dd5594d2cf",
+   "comp": "not stated; benefits listed",
+   "fit": 7,
+   "why_fit": "Agents-team engineer designing multi-step agent workflows and the evaluation loop in Python/AWS with an operations-reliability bent; gap is sales-agent domain, SF in-office and an LLM-training flavour.",
+   "jd_evidence": [
+    [
+     "designing multi-step workflows, applying cutting-edge LLM research in production, and driving the experimentation and evaluation loop for AI-powered features",
+     "inputs/master_cv.md:25"
+    ],
+    [
+     "5+ years of work experience; having built and scaled platform systems is a plus",
+     "inputs/master_cv.md:10"
+    ],
+    [
+     "Be obsessed about operations and strive to ensure that there is minimal to no downtime or impact to the customer",
+     "inputs/master_cv.md:59"
+    ]
+   ],
+   "red_flags": [
+    "title has no level; level_inferred from '5+ years of work experience' line",
+    "SF in-office; relocation required",
+    "JD mentions training and evaluating models (training is not Nick's focus)",
+    "Posting first published 2025-09-26 (older than 60 days, still live on Ashby today)"
+   ],
+   "us_eligibility_basis": "structured: Ashby location 'San Francisco', address country 'United States', workplaceType OnSite, isRemote False",
+   "lane": "funding-90d",
+   "status": "open",
+   "first_seen": "2026-12-03",
+   "last_verified": "2026-12-03T06:20:47-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-03T06:20:47-05:00"
+   },
+   "level_inferred": true
+  },
+  {
+   "key": "ashby|phonic|f52c5568-a7e0-4d1b-9962-56399c2e8bac",
+   "company": "Phonic",
+   "title": "Member of Technical Staff, Platform Engineer",
+   "location": "San Francisco (in person five days a week)",
+   "url": "https://jobs.ashbyhq.com/phonic/f52c5568-a7e0-4d1b-9962-56399c2e8bac",
+   "ats": "ashby",
+   "board": "phonic",
+   "job_id": "f52c5568-a7e0-4d1b-9962-56399c2e8bac",
+   "comp": "not stated",
+   "fit": 7,
+   "why_fit": "Owns infra, deployment pipelines, observability and reliability for a real-time voice AI platform on Kubernetes/AWS-style stacks, which fits Nick's streaming-pipeline operations; gap is SF five-days in-person and Terraform/GPU-serving emphasis.",
+   "jd_evidence": [
+    [
+     "Own reliability and performance at scale - define SLOs, instrument monitoring, and lead incident response when things go wrong",
+     "inputs/master_cv.md:59"
+    ],
+    [
+     "Strong experience with cloud infrastructure - GCP, AWS, or Azure - and containerized deployments (Docker, Kubernetes)",
+     "inputs/master_cv.md:48"
+    ],
+    [
+     "You'll own the infrastructure, tooling, and deployment systems that make that possible",
+     "inputs/master_cv.md:54"
+    ]
+   ],
+   "red_flags": [
+    "title has no level; level_inferred from owner/lead scope lines ('You'll own the infrastructure, tooling, and deployment systems', 'lead incident response') with no years stated",
+    "SF in-person five days a week, no relocation stated",
+    "Posting first published 2026-06-23 (older than 60 days, still live on Ashby today)"
+   ],
+   "us_eligibility_basis": "structured: Ashby location 'San Francisco', address country 'United States', workplaceType OnSite, isRemote False",
+   "lane": "funding-90d",
+   "status": "open",
+   "first_seen": "2026-12-03",
+   "last_verified": "2026-12-03T06:20:50-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-03T06:20:50-05:00"
+   },
+   "level_inferred": true
   }
  ]
 }

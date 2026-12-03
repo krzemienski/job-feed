@@ -1,0 +1,131 @@
+{
+ "run_id": "2026-12-03",
+ "generated_at": "2026-12-03T06:22:26-05:00",
+ "angles": [
+  {
+   "angle": "fubo-network",
+   "name": "fuboTV peer, vendor and customer network",
+   "sourced": 2,
+   "sent_to_verify": 2,
+   "kept": 2,
+   "dropped": 0,
+   "dropped_by_reason": {}
+  },
+  {
+   "angle": "funding-90d",
+   "name": "Funding news, last 90 days",
+   "sourced": 8,
+   "sent_to_verify": 5,
+   "kept": 5,
+   "dropped": 3,
+   "dropped_by_reason": {
+    "level_unsupported": 3
+   }
+  },
+  {
+   "angle": "ai-x-media",
+   "name": "AI x media: generative video, voice, audio, media understanding",
+   "sourced": 3,
+   "sent_to_verify": 3,
+   "kept": 3,
+   "dropped": 0,
+   "dropped_by_reason": {}
+  },
+  {
+   "angle": "founding-agent-startups",
+   "name": "Founding / early engineer at seed-Series A agent startups (YC, untried angle)",
+   "sourced": 10,
+   "sent_to_verify": 5,
+   "kept": 2,
+   "dropped": 8,
+   "dropped_by_reason": {
+    "level_unsupported": 4,
+    "thin_jd": 1,
+    "fetch_error": 3
+   }
+  }
+ ],
+ "totals": {
+  "sourced": 23,
+  "sent_to_verify": 15,
+  "new": 12,
+  "reverified": 0,
+  "closed": 0,
+  "failed_first_verification": 3,
+  "open_in_feed": 99,
+  "closed_in_feed": 0,
+  "rows_in_feed": 99
+ },
+ "top_fail_reasons": [
+  {
+   "reason": "level_unsupported",
+   "count": 7,
+   "stage": "lead pre-verify"
+  },
+  {
+   "reason": "fetch_error",
+   "count": 3,
+   "stage": "verification (YC lastActive null, recency unprovable)"
+  },
+  {
+   "reason": "thin_jd",
+   "count": 1,
+   "stage": "lead pre-verify"
+  }
+ ],
+ "failed_first_verification": [
+  {
+   "key": "yc|wordware|Obb6hO2-senior-platform-engineer",
+   "company": "Wordware (Sauna)",
+   "fail_reason": "fetch_error"
+  },
+  {
+   "key": "yc|wordware|r5nar82-staff-engineer",
+   "company": "Wordware (Sauna)",
+   "fail_reason": "fetch_error"
+  },
+  {
+   "key": "yc|browser-use|ji4Im8S-founding-forward-deployed-engineer",
+   "company": "Browser Use",
+   "fail_reason": "fetch_error"
+  }
+ ],
+ "pre_verify_drops": [
+  {
+   "reason": "level_unsupported",
+   "count": 7
+  },
+  {
+   "reason": "thin_jd",
+   "count": 1
+  }
+ ],
+ "stale_rows_reverified": {
+  "eligible": 0,
+  "cutoff": "2026-11-30T06:03:00-05:00",
+  "note": "all 87 open rows were last verified 2026-12-02, less than 3 days ago, so none needed re-verification"
+ },
+ "angle_skip_rule": "nyc-companies, video-infra, devtools-data-infra and streaming-ai-domain kept fewer than 5 rows in the 2026-12-02 runs and were skipped; applied-ai-fde (run twice on 12-02 with falling yield) and remote-niche-boards rotated out",
+ "notes": [
+  "Lead dropped 8 rows before verification: 7 untitled roles whose JD states a junior minimum (1-2+ years, new grads welcome) or has no concrete lead/owner scope, and 1 thin founding JD",
+  "Verifier failed 3 YC rows (Wordware x2, Browser Use) as fetch_error: page live but lastActive null, so recency could not be proven",
+  "Kept with red flags: Manufact (paid trial, amount not stated), Kastle/Rox/Phonic/Replicant (posted more than 60 days ago, still live), Stability AI/Baselayer (AI screening opt-out link)",
+  "Sony Interactive Senior SWE AI & Agentic Architecture was dropped by the sourcer for a required certify-true-and-correct application question (standing-rule drop)",
+  "Firecrawl unavailable; proofs came from Greenhouse/Ashby public APIs and YC page props via curl",
+  "Lead readback before publish: all 12 new posting URLs returned HTTP 200 and every jd_evidence quote matched the live JD text"
+ ],
+ "new_keys": [
+  "ashby|Kastle|a65585b2-6a98-4c5c-8557-b7e0c3a4679e",
+  "ashby|Replicant|2808a97f-582c-408a-becd-c4c3825f451e",
+  "ashby|Rox-Data-Corp|54b69df7-e82e-45f1-a854-08dd5594d2cf",
+  "ashby|armadin|f3be2b09-77d6-42c8-b126-f5cfe6aa0811",
+  "ashby|phonic|f52c5568-a7e0-4d1b-9962-56399c2e8bac",
+  "ashby|st-labs|830e7210-dfd1-4601-a1ad-b583db2a116e",
+  "greenhouse|baselayer|5494878008",
+  "greenhouse|stabilityai|5054495101",
+  "greenhouse|stabilityai|5057663101",
+  "greenhouse|wurljobs|4731769006",
+  "yc|manufact|Dh6PYP5-senior-infrastructure-engineer",
+  "yc|traceroot|xLdkDw5-founding-engineer"
+ ]
+}
