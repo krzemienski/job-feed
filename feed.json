@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T06:22:26-05:00",
- "run_id": "2026-12-03",
+ "generated_at": "2026-12-04T06:34:31-05:00",
+ "run_id": "2026-12-04",
  "rows": [
   {
    "key": "ashby|yaklabs|c607977d-820e-4be0-b0ac-9d09d04c677c",
@@ -4218,6 +4218,420 @@
     "checked_at": "2026-12-03T06:20:50-05:00"
    },
    "level_inferred": true
+  },
+  {
+   "key": "ashby|lyzr|bd7745c0-a567-4473-af33-809db3ff9884",
+   "company": "Lyzr",
+   "title": "Senior Core Engineer – Platform – USA",
+   "location": "USA (remote per Ashby; hybrid Jersey City, NJ office listed)",
+   "url": "https://jobs.ashbyhq.com/lyzr/bd7745c0-a567-4473-af33-809db3ff9884",
+   "ats": "ashby",
+   "board": "lyzr",
+   "job_id": "bd7745c0-a567-4473-af33-809db3ff9884",
+   "comp": "not stated",
+   "fit": 8,
+   "why_fit": "Core agent-framework platform role (orchestration, tool execution, memory, guardrails, observability) in Python/AWS matches Nick's agent harness/orchestration work; gap: no years line and comp not stated.",
+   "jd_evidence": [
+    [
+     "The Platform team builds the engine underneath all of it: the agent framework and its core components — orchestration, tool execution, agent memory, RAG, Text2SQL, guardrails, and observability.",
+     "master_cv.md:22"
+    ],
+    [
+     "As a Senior Core Engineer, you lead the development of key systems within our agent stack.",
+     "master_cv.md:23"
+    ]
+   ],
+   "red_flags": [
+    "titled Senior with lead-of-key-systems scope but no years stated",
+    "Lyzr other roles are India-based; only US platform req",
+    "Ashby apply questions not readable",
+    "Ashby workplaceType is Hybrid with a Jersey City, NJ address although isRemote is true and the title says USA; JD states no work arrangement"
+   ],
+   "us_eligibility_basis": "structured: Ashby location 'USA', address Jersey City NJ US, isRemote true (workplaceType=Hybrid); JSON-LD TELECOMMUTE; title says USA",
+   "lane": "agent-tooling-evals",
+   "status": "open",
+   "first_seen": "2026-12-04",
+   "last_verified": "2026-12-04T06:31:10-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-04T06:31:10-05:00"
+   }
+  },
+  {
+   "key": "ashby|e2b|b183352f-bfbb-42fa-9e8f-a03f42162b74",
+   "company": "E2B",
+   "title": "Software Engineer, Infrastructure",
+   "location": "San Francisco, CA (in-person)",
+   "url": "https://jobs.ashbyhq.com/e2b/b183352f-bfbb-42fa-9e8f-a03f42162b74",
+   "ats": "ashby",
+   "board": "e2b",
+   "job_id": "b183352f-bfbb-42fa-9e8f-a03f42162b74",
+   "comp": "$250K – $350K + equity",
+   "fit": 7,
+   "why_fit": "Owns the Go/Kubernetes/GitOps control plane behind agent sandboxes (Firecracker) at a Series A agent-cloud company; maps to Nick's Kubernetes pipelines and AWS infra, gap is deep Go/L7 proxy and multi-cloud depth.",
+   "jd_evidence": [
+    [
+     "Experience operating large-scale Kubernetes clusters in production, including controllers, operators and node lifecycle management",
+     "master_cv.md:47"
+    ],
+    [
+     "We expect this experience will often come from around five or more years of relevant work, but the depth of what you've built matters more than a specific number.",
+     "master_cv.md:10"
+    ]
+   ],
+   "red_flags": [
+    "in-person SF 5 days (candidate in NY); no relocation stated",
+    "untitled level: '5+ years' line only softly stated (level_inferred)",
+    "Go-centric stack",
+    "on-call for the platform"
+   ],
+   "us_eligibility_basis": "structured: Ashby location San Francisco, CA, address US, workplaceType OnSite, isRemote false",
+   "lane": "agent-tooling-evals",
+   "level_inferred": true,
+   "status": "open",
+   "first_seen": "2026-12-04",
+   "last_verified": "2026-12-04T06:31:12-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-04T06:31:12-05:00"
+   }
+  },
+  {
+   "key": "ashby|e2b|ad6febd3-7e17-403a-9449-fef78a8bb163",
+   "company": "E2B",
+   "title": "Backend SWE – Enterprise",
+   "location": "San Francisco, CA (in-person)",
+   "url": "https://jobs.ashbyhq.com/e2b/ad6febd3-7e17-403a-9449-fef78a8bb163",
+   "ats": "ashby",
+   "board": "e2b",
+   "job_id": "ad6febd3-7e17-403a-9449-fef78a8bb163",
+   "comp": "$175K – $350K + equity",
+   "fit": 7,
+   "why_fit": "Go services for E2B's enterprise orchestration of customer-cloud deployments across remote Kubernetes clusters; Nick has K8s/Docker/Go/AWS pipeline ownership, gap is Go depth and BYOC multi-cloud work.",
+   "jd_evidence": [
+    [
+     "5+ years building and operating production backend systems, ideally infrastructure control planes, deployment automation, or asynchronous services.",
+     "master_cv.md:54"
+    ],
+    [
+     "Hands-on Kubernetes and Helm experience, including working with cluster APIs and releases.",
+     "master_cv.md:47"
+    ]
+   ],
+   "red_flags": [
+    "in-person SF (perks for in-office employees; offices SF and Prague); no relocation stated",
+    "Go-centric stack",
+    "production on-call"
+   ],
+   "us_eligibility_basis": "structured: Ashby location San Francisco, CA, address US, workplaceType OnSite, isRemote false",
+   "lane": "agent-tooling-evals",
+   "level_inferred": true,
+   "status": "open",
+   "first_seen": "2026-12-04",
+   "last_verified": "2026-12-04T06:31:14-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-04T06:31:14-05:00"
+   }
+  },
+  {
+   "key": "ashby|poetic|2b6d6720-3083-407f-aaab-31d613d54867",
+   "company": "Poetic",
+   "title": "Platform Engineer",
+   "location": "San Francisco, CA or New York, NY (in-person)",
+   "url": "https://jobs.ashbyhq.com/poetic/2b6d6720-3083-407f-aaab-31d613d54867",
+   "ats": "ashby",
+   "board": "poetic",
+   "job_id": "2b6d6720-3083-407f-aaab-31d613d54867",
+   "comp": "$200K – $400K + equity",
+   "fit": 7,
+   "why_fit": "Core platform engineer on an LLM-native programming stack (IDE, compiler, runtime for multi-hour reliable agent processes) with a Series A at $500mm; matches agent runtime/harness reliability interest, but stack unstated and no eval/verification emphasis.",
+   "jd_evidence": [
+    [
+     "How do you build a runtime that can reliably execute multi-hour processes with human-level judgment?",
+     "master_cv.md:22"
+    ],
+    [
+     "Built multiple products 0 → 1 or 1 → n / staff+ engineer experience",
+     "master_cv.md:10"
+    ]
+   ],
+   "red_flags": [
+    "in-person only SF or NYC (NYC matches candidate)",
+    "posting published 2026-01-26, still listed",
+    "JD names no languages/stack",
+    "level from 'staff+ engineer experience' requirement only (level_inferred)"
+   ],
+   "us_eligibility_basis": "structured: Ashby location San Francisco, CA (US); jd_text: 'We are in-person only in San Francisco, CA or New York City, NY'",
+   "lane": "agent-tooling-evals",
+   "level_inferred": true,
+   "status": "open",
+   "first_seen": "2026-12-04",
+   "last_verified": "2026-12-04T06:31:17-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-04T06:31:17-05:00"
+   }
+  },
+  {
+   "key": "ashby|docker|a8adff9c-a58c-4881-95a2-b32115e375b3",
+   "company": "Docker",
+   "title": "Principal Software Engineer, AI Tools and Security (Seattle or SF Bay Area)",
+   "location": "Seattle, WA or San Francisco Bay Area (remote-first company)",
+   "url": "https://jobs.ashbyhq.com/docker/a8adff9c-a58c-4881-95a2-b32115e375b3",
+   "ats": "ashby",
+   "board": "docker",
+   "job_id": "a8adff9c-a58c-4881-95a2-b32115e375b3",
+   "comp": "United States base $198K-$319K (per JD)",
+   "fit": 8,
+   "why_fit": "Leads technical direction of Docker's MCP Gateway for connecting, observing and securing AI agents and tools; matches Nick's agent-infrastructure and Go/K8s/AWS background, gap is the 10+ years backend and distributed-systems depth.",
+   "jd_evidence": [
+    [
+     "Our flagship product, the MCP Gateway, empowers developers to connect, observe, and secure AI agents and tools across the entire lifecycle—from prototype to production.",
+     "master_cv.md:22"
+    ],
+    [
+     "10+ years of backend engineering experience, including extensive work on production-grade, distributed systems at scale.",
+     "master_cv.md:10"
+    ]
+   ],
+   "red_flags": [
+    "title restricts to Seattle or SF Bay Area (candidate in NY); JD says remote-first",
+    "posting first published 2025-11-17, still listed",
+    "on-call rotation",
+    "visa sponsorship case-by-case"
+   ],
+   "us_eligibility_basis": "structured: Ashby location Seattle, WA + secondaryLocation San Francisco Bay Area, isRemote true, workplaceType Remote; JD 'Remote-first by design'",
+   "lane": "agent-tooling-evals",
+   "status": "open",
+   "first_seen": "2026-12-04",
+   "last_verified": "2026-12-04T06:31:20-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-04T06:31:20-05:00"
+   }
+  },
+  {
+   "key": "ashby|docker|7c5981e1-9dcf-41f1-a6bb-58e3cf4394af",
+   "company": "Docker",
+   "title": "Staff Software Engineer, Sandbox Secrets (West Coast)",
+   "location": "United States (remote; West Coast / Western time zone preferred)",
+   "url": "https://jobs.ashbyhq.com/docker/7c5981e1-9dcf-41f1-a6bb-58e3cf4394af",
+   "ats": "ashby",
+   "board": "docker",
+   "job_id": "7c5981e1-9dcf-41f1-a6bb-58e3cf4394af",
+   "comp": "$170,350 – $275,550 base (US)",
+   "fit": 7,
+   "why_fit": "Builds the secrets/credential-injection layer for Docker's agent sandboxes (agents never see secrets); fits agent-sandbox trust-boundary work, but core is security/network-proxy engineering beyond Nick's profile.",
+   "jd_evidence": [
+    [
+     "As AI agents redefine software development, Docker is at the center of that shift, providing the local and cloud sandboxed environments that make interactive and autonomous agentic workflows trustworthy by default.",
+     "master_cv.md:23"
+    ],
+    [
+     "8+ years of software engineering experience, with demonstrated technical leadership on production systems at scale.",
+     "master_cv.md:10"
+    ]
+   ],
+   "red_flags": [
+    "role prioritizes candidates in the Western time zone (US or Canada); title says West Coast",
+    "security/credential-systems core",
+    "on-call rotation",
+    "cross-platform macOS/Windows/Linux work",
+    "JD asks 'Strong proficiency in Go, Rust, and/or Java' and '8+ years of software engineering experience'"
+   ],
+   "us_eligibility_basis": "structured: Ashby location United States, address country US, isRemote true, workplaceType Remote",
+   "lane": "agent-tooling-evals",
+   "status": "open",
+   "first_seen": "2026-12-04",
+   "last_verified": "2026-12-04T06:31:21-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-04T06:31:21-05:00"
+   }
+  },
+  {
+   "key": "ashby|vals-ai|de59bff8-d14d-489a-96d9-b0a5cfceea4f",
+   "company": "Vals AI",
+   "title": "Member of Technical Staff - Platform",
+   "location": "San Francisco, CA (in-person; relocation support)",
+   "url": "https://jobs.ashbyhq.com/vals-ai/de59bff8-d14d-489a-96d9-b0a5cfceea4f",
+   "ats": "ashby",
+   "board": "vals-ai",
+   "job_id": "de59bff8-d14d-489a-96d9-b0a5cfceea4f",
+   "comp": "$130K – $185K + equity",
+   "fit": 7,
+   "why_fit": "Owns the platform that runs LLM benchmarks at scale (distributed eval runners, cloud infra, Python libraries), directly the evals infrastructure space Nick works in; gaps are Django/React stack and comp band that looks mid-level.",
+   "jd_evidence": [
+    [
+     "You, alongside our team, will own the platform that runs our benchmarks.",
+     "master_cv.md:22"
+    ],
+    [
+     "Build distributed systems to run evaluations across multiple models, benchmarks, and machines at scale",
+     "master_cv.md:23"
+    ]
+   ],
+   "red_flags": [
+    "no years stated: level inferred only from 'own the platform' plus architecture-review and guidance duties (level_inferred)",
+    "comp band $130K-$185K is low for senior",
+    "in-person SF",
+    "posted 2026-06-27",
+    "level line: 'You will also provide guidance to others on the team, both through informal feedback and formal processes like architecture and code reviews.'"
+   ],
+   "us_eligibility_basis": "structured: Ashby location San Francisco, CA (1175 Folsom St), workplaceType OnSite, isRemote false; jd_text: 'We are an in-person team based in San Francisco'",
+   "lane": "agent-tooling-evals",
+   "level_inferred": true,
+   "status": "open",
+   "first_seen": "2026-12-04",
+   "last_verified": "2026-12-04T06:31:24-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-04T06:31:24-05:00"
+   }
+  },
+  {
+   "key": "greenhouse|smartsheet|8412206",
+   "company": "Smartsheet",
+   "title": "Sr. Software Engineer I, Agent Engineering (Remote Eligible)",
+   "location": "Remote, USA",
+   "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8412206",
+   "ats": "greenhouse",
+   "board": "smartsheet",
+   "job_id": "8412206",
+   "comp": "$145,000-$210,000 US base (Greenhouse pay range)",
+   "fit": 9,
+   "why_fit": "Owns the Smart Assist agent runtime and harness platform (orchestration, memory, MCP, evals gating releases): direct match to Nick's agent harness, validation-gate and eval work; 2+ yrs LLM-agent requirement is covered by his 2 years of agentic engineering.",
+   "jd_evidence": [
+    [
+     "We build the agent harness as a reusable platform so other teams can build, integrate, and evaluate agents on a shared foundation.",
+     "/workspace/job-scout/inputs/master_cv.md:10"
+    ],
+    [
+     "Track record of designing evals that gate releases and of attributing production failures to the right layer (model, prompt, tool contract, context, environment), using calibrated LLM judges and online behavioral signals.",
+     "/workspace/job-scout/inputs/master_cv.md:23"
+    ]
+   ],
+   "red_flags": [
+    "Greenhouse AI-powered Talent Matching disclaimer (AI screening notice)",
+    "Self-rating question: 'how would you rate your overall familiarity with artificial intelligence (AI) concepts and tools?'",
+    "Level: '5+ years building and operating production systems' (Sr. SWE I title); on-call duty"
+   ],
+   "us_eligibility_basis": "structured: Greenhouse location ' -REMOTE, USA-', offices ['United States']; JD 'Legally eligible to work in the U.S.'",
+   "lane": "remote-niche-boards",
+   "status": "open",
+   "first_seen": "2026-12-04",
+   "last_verified": "2026-12-04T06:31:35-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-04T06:31:35-05:00"
+   }
+  },
+  {
+   "key": "ashby|Perplexity|ea87532c-69a0-497d-9cf3-04cc2a6c6410",
+   "company": "Perplexity",
+   "title": "Member of Technical Staff (Software Engineer, Agent Verticals)",
+   "location": "San Francisco, CA",
+   "url": "https://jobs.ashbyhq.com/Perplexity/ea87532c-69a0-497d-9cf3-04cc2a6c6410",
+   "ats": "ashby",
+   "board": "Perplexity",
+   "job_id": "ea87532c-69a0-497d-9cf3-04cc2a6c6410",
+   "comp": "$220K-$405K + equity",
+   "fit": 8,
+   "why_fit": "Builds agentic apps and workflows on Perplexity's Computer product, plus the connectors and pipelines that feed data to agents, in TypeScript/Python/AWS, with an explicit technical-direction and mentoring remit. Matches Nick's agent-orchestration and TypeScript/Python/AWS stack and his lead-level experience. Found on the merged VC board pulls and resolved to the Ashby posting (page returns 200; apply URL present).",
+   "jd_evidence": [
+    [
+     "Build agentic apps, features, and workflows that make Perplexity a daily driver for users.",
+     "master_cv.md:22"
+    ],
+    [
+     "Tech Stack: TypeScript | Next.js | React | Python | PostgreSQL | Eppo | AWS",
+     "master_cv.md:27"
+    ],
+    [
+     "Set technical direction, mentor engineers, and partner with AI, Design, Data Science, and Infra to ship products that don't exist anywhere else.",
+     "master_cv.md:64"
+    ]
+   ],
+   "red_flags": [
+    "Level inferred: untitled MTS role; JD states '6+ years of professional software engineering experience' and 'Demonstrated technical leadership: you've owned large, ambiguous projects, set direction'",
+    "Full-stack product role (React/Next.js alongside Python backend), not pure frontend",
+    "Ashby application questions not readable",
+    "Posting published 2026-07-09; still listed in the posting API on 2026-12-04"
+   ],
+   "us_eligibility_basis": "structured: Ashby location San Francisco, CA, address US (isRemote/workplaceType null)",
+   "lane": "vc-portfolio-boards",
+   "level_inferred": true,
+   "status": "open",
+   "first_seen": "2026-12-04",
+   "last_verified": "2026-12-04T06:31:38-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-04T06:31:38-05:00"
+   }
+  },
+  {
+   "key": "ashby|abby-care|548ec045-a4c6-4ad8-911f-cfde8044d259",
+   "company": "Abby Care",
+   "title": "Senior Applied AI Engineer",
+   "location": "San Francisco, CA (hybrid)",
+   "url": "https://jobs.ashbyhq.com/abby-care/548ec045-a4c6-4ad8-911f-cfde8044d259",
+   "ats": "ashby",
+   "board": "abby-care",
+   "job_id": "548ec045-a4c6-4ad8-911f-cfde8044d259",
+   "comp": "$220K-$270K + equity",
+   "fit": 7,
+   "why_fit": "Owns production agent and copilot systems for healthcare workflows: decomposing workflows, tool use, evaluation harnesses, tracing and human-escalation. Agent evals and verification are Nick's core area; the domain (home care) is new to him but the engineering asks match. Hybrid SF only.",
+   "jd_evidence": [
+    [
+     "Build reliable agents and copilots: Develop systems that reason over structured and unstructured data, use internal tools, and execute multi-step workflows across intake, care delivery, billing, and operations.",
+     "master_cv.md:22"
+    ],
+    [
+     "Build rigorous evaluation and monitoring: Create representative datasets, evaluation harnesses, production tracing, confidence-based escalation, and systematic error-analysis processes.",
+     "master_cv.md:23"
+    ],
+    [
+     "5+ years of professional software engineering, machine learning, or Applied AI experience.",
+     "master_cv.md:43"
+    ]
+   ],
+   "red_flags": [
+    "Hybrid SF; Nick is in NYC, so relocation or SF presence needed",
+    "Domain is healthcare/home care, new to Nick",
+    "Posting says it may use automated decision tools to rank candidates (AI screening notice; record only)",
+    "A different Abby Care role, 'Applied AI, Tech Lead Manager', is already in dedup; this is a separate posting",
+    "Ashby application questions not readable"
+   ],
+   "us_eligibility_basis": "structured: Ashby location San Francisco, CA, workplaceType Hybrid, isRemote true; JD 'Full-Time Hybrid opportunity based in San Francisco'; 'Must reside in or be willing to permanently relocate to the San Francisco Bay Area'",
+   "lane": "vc-portfolio-boards",
+   "status": "open",
+   "first_seen": "2026-12-04",
+   "last_verified": "2026-12-04T06:31:41-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-04T06:31:41-05:00"
+   }
   }
  ]
 }

@@ -1,0 +1,145 @@
+{
+ "run_id": "2026-12-04",
+ "generated_at": "2026-12-04T06:34:31-05:00",
+ "angles": [
+  {
+   "angle": "agent-tooling-evals",
+   "name": "Agent tooling, evals and agent infrastructure",
+   "sourced": 8,
+   "sent_to_verify": 7,
+   "kept": 7,
+   "dropped": 1,
+   "dropped_by_reason": {
+    "level_unsupported": 1
+   }
+  },
+  {
+   "angle": "vc-portfolio-boards",
+   "name": "VC portfolio boards (Getro/Consider, non-YC)",
+   "sourced": 3,
+   "sent_to_verify": 2,
+   "kept": 2,
+   "dropped": 1,
+   "dropped_by_reason": {
+    "near_duplicate_of_seen": 1
+   }
+  },
+  {
+   "angle": "remote-niche-boards",
+   "name": "Niche and remote boards (Jobicy, WWR, Himalayas)",
+   "sourced": 4,
+   "sent_to_verify": 3,
+   "kept": 1,
+   "dropped": 3,
+   "dropped_by_reason": {
+    "near_duplicate_of_seen": 1,
+    "verify_fetch_error": 2
+   }
+  },
+  {
+   "angle": "enterprise-ai-platform",
+   "name": "AI platform teams at growth-stage and public tech companies (untried)",
+   "sourced": 8,
+   "sent_to_verify": 1,
+   "kept": 0,
+   "dropped": 8,
+   "dropped_by_reason": {
+    "dedup_keys": 7,
+    "verify_fetch_error": 1
+   }
+  }
+ ],
+ "totals": {
+  "sourced": 23,
+  "sent_to_verify": 13,
+  "new": 10,
+  "reverified": 0,
+  "closed": 0,
+  "failed_first_verification": 3,
+  "open_in_feed": 109,
+  "closed_in_feed": 0,
+  "rows_in_feed": 109
+ },
+ "top_fail_reasons": [
+  {
+   "reason": "dedup_keys",
+   "count": 7,
+   "stage": "lead merge (already seen, dedup)"
+  },
+  {
+   "reason": "fetch_error",
+   "count": 3,
+   "stage": "verification (Apply control only on JS-rendered company-hosted page)"
+  },
+  {
+   "reason": "near_duplicate_of_seen",
+   "count": 2,
+   "stage": "lead pre-verify"
+  },
+  {
+   "reason": "level_unsupported",
+   "count": 1,
+   "stage": "lead pre-verify"
+  }
+ ],
+ "failed_first_verification": [
+  {
+   "key": "greenhouse|instacart|8240350",
+   "company": "Instacart",
+   "lane": "enterprise-ai-platform",
+   "fail_reason": "fetch_error"
+  },
+  {
+   "key": "greenhouse|coalition|4746764005",
+   "company": "Coalition",
+   "lane": "remote-niche-boards",
+   "fail_reason": "fetch_error"
+  },
+  {
+   "key": "greenhouse|coalition|4731293005",
+   "company": "Coalition",
+   "lane": "remote-niche-boards",
+   "fail_reason": "fetch_error"
+  }
+ ],
+ "pre_verify_drops": [
+  {
+   "reason": "dedup_keys",
+   "count": 7
+  },
+  {
+   "reason": "near_duplicate_of_seen",
+   "count": 2
+  },
+  {
+   "reason": "level_unsupported",
+   "count": 1
+  }
+ ],
+ "stale_rows_reverified": {
+  "eligible": 0,
+  "cutoff": "2026-12-01T06:05:00-05:00",
+  "note": "oldest open row was last verified 2026-12-02T08:59:49-05:00, less than 3 days ago, so no existing row needed re-verification"
+ },
+ "angle_skip_rule": "fubo-network, ai-x-media and founding-agent-startups (2026-12-03) and nyc-companies, video-infra, devtools-data-infra and streaming-ai-domain (2026-12-02) kept fewer than 5 rows and were skipped; funding-90d ran yesterday and applied-ai-fde ran twice on 12-02, so both rotated out; agent-tooling-evals and remote-niche-boards were high-yield and rested; vc-portfolio-boards focused on untried Getro/Consider boards; enterprise-ai-platform was untried",
+ "notes": [
+  "Four sourcer lanes in one workflow, then one independent verifier batch of 13 rows; no second sourcing round",
+  "Lead dropped 10 merged rows before verification: 7 rows already seen (dedup), 2 near-duplicates of already-seen postings, 1 untitled role with only a 4+ years line and no lead scope",
+  "Verifier failed Coalition x2 and Instacart as fetch_error: open in the Greenhouse API, but the company-hosted posting page renders its Apply control only with JavaScript (Firecrawl unavailable), so they stay out",
+  "Kept with red flags: Smartsheet AI-screening notice and AI self-rating question; Abby Care automated-decision-tools notice; Lyzr Ashby workplaceType Hybrid (Jersey City address) despite isRemote; Poetic, Docker Principal, Vals AI, Perplexity postings older than 60 days but still live",
+  "Lead readback before publish: all 10 new posting URLs returned HTTP 200 and every jd_evidence quote matched the live ATS JD text",
+  "Firecrawl unavailable; proofs came from Greenhouse/Ashby public APIs and curl"
+ ],
+ "new_keys": [
+  "ashby|lyzr|bd7745c0-a567-4473-af33-809db3ff9884",
+  "ashby|e2b|b183352f-bfbb-42fa-9e8f-a03f42162b74",
+  "ashby|e2b|ad6febd3-7e17-403a-9449-fef78a8bb163",
+  "ashby|poetic|2b6d6720-3083-407f-aaab-31d613d54867",
+  "ashby|docker|a8adff9c-a58c-4881-95a2-b32115e375b3",
+  "ashby|docker|7c5981e1-9dcf-41f1-a6bb-58e3cf4394af",
+  "ashby|vals-ai|de59bff8-d14d-489a-96d9-b0a5cfceea4f",
+  "greenhouse|smartsheet|8412206",
+  "ashby|Perplexity|ea87532c-69a0-497d-9cf3-04cc2a6c6410",
+  "ashby|abby-care|548ec045-a4c6-4ad8-911f-cfde8044d259"
+ ]
+}
