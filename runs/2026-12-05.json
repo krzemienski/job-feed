@@ -1,0 +1,231 @@
+{
+ "run_id": "2026-12-05",
+ "generated_at": "2026-12-05T06:37:13-05:00",
+ "angles": [
+  {
+   "angle": "tracked-boards-delta",
+   "name": "Tracked-board delta: new postings since 2026-11-28 on the ~970 uncapped boards in dedup/keys.json (tools/delta_scan.py), untried",
+   "postings_read_by_sourcer": 56,
+   "sourced": 8,
+   "sent_to_verify": 3,
+   "kept": 3,
+   "dropped": 5,
+   "dropped_by_reason": {
+    "near_duplicate_of_seen": 2,
+    "collapsed_level_twin": 3
+   }
+  },
+  {
+   "angle": "applied-ai-fde",
+   "name": "Applied AI / forward-deployed engineering at horizontal AI and enterprise companies",
+   "postings_read_by_sourcer": 46,
+   "sourced": 7,
+   "sent_to_verify": 7,
+   "kept": 7,
+   "dropped": 0,
+   "dropped_by_reason": {}
+  },
+  {
+   "angle": "funding-90d",
+   "name": "Funding news, rounds announced 2026-09-06 to 2026-12-05 (horizontal agent infra, devtools, AI x media)",
+   "postings_read_by_sourcer": 14,
+   "sourced": 3,
+   "sent_to_verify": 1,
+   "kept": 1,
+   "dropped": 2,
+   "dropped_by_reason": {
+    "level_unsupported": 1,
+    "core_not_fit": 1
+   }
+  },
+  {
+   "angle": "vertical-ai-agents",
+   "name": "Vertical AI agent startups, seed to Series C (healthcare, legal, finance, insurance), untried",
+   "postings_read_by_sourcer": 67,
+   "sourced": 6,
+   "sent_to_verify": 6,
+   "kept": 6,
+   "dropped": 0,
+   "dropped_by_reason": {}
+  }
+ ],
+ "totals": {
+  "sourced": 24,
+  "merge_dedup_drops": 0,
+  "pre_verify_drops": 7,
+  "sent_to_verify": 17,
+  "new": 17,
+  "reverified": 82,
+  "closed": 2,
+  "reverify_inconclusive": 3,
+  "failed_first_verification": 0,
+  "open_in_feed": 124,
+  "closed_in_feed": 2,
+  "rows_in_feed": 126
+ },
+ "top_fail_reasons": [
+  {
+   "reason": "collapsed_level_twin",
+   "count": 3,
+   "stage": "lead pre-verify (same JD at another level on the same board; kept one row, others listed as siblings)"
+  },
+  {
+   "reason": "near_duplicate_of_seen",
+   "count": 2,
+   "stage": "lead pre-verify (Provectus retitled reposts of roles already in dedup/keys.json titles)"
+  },
+  {
+   "reason": "fetch_error",
+   "count": 3,
+   "stage": "stale re-verification, inconclusive (Apply control only rendered by JavaScript); rows left open"
+  },
+  {
+   "reason": "redirect_to_board",
+   "count": 2,
+   "stage": "stale re-verification (Reactor Pinpoint postings now 302 to board root; postings.json empty) -> closed"
+  },
+  {
+   "reason": "level_unsupported",
+   "count": 1,
+   "stage": "lead pre-verify"
+  },
+  {
+   "reason": "core_not_fit",
+   "count": 1,
+   "stage": "lead pre-verify"
+  }
+ ],
+ "pre_verify_drops": [
+  {
+   "key": "ashby|mirendil|f27615a1-e382-4d81-8d35-556d6ea4751e",
+   "company": "Mirendil",
+   "title": "Member of Technical Staff, Product Development",
+   "lane": "funding-90d",
+   "reason": "level_unsupported",
+   "note": "no years line; only generic product-ownership language"
+  },
+  {
+   "key": "ashby|mirendil|9c23413b-a0be-4b65-a2cf-7db9e2bae8d3",
+   "company": "Mirendil",
+   "title": "Member of Technical Staff, Infrastructure",
+   "lane": "funding-90d",
+   "reason": "core_not_fit",
+   "note": "no years line; core is compute for frontier model training (skip stack)"
+  },
+  {
+   "key": "lever|provectus|677db76d-61c4-4d18-a8cc-6a2f80c3997d",
+   "company": "Provectus",
+   "title": "Forward Deployed AI Architect (Claude, AWS)",
+   "lane": "tracked-boards-delta",
+   "reason": "near_duplicate_of_seen",
+   "note": "keys.json titles hold provectus|Senior Forward Deployed AI Architect (Claude, AWS); same role retitled"
+  },
+  {
+   "key": "lever|provectus|65020164-8961-4d09-8b51-a1183a42c983",
+   "company": "Provectus",
+   "title": "Forward Deployed Engineer",
+   "lane": "tracked-boards-delta",
+   "reason": "near_duplicate_of_seen",
+   "note": "keys.json titles hold provectus|AI Forward Deployed Engineer (Claude, AWS); same role retitled"
+  },
+  {
+   "key": "ashby|interface-ai|a7661eea-16ac-4f20-b74c-0011be44f208",
+   "company": "Interface.ai",
+   "title": "Senior Software Engineer",
+   "lane": "tracked-boards-delta",
+   "reason": "collapsed_level_twin",
+   "note": "near-identical JD to Interface.ai Staff SWE dd8be34a; kept as sibling"
+  },
+  {
+   "key": "ashby|interface-ai|52c53261-0875-42bc-b0f9-0e9ee1ca0d22",
+   "company": "Interface.ai",
+   "title": "Chief Engineer (Principal Engineer)",
+   "lane": "tracked-boards-delta",
+   "reason": "collapsed_level_twin",
+   "note": "near-identical JD to Interface.ai Staff SWE dd8be34a; kept as sibling"
+  },
+  {
+   "key": "ashby|snowflake|33082967-4ade-4094-a267-9bb670c70ec7",
+   "company": "Snowflake",
+   "title": "Staff Forward Deployed Engineer, Frontier Engineering - Applied AI",
+   "lane": "tracked-boards-delta",
+   "reason": "collapsed_level_twin",
+   "note": "same Frontier Engineering FDE JD as Senior FDE 12455179; kept as sibling"
+  }
+ ],
+ "failed_first_verification": [],
+ "closed_rows": [
+  {
+   "key": "pinpoint|reactor-inc|572316",
+   "company": "Reactor",
+   "title": "Platform Engineer",
+   "fail_reason": "redirect_to_board"
+  },
+  {
+   "key": "pinpoint|reactor-inc|504106",
+   "company": "Reactor",
+   "title": "Member of Technical Staff, DevOps",
+   "fail_reason": "redirect_to_board"
+  }
+ ],
+ "reverify_inconclusive": [
+  {
+   "key": "gem|samba|a0a1f3cc-9b2e-4440-b5c1-45ea050cf0b1",
+   "company": "Samba TV",
+   "fail_reason": "fetch_error",
+   "note": "left open; last_verified unchanged"
+  },
+  {
+   "key": "greenhouse|mongodb|8366703",
+   "company": "MongoDB",
+   "fail_reason": "fetch_error",
+   "note": "left open; last_verified unchanged"
+  },
+  {
+   "key": "greenhouse|mongodb|8348102",
+   "company": "MongoDB",
+   "fail_reason": "fetch_error",
+   "note": "left open; last_verified unchanged"
+  }
+ ],
+ "stale_rows_reverified": {
+  "rule": "open rows whose last_verified date is on or before 2026-12-02 (three calendar days before the run)",
+  "eligible": 87,
+  "reverified": 82,
+  "closed": 2,
+  "inconclusive": 3,
+  "note": "The 87 rows were last verified 2026-12-02 between 08:59 and 09:46 -05:00, so at verification time (about 06:31 -05:00 on 2026-12-05) they were roughly 69-70 hours old, short of a strict 72 hours; they cross 72 hours later this morning, before the next scheduled run, so all were re-verified now. No row was more than 72 hours old."
+ },
+ "angle_skip_rule": "Skipped because they ran in 2026-12-03 or 2026-12-04 and kept fewer than 5: fubo-network, ai-x-media, founding-agent-startups, vc-portfolio-boards, remote-niche-boards, enterprise-ai-platform. agent-tooling-evals (kept 7 on 12-04) rested to rotate. Chosen: applied-ai-fde (highest yield 12-02, rested two runs), funding-90d (kept 5 on 12-03), and two untried angles (tracked-boards-delta, vertical-ai-agents).",
+ "new_keys": [
+  "ashby|snowflake|1f8252af-5383-44ad-ae97-4c555bc48adc",
+  "ashby|snowflake|12455179-f3ff-4739-b8c0-c21f3c116b87",
+  "greenhouse|thetradedesk|5297279007",
+  "greenhouse|dscout|4472803009",
+  "greenhouse|sayari|4465984009",
+  "greenhouse|alpaca|6237975004",
+  "ashby|ThinkingMachines|98aeba6f-1579-4e2f-9c00-5dd4a483f3b2",
+  "ashby|lightsage|5b733733-b1ed-44ec-a4ca-0ad72d979562",
+  "ashby|interface-ai|dd8be34a-0cfe-41ed-a06a-ef8bb285da50",
+  "ashby|raptive|2166455e-ae51-463a-bb6d-b7c7a0aeeb8c",
+  "ashby|beaconai|c81f550c-4825-40f6-92a8-5b578637df6a",
+  "ashby|StandInsurance|259bb94f-1dfd-458f-88f8-5d1f61c56847",
+  "ashby|assured-health|c06bc992-f892-4abc-9e04-8117033c3996",
+  "yc|closure|igy1QFY",
+  "yc|truewind|ZXenznk",
+  "yc|shasta-health|7ayoHiu",
+  "yc|flair-labs|0X4W8Kx"
+ ],
+ "notes": [
+  "Four sourcer lanes in one workflow, one sourcing round; then five independent verifier batches (17 new rows, 87 stale rows) in a second workflow. Verifiers saw only key/company/title/location/url/ats/board/job_id.",
+  "Lead pre-verify decisions: Provectus x2 dropped as retitled twins of tracked roles (the applied-ai-fde lane separately flagged its auto-filter of fully AI-written applications); Mirendil Infrastructure dropped (no years line, core is model-training compute); Mirendil Product dropped (no years line, generic ownership only); Snowflake Staff FDE and Interface.ai Senior/Chief collapsed into one row each as siblings.",
+  "Founding-titled roles (Shasta Health, Closure) kept although YC minExperience is 3+ years: Founding/Early Engineer is a listed seniority in config/targets.md; recorded as red flags.",
+  "applied-ai-fde's yield came mostly from an older-window delta scan of tracked boards (postings before 2026-11-28 not yet seen), not from fresh company research; slug guessing was nearly exhausted.",
+  "Assured Health (Ashby assured-health, brand 'Assured', withassured.com, credentialing) kept: capped_companies.json lists 'assured', which matches the unrelated insurance-claims board 'assured' in dedup/keys.json; red flag asks the main session to confirm the cap does not cover it.",
+  "Three stale rows were inconclusive (Samba TV on Gem, MongoDB x2 on a company-hosted Greenhouse page): ATS lists them but the Apply control is JS-only; left open with last_verified unchanged and a red flag noting the 2026-12-05 re-check.",
+  "NBA Workday row JR001167 was retitled by the employer to Staff Engineer, AI Engineering Practices; title updated, red flag added.",
+  "Capped companies with rows that predate their cap stay in the feed (never delete); both Reactor rows (capped) closed on verification evidence.",
+  "Lead readback before publish: every jd_evidence quote of the 17 new rows matched the live JD text (Truewind quotes match the YC markdown with ** removed); four loose CV citations (a heading line, a blank line, two weak matches) were corrected.",
+  "Firecrawl unavailable; proofs came from Greenhouse/Ashby/Lever/Pinpoint/Gem/Workday/Amazon public endpoints, YC page props and curl."
+ ]
+}
