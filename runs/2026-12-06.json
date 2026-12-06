@@ -60,11 +60,11 @@
   "sent_to_verify": 15,
   "new": 14,
   "reverified": 12,
-  "closed": 0,
-  "reverify_inconclusive": 3,
+  "closed": 3,
+  "reverify_inconclusive": 0,
   "failed_first_verification": 1,
-  "open_in_feed": 138,
-  "closed_in_feed": 2,
+  "open_in_feed": 135,
+  "closed_in_feed": 5,
   "rows_in_feed": 140
  },
  "top_fail_reasons": [
@@ -76,7 +76,7 @@
   {
    "reason": "fetch_error",
    "count": 3,
-   "stage": "stale re-verification, inconclusive (ATS lists the id; Apply control only rendered by JavaScript); rows left open, last_verified unchanged"
+   "stage": "stale re-verification (ATS lists the id; Apply control only rendered by JavaScript) -> closed with fail_reason fetch_error"
   },
   {
    "reason": "duplicate_in_run",
@@ -164,18 +164,30 @@
    "note": "ATS id present, page 200 at same URL, 'Apply for this job' link to /apply, no closed text, US locations; failed only on identity. Employer on page is Tinder (Match Group), not Hinge. Suggest relabelling company 'Tinder (Match Group)'; re-run the checks on the corrected row before passing it. JD says"
   }
  ],
- "closed_rows": [],
- "reverify_inconclusive": [
-  "gem|samba|a0a1f3cc-9b2e-4440-b5c1-45ea050cf0b1",
-  "greenhouse|mongodb|8366703",
-  "greenhouse|mongodb|8348102"
+ "closed_rows": [
+  {
+   "key": "gem|samba|a0a1f3cc-9b2e-4440-b5c1-45ea050cf0b1",
+   "fail_reason": "fetch_error",
+   "note": "ATS lists the id; description and Apply control render only with JavaScript; unproven for the third re-check, so closed"
+  },
+  {
+   "key": "greenhouse|mongodb|8366703",
+   "fail_reason": "fetch_error",
+   "note": "ATS lists the id; description and Apply control render only with JavaScript; unproven for the third re-check, so closed"
+  },
+  {
+   "key": "greenhouse|mongodb|8348102",
+   "fail_reason": "fetch_error",
+   "note": "ATS lists the id; description and Apply control render only with JavaScript; unproven for the third re-check, so closed"
+  }
  ],
+ "reverify_inconclusive": [],
  "stale_rows_reverified": {
   "eligible": 15,
   "cutoff": "last_verified on or before 2026-12-03",
   "passed": 12,
-  "closed": 0,
-  "inconclusive": 3
+  "closed": 3,
+  "inconclusive": 0
  },
  "angle_skip_rule": "Skipped for kept<5 in the last two runs: funding-90d, tracked-boards-delta (12-05), vc-portfolio-boards, remote-niche-boards, enterprise-ai-platform (12-04). Kept the proven agent-tooling-evals (7 on 12-04) and applied-ai-fde (7 on 12-05) lanes, repeated vertical-ai-agents (6 on 12-05) on new verticals, and reframed ai-x-media (last run 12-03, outside the two-run window) as ai-media-voice because AI x media is the most under-filled target.",
  "delta": {
@@ -222,8 +234,8 @@
   "Four sourcer lanes in one workflow, one sourcing round; then two independent verifier batches (15 new rows, 15 stale rows) in a second workflow. Verifiers saw only key/company/title/location/url/ats/board/job_id.",
   "Lead checked every jd_evidence quote of the new rows against the live JD text (all matched) and re-cited one loose CV line (Origin trace/observability quote).",
   "Hinge (Match Group) Staff Engineer, Applied AI failed identity: the posting is a Tinder role on the Match Group Lever board. Not added this run; a later run can source it correctly labelled.",
-  "Three stale rows (Samba TV on Gem, MongoDB x2 on a company-hosted Greenhouse page) were inconclusive again: ATS lists them but the Apply control is JS-only; left open with last_verified unchanged and the red flag updated.",
-  "Firecrawl unavailable; proofs came from Greenhouse/Ashby/Lever/Gem public endpoints, YC page props and curl."
+  "Firecrawl unavailable; proofs came from Greenhouse/Ashby/Lever/Gem public endpoints, YC page props and curl.",
+  "Three stale rows (Samba TV on Gem, MongoDB x2 on a company-hosted Greenhouse page) failed re-verification with fetch_error for the second run running (Apply control JS-only); a stale row must either pass or close, so they were closed with closed_at and fail_reason. Never deleted."
  ],
  "merge_drops": [
   {

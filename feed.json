@@ -1595,20 +1595,22 @@
    "red_flags": [
     "In-office San Francisco; no remote option stated",
     "Comp quoted as OTE",
-    "Re-checks on 2026-12-05 and 2026-12-06 inconclusive: ATS API still lists the job, but the Apply control renders only with JavaScript and was not confirmed; last_verified left unchanged"
+    "Closed 2026-12-06 on fetch_error: ATS API still lists the id, but the posting page renders the description and Apply control only with JavaScript, so the posting could not be proven open after three re-checks"
    ],
    "us_eligibility_basis": "structured: Gem API location \"San Francisco, United States\", location_type in_office",
    "lane": "fubo-network",
-   "status": "open",
+   "status": "closed",
    "first_seen": "2026-12-02",
    "last_verified": "2026-12-02T09:03:13-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
-    "apply_control": true,
-    "checked_at": "2026-12-02T09:03:13-05:00"
+    "apply_control": false,
+    "checked_at": "2026-12-06T06:29:55-05:00"
    },
-   "level_inferred": true
+   "level_inferred": true,
+   "closed_at": "2026-12-06T06:29:55-05:00",
+   "fail_reason": "fetch_error"
   },
   {
    "key": "workday|directv.wd1.myworkdayjobs.com/directv/Careers|R260311",
@@ -2316,20 +2318,22 @@
    ],
    "red_flags": [
     "SWE 3 title is mid-level (3+ years asked); level may be below Nick's",
-    "Re-checks on 2026-12-05 and 2026-12-06 inconclusive: ATS API still lists the job, but the Apply control renders only with JavaScript and was not confirmed; last_verified left unchanged"
+    "Closed 2026-12-06 on fetch_error: ATS API still lists the id, but the posting page renders the description and Apply control only with JavaScript, so the posting could not be proven open after three re-checks"
    ],
    "us_eligibility_basis": "structured: Greenhouse office/location \"New York City\" (New York, NY, United States); JD: base salary range \"for this role in the U.S.\"",
    "lane": "nyc-companies",
-   "status": "open",
+   "status": "closed",
    "first_seen": "2026-12-02",
    "last_verified": "2026-12-02T09:00:28-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
-    "apply_control": true,
-    "checked_at": "2026-12-02T09:00:28-05:00"
+    "apply_control": false,
+    "checked_at": "2026-12-06T06:29:57-05:00"
    },
-   "level_inferred": true
+   "level_inferred": true,
+   "closed_at": "2026-12-06T06:29:57-05:00",
+   "fail_reason": "fetch_error"
   },
   {
    "key": "greenhouse|mongodb|8348102",
@@ -2355,20 +2359,22 @@
    ],
    "red_flags": [
     "SWE 3 title is mid-level (4+ years asked)",
-    "Re-checks on 2026-12-05 and 2026-12-06 inconclusive: ATS API still lists the job, but the Apply control renders only with JavaScript and was not confirmed; last_verified left unchanged"
+    "Closed 2026-12-06 on fetch_error: ATS API still lists the id, but the posting page renders the description and Apply control only with JavaScript, so the posting could not be proven open after three re-checks"
    ],
    "us_eligibility_basis": "structured: Greenhouse office/location \"New York City\" (New York, NY, United States); JD: base salary range \"for this role in the U.S.\"",
    "lane": "nyc-companies",
-   "status": "open",
+   "status": "closed",
    "first_seen": "2026-12-02",
    "last_verified": "2026-12-02T09:00:29-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
-    "apply_control": true,
-    "checked_at": "2026-12-02T09:00:29-05:00"
+    "apply_control": false,
+    "checked_at": "2026-12-06T06:29:59-05:00"
    },
-   "level_inferred": true
+   "level_inferred": true,
+   "closed_at": "2026-12-06T06:29:59-05:00",
+   "fail_reason": "fetch_error"
   },
   {
    "key": "ashby|reflectionai|8b97b583-3cc6-4834-ae2c-d5aecf22ed7d",
