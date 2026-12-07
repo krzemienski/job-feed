@@ -1,0 +1,237 @@
+{
+ "run_id": "2026-12-07",
+ "generated_at": "2026-12-07T06:37:16-05:00",
+ "angles": [
+  {
+   "angle": "agent-tooling-evals",
+   "name": "Agent tooling, evals and agent infrastructure (seeded with unseen postings from the known-board scan, plus Workday cxs searches at large companies)",
+   "seed_rows": 27,
+   "sourced": 8,
+   "sent_to_verify": 8,
+   "kept": 8,
+   "dropped": 0,
+   "dropped_by_reason": {}
+  },
+  {
+   "angle": "nyc-ai-companies",
+   "name": "NYC companies: AI/agent engineering roles at NYC-headquartered or NYC-hub companies (last ran 2026-12-02)",
+   "seed_rows": 29,
+   "sourced": 6,
+   "sent_to_verify": 5,
+   "kept": 5,
+   "dropped": 1,
+   "dropped_by_reason": {
+    "core_not_fit": 1
+   }
+  },
+  {
+   "angle": "video-streaming-infra",
+   "name": "Video infrastructure, streaming platforms and live sports where AI is part of the work (last ran 2026-12-02)",
+   "seed_rows": 9,
+   "sourced": 6,
+   "sent_to_verify": 3,
+   "kept": 0,
+   "dropped": 6,
+   "dropped_by_reason": {
+    "manager_no_handson": 1,
+    "core_not_fit": 1,
+    "level_unsupported": 1,
+    "verify_fetch_error": 3
+   }
+  },
+  {
+   "angle": "ai-devtools-qa",
+   "name": "AI developer tooling as a problem domain: coding agents, AI code review, AI testing/QA, CI/devex (untried framing)",
+   "seed_rows": 4,
+   "sourced": 7,
+   "sent_to_verify": 5,
+   "kept": 5,
+   "dropped": 2,
+   "dropped_by_reason": {
+    "rule_no_ai_pledge": 1,
+    "manager_no_handson": 1
+   }
+  }
+ ],
+ "totals": {
+  "sourced": 27,
+  "merge_dedup_drops": 0,
+  "duplicate_in_run": 0,
+  "pre_verify_drops": 6,
+  "sent_to_verify": 21,
+  "new": 18,
+  "reverified": 10,
+  "closed": 0,
+  "reverify_inconclusive": 0,
+  "failed_first_verification": 3,
+  "open_in_feed": 153,
+  "closed_in_feed": 5,
+  "rows_in_feed": 158
+ },
+ "top_fail_reasons": [
+  {
+   "reason": "fetch_error",
+   "count": 3,
+   "stage": "verification"
+  },
+  {
+   "reason": "manager_no_handson",
+   "count": 2,
+   "stage": "lead pre-verify"
+  },
+  {
+   "reason": "core_not_fit",
+   "count": 2,
+   "stage": "lead pre-verify"
+  },
+  {
+   "reason": "rule_no_ai_pledge",
+   "count": 1,
+   "stage": "lead pre-verify"
+  },
+  {
+   "reason": "level_unsupported",
+   "count": 1,
+   "stage": "lead pre-verify"
+  }
+ ],
+ "pre_verify_drops": [
+  {
+   "key": "greenhouse|Samsara|8237131",
+   "company": "Samsara",
+   "title": "Staff Software Engineer, DevEx (CI/CD)",
+   "lane": "ai-devtools-qa",
+   "reason": "rule_no_ai_pledge",
+   "note": "required application select: agree not to use any AI tools during any part of the interview process (lead reading: affirmative no-AI pledge checkbox, closer to Chainguard than TRM)"
+  },
+  {
+   "key": "greenhouse|taskrabbit|8438337",
+   "company": "Taskrabbit",
+   "title": "Manager, Test Automation Engineering",
+   "lane": "ai-devtools-qa",
+   "reason": "manager_no_handson",
+   "note": "manages a test-automation team; no hands-on coding line"
+  },
+  {
+   "key": "greenhouse|zocdoc|8415009",
+   "company": "Zocdoc",
+   "title": "Staff Software Engineer, Care Access Network",
+   "lane": "nyc-ai-companies",
+   "reason": "core_not_fit",
+   "note": "JD: ship production code in C#, React/TypeScript (C# stack)"
+  },
+  {
+   "key": "phenom|join.disneycareers.com|10165323",
+   "company": "The Walt Disney Company",
+   "title": "Principal Software Engineer",
+   "lane": "video-streaming-infra",
+   "reason": "manager_no_handson",
+   "note": "about 80% architecture/strategy, 20% hands-on; parks domain; fit 7"
+  },
+  {
+   "key": "custom|foxcareers.com|R50034364",
+   "company": "FOX Sports (Fox Corporation)",
+   "title": "AI Solutions Architect",
+   "lane": "video-streaming-infra",
+   "reason": "core_not_fit",
+   "note": "architect title; requires production ML/computer-vision inference experience"
+  },
+  {
+   "key": "custom|jobs.comcast.com|100133655472",
+   "company": "FreeWheel (Comcast)",
+   "title": "Principal Software Engineer - New York, NY - FreeWheel",
+   "lane": "video-streaming-infra",
+   "reason": "level_unsupported",
+   "note": "15+ years required; oversight/design-review scope with no hands-on coding line or stack"
+  }
+ ],
+ "failed_first_verification": [
+  {
+   "key": "phenom|join.disneycareers.com|10165331",
+   "company": "The Walt Disney Company",
+   "title": "Senior Principal Product Software Engineer - Ad Platforms",
+   "lane": "video-streaming-infra",
+   "fail_reason": "fetch_error",
+   "note": "Could not observe an Apply control in static HTML; the only visible static body text is the closed-job template. Per rule (Apply only after JS = fetch_error; never pass on partial proof) failed. Lead can overrule if its earlier Disney passes used a rendered check. JD, location and posting date are f"
+  },
+  {
+   "key": "phenom|join.disneycareers.com|10165130",
+   "company": "The Walt Disney Company",
+   "title": "Sr Product Software Engineer",
+   "lane": "video-streaming-infra",
+   "fail_reason": "fetch_error",
+   "note": "Could not observe an Apply control in static HTML; the only visible static body text is the closed-job template. Per rule (Apply only after JS = fetch_error; never pass on partial proof) failed. Lead can overrule if its earlier Disney passes used a rendered check. JD, location and posting date are f"
+  },
+  {
+   "key": "phenom|join.disneycareers.com|10164191",
+   "company": "The Walt Disney Company",
+   "title": "Senior Software Engineer",
+   "lane": "video-streaming-infra",
+   "fail_reason": "fetch_error",
+   "note": "Could not observe an Apply control in static HTML; the only visible static body text is the closed-job template. Per rule (Apply only after JS = fetch_error; never pass on partial proof) failed. Lead can overrule if its earlier Disney passes used a rendered check. JD, location and posting date are f"
+  }
+ ],
+ "closed_rows": [],
+ "reverify_inconclusive": [],
+ "stale_rows_reverified": {
+  "rule": "open rows whose last_verified date is on or before 2026-12-04 (run date minus 3 days)",
+  "eligible": 10,
+  "passed": 10,
+  "closed": 0,
+  "inconclusive": 0
+ },
+ "angle_skip_rule": "Skipped for kept<5 in the last two runs: applied-ai-fde, ai-media-voice (treated as covering ai-x-media), vertical-ai-agents (12-06), tracked-boards-delta and funding-90d (12-05). Kept the proven agent-tooling-evals lane (7 on 12-04, 5 on 12-06); chose nyc-companies and video-infra (last run 12-02, outside the window; media lanes are under target) and one untried framing, ai-devtools-qa.",
+ "delta": {
+  "runner": "hosted",
+  "since": "2026-12-04",
+  "postings": 40213,
+  "new_since": 731,
+  "not_seen": 682,
+  "title_strict": 31,
+  "title_loose": 136,
+  "location_ok": 84,
+  "shortlist": 84,
+  "next_since": "2026-12-04",
+  "triaged": 14,
+  "older_window_pool": {
+   "since": "2026-08-01",
+   "postings": 40175,
+   "new_since": 30276,
+   "not_seen": 26856,
+   "title_strict": 1172,
+   "title_loose": 6362,
+   "location_ok": 4677,
+   "shortlist": 4677
+  },
+  "note": "No separate known-board-delta lane ran (four angle lanes used the lane cap). The lead pruned both scans by title, company and location into seed lists for the angle lanes (69 seed rows, 14 of them from the 2026-12-04 window); the rest of that window was screened by title only, so next_since stays 2026-12-04."
+ },
+ "new_keys": [
+  "greenhouse|earnin|7926941",
+  "ashby|rivianvw.tech|d7dfd19f-10af-4a65-abf8-7a09252beaab",
+  "ashby|solstice|095be3ce-8c88-410d-bb9b-98a87bc5fc92",
+  "lever|matchgroup|a658764a-1f7a-4c59-80f2-d922a46b8ba9",
+  "greenhouse|databricks|8927749002",
+  "workday|zillow/Zillow_Group_External|P752123",
+  "workday|workday/Workday|JR-0109507",
+  "workday|salesforce/External_Career_Site|JR359263",
+  "greenhouse|syllo|4374366009",
+  "yc|openspec|LMrta2y-founding-engineer-openspec",
+  "yc|aviator|IrbbNyF-senior-software-engineer-founding-team",
+  "lever|stackhawk|1ceb4a60-1aa2-4cb4-b508-a51d95a4c9ac",
+  "greenhouse|weedmaps77|8932538002",
+  "ashby|forgepoint|7275b030-490b-4265-9f91-e33eaac5d6db",
+  "ashby|rallyuxr|c7b65aa2-4c25-4393-8954-27b2c3d6f0ea",
+  "greenhouse|formationbio|8213738",
+  "ashby|revin|a4b1ad28-50d2-41ae-a090-53f406516e34",
+  "ashby|Headstart|c66f9773-f82c-48a7-8c57-09c47b4324ba"
+ ],
+ "notes": [
+  "Four sourcer lanes in one workflow, one sourcing round; then two independent verifier batches (21 new rows, 10 stale rows) in a second workflow. Verifiers saw only key/company/title/location/url/ats/board/job_id.",
+  "Lead pre-verify drops (6): Zocdoc (C# in the stated build stack), Samsara (required application select agreeing not to use AI tools in the interview; the lead reads this as a no-AI pledge, a proposed reading rather than a stated rule from Nick), FOX AI Solutions Architect (architect, ML/CV inference core), FreeWheel Principal (15+ years, no hands-on line), Disney Principal Orlando (80% architecture), Taskrabbit test-automation manager (no hands-on coding line).",
+  "Three Disney Phenom rows failed first verification as fetch_error: static pages carry JobPosting JSON-LD but the verifier could not observe an Apply control without JavaScript. Not added.",
+  "Lead checked every jd_evidence pair of the 18 new rows: each JD quote was substring-matched against the live JD text (ATS API, Workday cxs, YC props or the saved delta JD) and all matched; cited CV lines were checked against inputs/master_cv.md and loose ones re-cited (Formation Bio, Aviator, Revin, Tinder, Headstart, Zillow, Rivian/VW; one Headstart pair whose quote was a CV line was removed).",
+  "Tinder Staff Engineer, Applied AI is the Match Group Lever posting that failed on 2026-12-06 only because it was labelled Hinge; it is now labelled by the JD brand and verified.",
+  "Firecrawl unavailable; proofs came from Greenhouse/Ashby/Lever public APIs, Workday cxs JSON, YC page props and curl.",
+  "Extra dedup probes for non-GH/Ashby/Lever rows (YC short codes, Workday requisition ids and titles, Databricks id and board|title) found no tracked match; Solstice Fullstack AI JD differs from the tracked Solstice Applied AI, Data Systems JD."
+ ]
+}
