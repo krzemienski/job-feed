@@ -1,0 +1,274 @@
+{
+ "run_id": "2026-12-08",
+ "generated_at": "2026-12-08T06:29:23-05:00",
+ "angles": [
+  {
+   "angle": "agent-tooling-evals",
+   "name": "Agent tooling, evals and agent infrastructure (seeded with unseen postings from the known-board scan)",
+   "seed_rows": 22,
+   "sourced": 11,
+   "sent_to_verify": 8,
+   "kept": 8,
+   "dropped": 3,
+   "dropped_by_reason": {
+    "near_duplicate_of_seen": 1,
+    "rule_legal_clickwrap": 1,
+    "experience_gap": 1
+   }
+  },
+  {
+   "angle": "ai-devtools-qa",
+   "name": "AI developer tooling: coding agents, AI code review, AI testing/QA, developer platforms (seeded from the known-board scan)",
+   "seed_rows": 18,
+   "sourced": 5,
+   "sent_to_verify": 5,
+   "kept": 5,
+   "dropped": 0,
+   "dropped_by_reason": {}
+  },
+  {
+   "angle": "enterprise-ai-workday",
+   "name": "AI and agent platform teams at large US companies via Workday cxs keyword search (untried as a lane)",
+   "seed_rows": 0,
+   "sourced": 12,
+   "sent_to_verify": 9,
+   "kept": 9,
+   "dropped": 3,
+   "dropped_by_reason": {
+    "level_unsupported": 1,
+    "architect_no_handson": 1,
+    "core_not_fit": 1
+   }
+  },
+  {
+   "angle": "founding-funded-startups",
+   "name": "Founding and early-engineer roles at recently funded seed-Series B startups, incl. AI x media (funding lists + YC recent batches)",
+   "seed_rows": 11,
+   "sourced": 2,
+   "sent_to_verify": 2,
+   "kept": 2,
+   "dropped": 0,
+   "dropped_by_reason": {}
+  }
+ ],
+ "totals": {
+  "sourced": 30,
+  "merge_dedup_drops": 0,
+  "duplicate_in_run": 0,
+  "pre_verify_drops": 6,
+  "sent_to_verify": 24,
+  "new": 24,
+  "reverified": 95,
+  "closed": 4,
+  "reverify_inconclusive": 0,
+  "failed_first_verification": 0,
+  "open_in_feed": 173,
+  "closed_in_feed": 9,
+  "rows_in_feed": 182
+ },
+ "top_fail_reasons": [
+  {
+   "reason": "fetch_error",
+   "count": 4,
+   "stage": "stale re-verification (Disney Phenom: status OPEN, Apply control JS-only) -> closed"
+  },
+  {
+   "reason": "near_duplicate_of_seen",
+   "count": 1,
+   "stage": "lead pre-verify"
+  },
+  {
+   "reason": "rule_legal_clickwrap",
+   "count": 1,
+   "stage": "lead pre-verify"
+  },
+  {
+   "reason": "experience_gap",
+   "count": 1,
+   "stage": "lead pre-verify"
+  },
+  {
+   "reason": "level_unsupported",
+   "count": 1,
+   "stage": "lead pre-verify"
+  },
+  {
+   "reason": "architect_no_handson",
+   "count": 1,
+   "stage": "lead pre-verify"
+  },
+  {
+   "reason": "core_not_fit",
+   "count": 1,
+   "stage": "lead pre-verify"
+  }
+ ],
+ "pre_verify_drops": [
+  {
+   "key": "greenhouse|thetradedesk|5297148007",
+   "company": "The Trade Desk",
+   "title": "Sr AI Enablement Engineer",
+   "lane": "agent-tooling-evals",
+   "reason": "near_duplicate_of_seen",
+   "note": "53 of 55 JD sentences identical to the tracked Sr AI Software Engineer posting 5297281007 already in the feed"
+  },
+  {
+   "key": "greenhouse|zscaler|5278553007",
+   "company": "Zscaler",
+   "title": "Senior Staff AI Engineer",
+   "lane": "agent-tooling-evals",
+   "reason": "rule_legal_clickwrap",
+   "note": "required application agreement \"I agree ... to use Confidential Information for the sole purpose of evaluating a position\" (same class as the Everlaw trade-secret clickwrap drop)"
+  },
+  {
+   "key": "workday|nvidia/NVIDIAExternalCareerSite|JR2015726",
+   "company": "NVIDIA",
+   "title": "Principal Software Engineer — Agentic AI Applications and Foundations",
+   "lane": "agent-tooling-evals",
+   "reason": "experience_gap",
+   "note": "JD requires 15+ years of building and operating production software"
+  },
+  {
+   "key": "workday|mastercard/CorporateCareers|R-295260",
+   "company": "Mastercard",
+   "title": "Lead AI Engineer",
+   "lane": "enterprise-ai-workday",
+   "reason": "level_unsupported",
+   "note": "no years line; JD says the role works alongside more senior engineers who set the technical direction"
+  },
+  {
+   "key": "workday|comcast/Comcast_Careers|R450103",
+   "company": "Comcast (FreeWheel)",
+   "title": "Principal Architect, Generative & Agentic AI",
+   "lane": "enterprise-ai-workday",
+   "reason": "architect_no_handson",
+   "note": "architect role producing reference architectures and prototypes, no daily hands-on coding (same reason as FOX/Disney architect drops on 12-07)"
+  },
+  {
+   "key": "workday|ebay/apply|R0074891",
+   "company": "eBay",
+   "title": "Staff Agentic AI Engineer, MTS 2",
+   "lane": "enterprise-ai-workday",
+   "reason": "core_not_fit",
+   "note": "Java/Spring Boot proficiency required; posting URL slug names a different title (MTS-1 Sr Full-stack) than the live title"
+  }
+ ],
+ "failed_first_verification": [],
+ "closed_rows": [
+  {
+   "key": "phenom|join.disneycareers.com|10165134",
+   "company": "The Walt Disney Company",
+   "title": "Sr Software Engineer - AI and Observability",
+   "fail_reason": "fetch_error",
+   "note": "status OPEN in page data; Apply control JS-only (unprovable statically)"
+  },
+  {
+   "key": "phenom|join.disneycareers.com|10162145",
+   "company": "The Walt Disney Company",
+   "title": "Lead tvOS Product Software Engineer (Swift)",
+   "fail_reason": "fetch_error",
+   "note": "status OPEN in page data; Apply control JS-only (unprovable statically)"
+  },
+  {
+   "key": "phenom|join.disneycareers.com|10163810",
+   "company": "The Walt Disney Company",
+   "title": "Sr. Software Engineer - Emerging Technology",
+   "fail_reason": "fetch_error",
+   "note": "status OPEN in page data; Apply control JS-only (unprovable statically)"
+  },
+  {
+   "key": "phenom|join.disneycareers.com|10164682",
+   "company": "The Walt Disney Company",
+   "title": "Principal Software Engineer, Emerging Technology",
+   "fail_reason": "fetch_error",
+   "note": "status OPEN in page data; Apply control JS-only (unprovable statically)"
+  }
+ ],
+ "stale_rows_reverified": {
+  "rule": "open rows whose last_verified date is on or before 2026-12-05 (run date minus 3 days)",
+  "eligible": 99,
+  "passed": 95,
+  "closed": 4,
+  "inconclusive": 0
+ },
+ "angle_skip_rule": "Skipped because they ran in the last two runs and kept fewer than 5: applied-ai-fde, ai-media-voice, vertical-ai-agents (2026-12-06) and video-streaming-infra (2026-12-07). nyc-ai-companies (5 on 12-07, all from scan seeds; own research kept 0) rotated out. agent-tooling-evals and ai-devtools-qa repeated on their yield; enterprise-ai-workday is an untried lane built on the Workday route that gave 3 keeps on 12-07; founding-funded-startups combines funding-90d (last ran 12-05) and founding-agent-startups (12-03). founding-funded-startups kept 2 today (LOW): skip it in the next two runs.",
+ "delta": {
+  "runner": "hosted",
+  "since": "2026-12-04",
+  "postings": 39986,
+  "new_since": 1313,
+  "not_seen": 1228,
+  "title_strict": 58,
+  "title_loose": 268,
+  "location_ok": 186,
+  "shortlist": 186,
+  "next_since": "2026-12-04",
+  "triaged": 16,
+  "older_window_pool": {
+   "since": "2026-08-01",
+   "postings": 39986,
+   "new_since": 30212,
+   "not_seen": 26880,
+   "title_strict": 1171,
+   "title_loose": 6369,
+   "location_ok": 4685,
+   "shortlist": 4685
+  },
+  "note": "No separate known-board-delta lane ran (four angle lanes used the lane cap). The lead filtered both scans by senior engineering title, stack and JD keyword counts into seed lists for three angle lanes (51 seed rows, 16 of them from the 2026-12-04 window); the rest of that window was screened by title only, so next_since stays 2026-12-04."
+ },
+ "siblings": [
+  {
+   "key": "workday|verizon/verizon-careers|R-1103670",
+   "siblings": [
+    "R-1103666",
+    "R-1103928",
+    "R-1103673"
+   ],
+   "note": "same Principal Forward Deployed AI Engineer role reposted; one row published"
+  },
+  {
+   "key": "workday|capitalone/Capital_One|R1003168",
+   "siblings": [
+    "R1003178",
+    "R1003179",
+    "R1006497"
+   ],
+   "note": "near-identical Gen AI Platform Services AI Engineer 4/5 postings; one row published"
+  }
+ ],
+ "new_keys": [
+  "ashby|snowflake|84a3407e-a18c-4c1c-bd74-8e57dbf71c8b",
+  "ashby|snowflake|fe41fd7e-56ad-4bdc-b13f-20adb2542171",
+  "ashby|nubank|cce0d503-c999-48fb-948b-ff3851b2f0a9",
+  "ashby|G2|8e8488d1-22b0-49c0-80a9-76b7774a99f4",
+  "greenhouse|zocdoc|8446987",
+  "workday|nvidia/NVIDIAExternalCareerSite|JR2017340",
+  "workday|nvidia/NVIDIAExternalCareerSite|JR2021231",
+  "greenhouse|sapienceaicorporation|4425299009",
+  "ashby|plotly|b4996190-f3fd-4628-8cce-a858f52ed7ee",
+  "ashby|supabase|da282b12-4c4a-4eb1-b983-58543ed58ec5",
+  "ashby|nexxa|21e899e9-9a45-4d34-838b-3b69256a27d7",
+  "greenhouse|keepersecurity|4438839009",
+  "workday|fico/External|32157",
+  "workday|workday/Workday|JR-0110691",
+  "workday|verizon/verizon-careers|R-1103670",
+  "workday|target/targetcareers|R0000482170",
+  "workday|target/targetcareers|R0000480043",
+  "workday|target/targetcareers|R0000475423",
+  "workday|adobe/external_experienced|R173802",
+  "workday|workday/Workday|JR-0111467",
+  "workday|capitalone/Capital_One|R1003168",
+  "workday|expedia/search|R-109437",
+  "ashby|atomic|d0821cab-0812-4a92-8bcd-79e2b5e0502b",
+  "ashby|maxinsights|ae01e20b-353b-4580-bf37-fe0f24cdec55"
+ ],
+ "notes": [
+  "Four sourcer lanes in one workflow, one sourcing round; stale re-verification (99 rows, 4 batches) ran in parallel with sourcing, then 24 new rows were verified in 2 batches. Verifiers saw only key/company/title/location/url/ats/board/job_id and judged rows they did not source.",
+  "Lead pre-verify drops (6): Zscaler (application Confidential Information \"I agree\" clickwrap; dropping it like the 12-05 Everlaw clickwrap is the lead's proposed reading, not a stated rule), NVIDIA Principal (15+ years required), The Trade Desk Sr AI Enablement (retitled twin of a tracked posting, 53 of 55 JD sentences identical), Mastercard Lead AI Engineer (no years line, works under senior engineers who set direction), Comcast/FreeWheel Principal Architect (architect, no daily coding), eBay Staff Agentic AI (Java/Spring required; URL slug names another title).",
+  "Lead substring-checked every jd_evidence quote of the 24 new rows against the live JD (Ashby API, Greenhouse API, Workday cxs) and all matched; cited fact-base lines were checked and four loose citations re-cited (Snowflake Cortex Tools, Zocdoc, MaxInsights, Target).",
+  "Four Disney Phenom rows closed as fetch_error: page data shows status OPEN, but applyUrl is null and Apply is a JavaScript widget; a bounded lookup on Disney's Workday site found none of the ids. Nick may still find these roles live in a browser.",
+  "NVIDIA rows (2) carry a red flag: the JD says applications are accepted \"at least until\" a date that has passed, while Workday canApply was true on 2026-12-08. Keeping them is the lead's proposed reading (a minimum window, not a deadline), not a stated rule from Nick; 12-02 dropped rows whose stated deadline had passed.",
+  "Firecrawl unavailable; proofs came from Greenhouse/Ashby/Lever public APIs, Workday cxs JSON, SuccessFactors/Amazon/YC static pages and curl.",
+  "Workday and Ashby Apply proofs are API-based: Workday cxs canApply true plus a 200 on the public URL; Ashby applyUrl in the posting API plus a 200 on the posting URL. Cloudglue (YC lastActive 9 months) and Sluicebox (mailto Apply) passed re-verification and now carry red flags."
+ ]
+}

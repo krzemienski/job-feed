@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T06:37:16-05:00",
- "run_id": "2026-12-07",
+ "generated_at": "2026-12-08T06:29:23-05:00",
+ "run_id": "2026-12-08",
  "rows": [
   {
    "key": "ashby|yaklabs|c607977d-820e-4be0-b0ac-9d09d04c677c",
@@ -36,12 +36,12 @@
    "lane": "agent-tooling-evals",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:34:12-05:00",
+   "last_verified": "2026-12-08T06:07:22-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:34:12-05:00"
+    "checked_at": "2026-12-08T06:07:22-05:00"
    },
    "level_inferred": true
   },
@@ -81,12 +81,12 @@
    "lane": "agent-tooling-evals",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:00-05:00",
+   "last_verified": "2026-12-08T06:07:25-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:00-05:00"
+    "checked_at": "2026-12-08T06:07:25-05:00"
    },
    "level_inferred": true
   },
@@ -125,12 +125,12 @@
    "lane": "agent-tooling-evals",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:00-05:00",
+   "last_verified": "2026-12-08T06:07:27-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:00-05:00"
+    "checked_at": "2026-12-08T06:07:27-05:00"
    }
   },
   {
@@ -167,12 +167,12 @@
    "lane": "agent-tooling-evals",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:00-05:00",
+   "last_verified": "2026-12-08T06:07:29-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:00-05:00"
+    "checked_at": "2026-12-08T06:07:29-05:00"
    }
   },
   {
@@ -210,12 +210,12 @@
    "lane": "agent-tooling-evals",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:34:12-05:00",
+   "last_verified": "2026-12-08T06:07:29-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:34:12-05:00"
+    "checked_at": "2026-12-08T06:07:29-05:00"
    }
   },
   {
@@ -253,12 +253,12 @@
    "lane": "agent-tooling-evals",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:15-05:00",
+   "last_verified": "2026-12-08T06:07:31-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:15-05:00"
+    "checked_at": "2026-12-08T06:07:31-05:00"
    },
    "level_inferred": true
   },
@@ -296,12 +296,12 @@
    "lane": "agent-tooling-evals",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:00-05:00",
+   "last_verified": "2026-12-08T06:07:33-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:00-05:00"
+    "checked_at": "2026-12-08T06:07:33-05:00"
    },
    "level_inferred": true
   },
@@ -339,12 +339,12 @@
    "lane": "agent-tooling-evals",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:15-05:00",
+   "last_verified": "2026-12-08T06:07:36-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:15-05:00"
+    "checked_at": "2026-12-08T06:07:36-05:00"
    }
   },
   {
@@ -382,12 +382,12 @@
    "lane": "ai-x-media",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:07:37-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:07:37-05:00"
    }
   },
   {
@@ -425,12 +425,12 @@
    "lane": "ai-x-media",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:00-05:00",
+   "last_verified": "2026-12-08T06:07:39-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:00-05:00"
+    "checked_at": "2026-12-08T06:07:39-05:00"
    },
    "level_inferred": true
   },
@@ -469,12 +469,12 @@
    "lane": "ai-x-media",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:15-05:00",
+   "last_verified": "2026-12-08T06:07:41-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:15-05:00"
+    "checked_at": "2026-12-08T06:07:41-05:00"
    },
    "level_inferred": true
   },
@@ -513,12 +513,12 @@
    "lane": "ai-x-media",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:00-05:00",
+   "last_verified": "2026-12-08T06:07:42-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:00-05:00"
+    "checked_at": "2026-12-08T06:07:42-05:00"
    },
    "level_inferred": true
   },
@@ -553,18 +553,19 @@
     "YC page lists US citizen/visa only",
     "Remote options listed are Seattle and Los Angeles, not NYC",
     "Team of 4; '3+ years' bar is below Nick's seniority",
-    "YC shows last activity 9 months ago; posting still live"
+    "YC shows last activity 9 months ago; posting still live",
+    "YC lastActive read 9 months on 2026-12-08 (createdAt 10 months); posting live with Apply button but may be unattended"
    ],
    "us_eligibility_basis": "structured: YC job location \"San Francisco, CA, US / Remote (Seattle, WA, US; Los Angeles, CA, US)\"; company country US",
    "lane": "ai-x-media",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:07:43-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:07:43-05:00"
    }
   },
   {
@@ -603,12 +604,12 @@
    "lane": "ai-x-media",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:07:43-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:07:43-05:00"
    }
   },
   {
@@ -642,12 +643,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:00-05:00",
+   "last_verified": "2026-12-08T06:07:45-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:00-05:00"
+    "checked_at": "2026-12-08T06:07:45-05:00"
    }
   },
   {
@@ -686,12 +687,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:00-05:00",
+   "last_verified": "2026-12-08T06:07:47-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:00-05:00"
+    "checked_at": "2026-12-08T06:07:47-05:00"
    },
    "level_inferred": true
   },
@@ -730,12 +731,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:00-05:00",
+   "last_verified": "2026-12-08T06:07:49-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:00-05:00"
+    "checked_at": "2026-12-08T06:07:49-05:00"
    }
   },
   {
@@ -772,12 +773,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:15-05:00",
+   "last_verified": "2026-12-08T06:07:51-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:15-05:00"
+    "checked_at": "2026-12-08T06:07:51-05:00"
    },
    "level_inferred": true
   },
@@ -815,12 +816,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:34:12-05:00",
+   "last_verified": "2026-12-08T06:07:52-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:34:12-05:00"
+    "checked_at": "2026-12-08T06:07:52-05:00"
    }
   },
   {
@@ -857,12 +858,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:34:12-05:00",
+   "last_verified": "2026-12-08T06:07:52-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:34:12-05:00"
+    "checked_at": "2026-12-08T06:07:52-05:00"
    },
    "level_inferred": true
   },
@@ -899,12 +900,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:00-05:00",
+   "last_verified": "2026-12-08T06:07:53-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:00-05:00"
+    "checked_at": "2026-12-08T06:07:53-05:00"
    }
   },
   {
@@ -942,12 +943,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:34:12-05:00",
+   "last_verified": "2026-12-08T06:07:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:34:12-05:00"
+    "checked_at": "2026-12-08T06:07:54-05:00"
    },
    "level_inferred": true
   },
@@ -984,12 +985,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:34:12-05:00",
+   "last_verified": "2026-12-08T06:07:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:34:12-05:00"
+    "checked_at": "2026-12-08T06:07:54-05:00"
    }
   },
   {
@@ -1026,12 +1027,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:00-05:00",
+   "last_verified": "2026-12-08T06:07:56-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:00-05:00"
+    "checked_at": "2026-12-08T06:07:56-05:00"
    },
    "level_inferred": true
   },
@@ -1073,12 +1074,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:15-05:00",
+   "last_verified": "2026-12-08T06:07:57-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:15-05:00"
+    "checked_at": "2026-12-08T06:07:57-05:00"
    },
    "level_inferred": true
   },
@@ -1116,12 +1117,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:15-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:15-05:00"
+    "checked_at": "2026-12-08T06:10:00-05:00"
    },
    "level_inferred": true
   },
@@ -1159,12 +1160,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:34:12-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:34:12-05:00"
+    "checked_at": "2026-12-08T06:10:00-05:00"
    },
    "level_inferred": true
   },
@@ -1202,12 +1203,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:00-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:00-05:00"
+    "checked_at": "2026-12-08T06:10:00-05:00"
    },
    "level_inferred": true
   },
@@ -1246,12 +1247,12 @@
    "lane": "fubo-network",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:10:00-05:00"
    }
   },
   {
@@ -1285,12 +1286,12 @@
    "lane": "fubo-network",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:34:12-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:34:12-05:00"
+    "checked_at": "2026-12-08T06:10:00-05:00"
    }
   },
   {
@@ -1320,12 +1321,12 @@
    "lane": "fubo-network",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:34:12-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:34:12-05:00"
+    "checked_at": "2026-12-08T06:10:00-05:00"
    }
   },
   {
@@ -1361,12 +1362,12 @@
    "lane": "fubo-network",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:10:00-05:00"
    }
   },
   {
@@ -1402,12 +1403,12 @@
    "lane": "fubo-network",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:10:00-05:00"
    }
   },
   {
@@ -1443,12 +1444,12 @@
    "lane": "fubo-network",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:10:00-05:00"
    }
   },
   {
@@ -1484,12 +1485,12 @@
    "lane": "fubo-network",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:10:00-05:00"
    }
   },
   {
@@ -1521,12 +1522,12 @@
    "lane": "fubo-network",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:10:00-05:00"
    }
   },
   {
@@ -1558,12 +1559,12 @@
    "lane": "fubo-network",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:10:00-05:00"
    }
   },
   {
@@ -1646,12 +1647,12 @@
    "lane": "fubo-network",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:10:00-05:00"
    }
   },
   {
@@ -1687,12 +1688,12 @@
    "lane": "fubo-network",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:15-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:15-05:00"
+    "checked_at": "2026-12-08T06:10:00-05:00"
    }
   },
   {
@@ -1723,19 +1724,22 @@
    ],
    "red_flags": [
     "Requires 3+ years PyTorch/TensorFlow ML deployment (gap)",
-    "Posting links Disney's candidate AI-use guidance (no AI in assessments or live interview answers)"
+    "Posting links Disney's candidate AI-use guidance (no AI in assessments or live interview answers)",
+    "Closed 2026-12-08 on fetch_error: phApp.ddo status OPEN and JD present, but applyUrl is null and the Apply control renders only with JavaScript, so it could not be proven statically"
    ],
    "us_eligibility_basis": "structured: Disney page title/location \"New York, New York, United States of America\"",
    "lane": "fubo-network",
-   "status": "open",
+   "status": "closed",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
-    "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
-   }
+    "apply_control": false,
+    "checked_at": "2026-12-08T06:10:00-05:00"
+   },
+   "closed_at": "2026-12-08T06:10:00-05:00",
+   "fail_reason": "fetch_error"
   },
   {
    "key": "phenom|join.disneycareers.com|10162145",
@@ -1765,19 +1769,22 @@
    ],
    "red_flags": [
     "Posted location Bristol CT; New York appears only in the pay band",
-    "Posting links Disney's candidate AI-use guidance (no AI in assessments or live interview answers)"
+    "Posting links Disney's candidate AI-use guidance (no AI in assessments or live interview answers)",
+    "Closed 2026-12-08 on fetch_error: phApp.ddo status OPEN and JD present, but applyUrl is null and the Apply control renders only with JavaScript, so it could not be proven statically"
    ],
    "us_eligibility_basis": "structured: Disney page title/location \"Bristol, Connecticut, United States of America\"",
    "lane": "fubo-network",
-   "status": "open",
+   "status": "closed",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
-    "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
-   }
+    "apply_control": false,
+    "checked_at": "2026-12-08T06:10:00-05:00"
+   },
+   "closed_at": "2026-12-08T06:10:00-05:00",
+   "fail_reason": "fetch_error"
   },
   {
    "key": "phenom|join.disneycareers.com|10163810",
@@ -1807,19 +1814,22 @@
    ],
    "red_flags": [
     "On-site Burbank CA; no relocation stated",
-    "Posting links Disney's candidate AI-use guidance (no AI in assessments or live interview answers)"
+    "Posting links Disney's candidate AI-use guidance (no AI in assessments or live interview answers)",
+    "Closed 2026-12-08 on fetch_error: phApp.ddo status OPEN and JD present, but applyUrl is null and the Apply control renders only with JavaScript, so it could not be proven statically"
    ],
    "us_eligibility_basis": "structured: Disney page title/location \"Burbank, California, United States of America\"",
    "lane": "fubo-network",
-   "status": "open",
+   "status": "closed",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
-    "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
-   }
+    "apply_control": false,
+    "checked_at": "2026-12-08T06:10:00-05:00"
+   },
+   "closed_at": "2026-12-08T06:10:00-05:00",
+   "fail_reason": "fetch_error"
   },
   {
    "key": "phenom|join.disneycareers.com|10164682",
@@ -1849,19 +1859,22 @@
    ],
    "red_flags": [
     "On-site Glendale CA or Orlando FL; theme-park (Disney Experiences) not streaming domain",
-    "Posting links Disney's candidate AI-use guidance (no AI in assessments or live interview answers)"
+    "Posting links Disney's candidate AI-use guidance (no AI in assessments or live interview answers)",
+    "Closed 2026-12-08 on fetch_error: phApp.ddo status OPEN and JD present, but applyUrl is null and the Apply control renders only with JavaScript, so it could not be proven statically"
    ],
    "us_eligibility_basis": "structured: Disney page title/location \"Glendale, California, United States of America\"",
    "lane": "fubo-network",
-   "status": "open",
+   "status": "closed",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
-    "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
-   }
+    "apply_control": false,
+    "checked_at": "2026-12-08T06:10:00-05:00"
+   },
+   "closed_at": "2026-12-08T06:10:00-05:00",
+   "fail_reason": "fetch_error"
   },
   {
    "key": "pinpoint|reactor-inc|572316",
@@ -1942,12 +1955,12 @@
    "lane": "funding-90d",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:10:00-05:00"
    }
   },
   {
@@ -1984,12 +1997,12 @@
    "lane": "funding-90d",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:00-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:00-05:00"
+    "checked_at": "2026-12-08T06:10:00-05:00"
    },
    "level_inferred": true
   },
@@ -2026,12 +2039,12 @@
    "lane": "funding-90d",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:00-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:00-05:00"
+    "checked_at": "2026-12-08T06:10:00-05:00"
    },
    "level_inferred": true
   },
@@ -2069,12 +2082,12 @@
    "lane": "funding-90d",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:15-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:15-05:00"
+    "checked_at": "2026-12-08T06:10:00-05:00"
    }
   },
   {
@@ -2111,12 +2124,12 @@
    "lane": "funding-90d",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:15-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:15-05:00"
+    "checked_at": "2026-12-08T06:10:00-05:00"
    },
    "level_inferred": true
   },
@@ -2154,12 +2167,12 @@
    "lane": "funding-90d",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:15-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:15-05:00"
+    "checked_at": "2026-12-08T06:10:00-05:00"
    },
    "level_inferred": true
   },
@@ -2197,12 +2210,12 @@
    "lane": "funding-90d",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:34:12-05:00",
+   "last_verified": "2026-12-08T06:10:00-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:34:12-05:00"
+    "checked_at": "2026-12-08T06:10:00-05:00"
    }
   },
   {
@@ -2239,12 +2252,12 @@
    "lane": "funding-90d",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:00-05:00",
+   "last_verified": "2026-12-08T06:07:22-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:00-05:00"
+    "checked_at": "2026-12-08T06:07:22-05:00"
    },
    "level_inferred": true
   },
@@ -2406,12 +2419,12 @@
    "lane": "nyc-companies",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:00-05:00",
+   "last_verified": "2026-12-08T06:07:24-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:00-05:00"
+    "checked_at": "2026-12-08T06:07:24-05:00"
    },
    "level_inferred": true
   },
@@ -2446,12 +2459,12 @@
    "lane": "nyc-companies",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:00-05:00",
+   "last_verified": "2026-12-08T06:07:25-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:00-05:00"
+    "checked_at": "2026-12-08T06:07:25-05:00"
    },
    "level_inferred": true
   },
@@ -2486,12 +2499,12 @@
    "lane": "vc-yc-boards",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:15-05:00",
+   "last_verified": "2026-12-08T06:07:26-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:15-05:00"
+    "checked_at": "2026-12-08T06:07:26-05:00"
    }
   },
   {
@@ -2527,12 +2540,12 @@
    "lane": "vc-yc-boards",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:00-05:00",
+   "last_verified": "2026-12-08T06:07:27-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:00-05:00"
+    "checked_at": "2026-12-08T06:07:27-05:00"
    }
   },
   {
@@ -2568,12 +2581,12 @@
    "lane": "vc-yc-boards",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:15-05:00",
+   "last_verified": "2026-12-08T06:07:29-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:15-05:00"
+    "checked_at": "2026-12-08T06:07:29-05:00"
    }
   },
   {
@@ -2610,12 +2623,12 @@
    "lane": "vc-yc-boards",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:15-05:00",
+   "last_verified": "2026-12-08T06:07:30-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:15-05:00"
+    "checked_at": "2026-12-08T06:07:30-05:00"
    }
   },
   {
@@ -2651,12 +2664,12 @@
    "lane": "vc-yc-boards",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:15-05:00",
+   "last_verified": "2026-12-08T06:07:31-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:15-05:00"
+    "checked_at": "2026-12-08T06:07:31-05:00"
    }
   },
   {
@@ -2693,12 +2706,12 @@
    "lane": "vc-yc-boards",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:15-05:00",
+   "last_verified": "2026-12-08T06:07:32-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:15-05:00"
+    "checked_at": "2026-12-08T06:07:32-05:00"
    }
   },
   {
@@ -2735,12 +2748,12 @@
    "lane": "vc-yc-boards",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:00-05:00",
+   "last_verified": "2026-12-08T06:07:33-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:00-05:00"
+    "checked_at": "2026-12-08T06:07:33-05:00"
    }
   },
   {
@@ -2777,12 +2790,12 @@
    "lane": "vc-yc-boards",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:00-05:00",
+   "last_verified": "2026-12-08T06:07:34-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:00-05:00"
+    "checked_at": "2026-12-08T06:07:34-05:00"
    }
   },
   {
@@ -2820,12 +2833,12 @@
    "lane": "vc-yc-boards",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:15-05:00",
+   "last_verified": "2026-12-08T06:07:35-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:15-05:00"
+    "checked_at": "2026-12-08T06:07:35-05:00"
    },
    "level_inferred": true
   },
@@ -2863,12 +2876,12 @@
    "lane": "vc-yc-boards",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:00-05:00",
+   "last_verified": "2026-12-08T06:07:36-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:00-05:00"
+    "checked_at": "2026-12-08T06:07:36-05:00"
    },
    "level_inferred": true
   },
@@ -2906,12 +2919,12 @@
    "lane": "video-infra",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:34:12-05:00",
+   "last_verified": "2026-12-08T06:07:37-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:34:12-05:00"
+    "checked_at": "2026-12-08T06:07:37-05:00"
    }
   },
   {
@@ -2948,12 +2961,12 @@
    "lane": "video-infra",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:15-05:00",
+   "last_verified": "2026-12-08T06:07:38-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:15-05:00"
+    "checked_at": "2026-12-08T06:07:38-05:00"
    }
   },
   {
@@ -2986,12 +2999,12 @@
    "lane": "video-infra",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:07:38-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:07:38-05:00"
    }
   },
   {
@@ -3028,12 +3041,12 @@
    "lane": "video-infra",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:07:39-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:07:39-05:00"
    }
   },
   {
@@ -3070,12 +3083,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:34:12-05:00",
+   "last_verified": "2026-12-08T06:07:39-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:34:12-05:00"
+    "checked_at": "2026-12-08T06:07:39-05:00"
    },
    "level_inferred": true,
    "level_quote": "Own the technical delivery cycle: scoping, architecture, coding, testing, deployment, and handoff"
@@ -3115,12 +3128,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:15-05:00",
+   "last_verified": "2026-12-08T06:07:40-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:15-05:00"
+    "checked_at": "2026-12-08T06:07:40-05:00"
    }
   },
   {
@@ -3158,12 +3171,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:15-05:00",
+   "last_verified": "2026-12-08T06:07:42-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:15-05:00"
+    "checked_at": "2026-12-08T06:07:42-05:00"
    },
    "level_inferred": true,
    "level_quote": "Drive the Agent Development Life Cycle (ADLC): You'll have complete ownership and autonomy from initial pilot through deployment and continuous iteration."
@@ -3203,12 +3216,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:00-05:00",
+   "last_verified": "2026-12-08T06:07:42-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:00-05:00"
+    "checked_at": "2026-12-08T06:07:42-05:00"
    },
    "level_inferred": true,
    "level_quote": "You have 5+ years as a Full-Stack Engineer, with a track record of shipping production code in complex environments"
@@ -3248,12 +3261,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:34:12-05:00",
+   "last_verified": "2026-12-08T06:07:43-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:34:12-05:00"
+    "checked_at": "2026-12-08T06:07:43-05:00"
    },
    "level_inferred": true,
    "level_quote": "You'll own the technical relationship across the customer lifecycle"
@@ -3293,12 +3306,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:34:12-05:00",
+   "last_verified": "2026-12-08T06:07:43-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:34:12-05:00"
+    "checked_at": "2026-12-08T06:07:43-05:00"
    },
    "level_inferred": true,
    "level_quote": "you'll work in small teams to own delivery of high stakes projects with clients."
@@ -3337,12 +3350,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:15-05:00",
+   "last_verified": "2026-12-08T06:07:44-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:15-05:00"
+    "checked_at": "2026-12-08T06:07:44-05:00"
    },
    "level_inferred": true,
    "level_quote": "Own deployments end to end."
@@ -3387,12 +3400,12 @@
    "lane": "devtools-data-infra",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:34:12-05:00",
+   "last_verified": "2026-12-08T06:07:44-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:34:12-05:00"
+    "checked_at": "2026-12-08T06:07:44-05:00"
    },
    "level_inferred": true,
    "level_quote": "Own the production bar on prototypes that graduate into Tailscale's product surface area"
@@ -3424,18 +3437,19 @@
     ]
    ],
    "red_flags": [
-    "Apply by email (talent@sluicebox.ai) with CV plus one example of a production LLM/agent system; no ATS; no comp stated"
+    "Apply by email (talent@sluicebox.ai) with CV plus one example of a production LLM/agent system; no ATS; no comp stated",
+    "Apply is a mailto link in a How-to-apply section (no ATS form), observed 2026-12-08"
    ],
    "us_eligibility_basis": "jd_text: page header \"Location United States, remote\"; \"We are remote-first and hire across the United States.\"",
    "lane": "remote-niche-boards",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:34:12-05:00",
+   "last_verified": "2026-12-08T06:08:54-05:00",
    "verify": {
     "ats_http": 200,
-    "id_present": null,
+    "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:34:12-05:00"
+    "checked_at": "2026-12-08T06:08:54-05:00"
    },
    "level_inferred": false
   },
@@ -3473,12 +3487,12 @@
    "lane": "remote-niche-boards",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:34:12-05:00",
+   "last_verified": "2026-12-08T06:08:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:34:12-05:00"
+    "checked_at": "2026-12-08T06:08:54-05:00"
    },
    "level_inferred": false
   },
@@ -3518,12 +3532,12 @@
    "lane": "remote-niche-boards",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:08:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:08:54-05:00"
    },
    "level_inferred": false
   },
@@ -3561,12 +3575,12 @@
    "lane": "remote-niche-boards",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:15-05:00",
+   "last_verified": "2026-12-08T06:08:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:15-05:00"
+    "checked_at": "2026-12-08T06:08:54-05:00"
    },
    "level_inferred": true,
    "level_quote": "Own test plans and release gates for agentic features in our desktop voice AI apps"
@@ -3608,12 +3622,12 @@
    "lane": "remote-niche-boards",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:34:12-05:00",
+   "last_verified": "2026-12-08T06:08:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:34:12-05:00"
+    "checked_at": "2026-12-08T06:08:54-05:00"
    },
    "level_inferred": true,
    "level_quote": "Architect and implement a robust agentic framework that supports tool use, context retrieval, memory, and planning"
@@ -3652,12 +3666,12 @@
    "lane": "remote-niche-boards",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:34:12-05:00",
+   "last_verified": "2026-12-08T06:08:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:34:12-05:00"
+    "checked_at": "2026-12-08T06:08:54-05:00"
    },
    "level_inferred": false
   },
@@ -3697,12 +3711,12 @@
    "lane": "streaming-ai-domain",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-05T06:33:15-05:00",
+   "last_verified": "2026-12-08T06:08:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:33:15-05:00"
+    "checked_at": "2026-12-08T06:08:54-05:00"
    },
    "level_inferred": false
   },
@@ -4682,12 +4696,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-05",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:08:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:08:54-05:00"
    }
   },
   {
@@ -4727,12 +4741,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-05",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:08:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:08:54-05:00"
    }
   },
   {
@@ -4770,12 +4784,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-05",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:08:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:08:54-05:00"
    }
   },
   {
@@ -4812,12 +4826,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-05",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:08:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:08:54-05:00"
    }
   },
   {
@@ -4855,12 +4869,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-05",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:08:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:08:54-05:00"
    },
    "level_inferred": true,
    "level_quote": "\"5+ years in a client-facing technical role\" and \"7-8+ total years of experience working in software engineering and/or solutions consulting\" (title FDE II)"
@@ -4901,12 +4915,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-05",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:08:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:08:54-05:00"
    }
   },
   {
@@ -4945,12 +4959,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-05",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:08:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:08:54-05:00"
    },
    "level_inferred": true,
    "level_quote": "\"5+ years of professional software engineering experience, with demonstrated ownership across both frontend and backend systems.\" and \"Own the technical architecture of the products you build\""
@@ -4993,12 +5007,12 @@
    "lane": "funding-90d",
    "status": "open",
    "first_seen": "2026-12-05",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:08:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:08:54-05:00"
    }
   },
   {
@@ -5037,12 +5051,12 @@
    "lane": "tracked-boards-delta",
    "status": "open",
    "first_seen": "2026-12-05",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:08:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:08:54-05:00"
    }
   },
   {
@@ -5079,12 +5093,12 @@
    "lane": "tracked-boards-delta",
    "status": "open",
    "first_seen": "2026-12-05",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:08:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:08:54-05:00"
    }
   },
   {
@@ -5123,12 +5137,12 @@
    "lane": "tracked-boards-delta",
    "status": "open",
    "first_seen": "2026-12-05",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:08:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:08:54-05:00"
    }
   },
   {
@@ -5169,12 +5183,12 @@
    "lane": "vertical-ai-agents",
    "status": "open",
    "first_seen": "2026-12-05",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:08:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:08:54-05:00"
    },
    "level_inferred": true,
    "level_quote": "The runtime, contracts, and eval framework that every agentic capability at Stand is built on. Not one agent. The framework that enabled the team to build and manage hundreds of them"
@@ -5215,12 +5229,12 @@
    "lane": "vertical-ai-agents",
    "status": "open",
    "first_seen": "2026-12-05",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:08:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:08:54-05:00"
    },
    "level_inferred": true,
    "level_quote": "We're looking for a Staff Software Engineer to help architect, build, and productize our AI/ML infrastructure. (10+ years experience building and scaling complex, distributed systems)"
@@ -5262,12 +5276,12 @@
    "lane": "vertical-ai-agents",
    "status": "open",
    "first_seen": "2026-12-05",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:08:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:08:54-05:00"
    }
   },
   {
@@ -5306,12 +5320,12 @@
    "lane": "vertical-ai-agents",
    "status": "open",
    "first_seen": "2026-12-05",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:08:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:08:54-05:00"
    }
   },
   {
@@ -5351,12 +5365,12 @@
    "lane": "vertical-ai-agents",
    "status": "open",
    "first_seen": "2026-12-05",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:08:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:08:54-05:00"
    }
   },
   {
@@ -5395,12 +5409,12 @@
    "lane": "vertical-ai-agents",
    "status": "open",
    "first_seen": "2026-12-05",
-   "last_verified": "2026-12-05T06:40:00-05:00",
+   "last_verified": "2026-12-08T06:08:54-05:00",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-05T06:40:00-05:00"
+    "checked_at": "2026-12-08T06:08:54-05:00"
    }
   },
   {
@@ -6824,6 +6838,975 @@
    },
    "level_inferred": false,
    "level_quote": "3+ years managing engineers ... 5+ years in software engineering, deep enough to review designs and challenge the team's approach. Hands-on with Python."
+  },
+  {
+   "key": "ashby|snowflake|84a3407e-a18c-4c1c-bd74-8e57dbf71c8b",
+   "company": "Snowflake",
+   "title": "Senior Software Engineer - Cortex Tools",
+   "location": "US-CA-Menlo Park (Hybrid)",
+   "url": "https://jobs.ashbyhq.com/snowflake/84a3407e-a18c-4c1c-bd74-8e57dbf71c8b",
+   "ats": "ashby",
+   "board": "snowflake",
+   "job_id": "84a3407e-a18c-4c1c-bd74-8e57dbf71c8b",
+   "comp": "$230,000 – $330,625",
+   "fit": 8,
+   "why_fit": "Cortex Tools is the MCP/tool-governance layer for Snowflake agents; matches Nick's agent harness and tool-calling work, TypeScript/Go stack fits; gap: no prior enterprise authn/authz platform.",
+   "jd_evidence": [
+    [
+     "Cortex Tools builds the systems that let AI agents take action: discovering tools, accessing data, calling APIs, and completing real-world workflows securely and reliably.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Deep hands-on coding ability in at least one of TypeScript, Go, or Java.",
+     "inputs/master_cv.md:27"
+    ]
+   ],
+   "red_flags": [],
+   "us_eligibility_basis": "structured: Ashby address is Menlo Park, California, United States (workplaceType Hybrid, isRemote true, no secondaryLocations); JSON-LD jobLocation is Menlo Park, CA, United States.",
+   "lane": "agent-tooling-evals",
+   "level_inferred": false,
+   "level_quote": "5+ years of industry experience building production software, distributed systems, or developer platforms preferred",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08T06:28:47-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-08T06:28:47-05:00"
+   }
+  },
+  {
+   "key": "ashby|snowflake|fe41fd7e-56ad-4bdc-b13f-20adb2542171",
+   "company": "Snowflake",
+   "title": "Senior Forward Deployed Engineer, Applied AI",
+   "location": "US-CA-Menlo Park; US-WA-Bellevue",
+   "url": "https://jobs.ashbyhq.com/snowflake/fe41fd7e-56ad-4bdc-b13f-20adb2542171",
+   "ats": "ashby",
+   "board": "snowflake",
+   "job_id": "fe41fd7e-56ad-4bdc-b13f-20adb2542171",
+   "comp": "$200K – $287.5K",
+   "fit": 7,
+   "why_fit": "Hands-on technical lead owning agent eval frameworks, golden datasets and eval harnesses for customer AI programs, leading 2-4 engineers; gap: customer-facing with 25% onsite travel and Menlo Park/Bellevue only.",
+   "jd_evidence": [
+    [
+     "Hands-on experience defining quality metrics and evaluation frameworks for LLM or agent systems, and using evals to systematically improve quality over time.",
+     "inputs/master_cv.md:23"
+    ],
+    [
+     "7+ years of professional software engineering experience.",
+     "inputs/master_cv.md:10"
+    ]
+   ],
+   "red_flags": [
+    "customer-facing role with at least 25% onsite travel",
+    "on-site Menlo Park/Bellevue, no remote option listed"
+   ],
+   "us_eligibility_basis": "structured: Ashby address is Menlo Park, California, United States and secondaryLocations lists US-WA-Bellevue (Bellevue, Washington, United States).",
+   "lane": "agent-tooling-evals",
+   "level_inferred": false,
+   "level_quote": "7+ years of professional software engineering experience",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08T06:28:47-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-08T06:28:47-05:00"
+   }
+  },
+  {
+   "key": "ashby|nubank|cce0d503-c999-48fb-948b-ff3851b2f0a9",
+   "company": "Nubank (Nu)",
+   "title": "Staff Software Engineer, Product Workflow Reinvention",
+   "location": "Palo Alto, CA; Virginia; Miami, FL (Hybrid, 2 days/week at a US hub; other listed locations are in Latin America)",
+   "url": "https://jobs.ashbyhq.com/nubank/cce0d503-c999-48fb-948b-ff3851b2f0a9",
+   "ats": "ashby",
+   "board": "nubank",
+   "job_id": "cce0d503-c999-48fb-948b-ff3851b2f0a9",
+   "comp": "not stated",
+   "fit": 8,
+   "why_fit": "Foundational Staff engineer building an AI-native agent orchestration layer with evaluation harnesses and spec-to-agent workflows; direct match to Nick's harness/validation-gate/planning-loop work.",
+   "jd_evidence": [
+    [
+     "Design agentic workflows, evaluation harnesses, and integration patterns that turn frontier models into practical velocity multipliers.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Evaluation harnesses and integration patterns let LLM agents perform complex build tasks reliably",
+     "inputs/master_cv.md:23"
+    ]
+   ],
+   "red_flags": [
+    "hybrid 2 days/week at a US hub office",
+    "recruiting process may use AI-enabled tools"
+   ],
+   "us_eligibility_basis": "structured: Ashby address is Palo Alto, California, United States; secondaryLocations include Virginia and Miami; JSON-LD applicantLocationRequirements include United States.",
+   "lane": "agent-tooling-evals",
+   "level_inferred": false,
+   "level_quote": "title: Staff Software Engineer, Product Workflow Reinvention",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08T06:28:47-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-08T06:28:47-05:00"
+   }
+  },
+  {
+   "key": "ashby|G2|8e8488d1-22b0-49c0-80a9-76b7774a99f4",
+   "company": "G2",
+   "title": "Senior Software Engineer",
+   "location": "Austin, TX (Hybrid)",
+   "url": "https://jobs.ashbyhq.com/G2/8e8488d1-22b0-49c0-80a9-76b7774a99f4",
+   "ats": "ashby",
+   "board": "G2",
+   "job_id": "8e8488d1-22b0-49c0-80a9-76b7774a99f4",
+   "comp": "$155K – $185K",
+   "fit": 7,
+   "why_fit": "Builds agent-powered products with model-based evals and agent tracing while directing coding agents (Claude Code) daily, which is exactly Nick's agentic-engineering practice; gap: full-stack product work (React/Next) and mid-range comp.",
+   "jd_evidence": [
+    [
+     "Design and build agents that apply prompts, context, tools, and model reasoning to fulfill user journeys, generate content, and automate processes",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Comfort working AI-first: delegating implementation to AI agents (e.g., Claude Code, Codex, Opencode, Pi), reviewing outcomes",
+     "inputs/master_cv.md:10"
+    ]
+   ],
+   "red_flags": [
+    "Ashby lists Austin, TX with isRemote true (workplaceType Hybrid); JD says in-person technical partner",
+    "comp $155-185K is modest for the level"
+   ],
+   "us_eligibility_basis": "structured: Ashby address is Austin, Texas (JSON-LD jobLocation Austin, Texas; salary currency USD); workplaceType Hybrid, isRemote true.",
+   "lane": "agent-tooling-evals",
+   "level_inferred": false,
+   "level_quote": "5-8 years of experience working as a Software Engineer",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08T06:28:47-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-08T06:28:47-05:00"
+   }
+  },
+  {
+   "key": "greenhouse|zocdoc|8446987",
+   "company": "Zocdoc",
+   "title": "Staff Software Engineer, Zo",
+   "location": "New York, NY",
+   "url": "https://job-boards.greenhouse.io/zocdoc/jobs/8446987",
+   "ats": "greenhouse",
+   "board": "zocdoc",
+   "job_id": "8446987",
+   "comp": "$210,000 - $285,000 (NYC base)",
+   "fit": 8,
+   "why_fit": "Technical lead for a production voice AI agent (Python/TypeScript/AWS) with per-call evals, latency and reliability work, NYC Soho hybrid; Nick brings agent evals/harness plus real-time media reliability from fubo.",
+   "jd_evidence": [
+    [
+     "Improving how Zo performs on real calls: latency, reliability, evals, and adapting as models and providers change.",
+     "inputs/master_cv.md:23"
+    ],
+    [
+     "7+ years of software engineering experience building and scaling backend systems, APIs and integrations.",
+     "inputs/master_cv.md:10"
+    ]
+   ],
+   "red_flags": [
+    "office-based hybrid at Soho NYC; application asks to confirm willingness to work from office"
+   ],
+   "us_eligibility_basis": "structured: Greenhouse location is New York, NY and the JD pay line reads 'NYC Base Salary Range $210,000 - $285,000 USD'; benefits line says hybrid at the Soho location.",
+   "lane": "agent-tooling-evals",
+   "level_inferred": false,
+   "level_quote": "7+ years of software engineering experience building and scaling backend systems, APIs and",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08T06:28:47-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-08T06:28:47-05:00"
+   }
+  },
+  {
+   "key": "workday|nvidia/NVIDIAExternalCareerSite|JR2017340",
+   "company": "NVIDIA",
+   "title": "Senior Software Engineer, Agentic AI",
+   "location": "Santa Clara, CA; also Austin TX, Durham NC, Remote NC/TX/NY",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer--Agentic-AI_JR2017340",
+   "ats": "workday",
+   "board": "nvidia/NVIDIAExternalCareerSite",
+   "job_id": "JR2017340",
+   "comp": "$187,500-$364,000 (Level 4); $232,500-$442,000 (Level 5)",
+   "fit": 8,
+   "why_fit": "Builds core libraries and tools that optimize agent harnesses and frameworks, backed by evaluations and benchmarking; direct match to Nick's harness/validation work; Python/Go/Node stack; JD lists Rust as an option, not required.",
+   "jd_evidence": [
+    [
+     "Develop open-source libraries and tools which accelerate and optimize agent harnesses and frameworks ensuring top-tier performance, accuracy, quality, and stability.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "8+ years experience in at least one of Rust, Python, Go, or Node.js, with working familiarity in at least one more.",
+     "inputs/master_cv.md:27"
+    ]
+   ],
+   "red_flags": [
+    "NVIDIA uses AI tools in its recruiting processes",
+    "JD says applications accepted \"at least until\" a date that has passed; Workday canApply was still true on 2026-12-08"
+   ],
+   "us_eligibility_basis": "structured: Workday cxs location is US, CA, Santa Clara with additionalLocations US TX Austin, US NC Remote, US TX Remote, US NY Remote, US NC Durham; country United States of America.",
+   "lane": "agent-tooling-evals",
+   "level_inferred": false,
+   "level_quote": "8+ years experience in at least one of Rust, Python, Go, or Node.js, with working familiarity in at least one more.",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08T06:28:47-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-08T06:28:47-05:00"
+   }
+  },
+  {
+   "key": "workday|nvidia/NVIDIAExternalCareerSite|JR2021231",
+   "company": "NVIDIA",
+   "title": "Senior Applied AI Engineer",
+   "location": "Santa Clara, CA; also Austin TX, Hillsboro OR, Durham NC, Seattle WA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Applied-AI-Engineer_JR2021231-1",
+   "ats": "workday",
+   "board": "nvidia/NVIDIAExternalCareerSite",
+   "job_id": "JR2021231",
+   "comp": "$157,500-$299,000 (Level 3); $187,500-$364,000 (Level 4)",
+   "fit": 7,
+   "why_fit": "Builds infrastructure for copilots and agentic tools and productionizes LLM agents/workflows, with hands-on coding-agent use; matches Nick's agent infra and Claude Code practice; gap: internal-productivity scope, no eval-specific ask.",
+   "jd_evidence": [
+    [
+     "Design, develop, and improve scalable infrastructure to support the next generation of AI applications, including copilots and agentic tools.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Practical experience building LLM-powered agents or agentic workflows, with hands-on use of Claude Code, OpenAI Codex, Cursor, GitHub Copilot, or equivalent coding agents",
+     "inputs/master_cv.md:10"
+    ]
+   ],
+   "red_flags": [
+    "NVIDIA uses AI tools in its recruiting processes",
+    "JD says applications accepted \"at least until\" a date that has passed; Workday canApply was still true on 2026-12-08"
+   ],
+   "us_eligibility_basis": "structured: Workday cxs location is US, CA, Santa Clara with additionalLocations US TX Austin, US OR Hillsboro, US NC Durham, US WA Seattle; country United States of America.",
+   "lane": "agent-tooling-evals",
+   "level_inferred": false,
+   "level_quote": "with 5+ years of hands-on software engineering experience building production-grade software systems",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08T06:28:47-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-08T06:28:47-05:00"
+   }
+  },
+  {
+   "key": "greenhouse|sapienceaicorporation|4425299009",
+   "company": "Sapience AI",
+   "title": "Applied AI-Agent Engineer",
+   "location": "Seattle, WA or West Coast Remote Preferred",
+   "url": "https://job-boards.greenhouse.io/sapienceaicorporation/jobs/4425299009",
+   "ats": "greenhouse",
+   "board": "sapienceaicorporation",
+   "job_id": "4425299009",
+   "comp": "$204,000 - $216,000 + equity",
+   "fit": 8,
+   "why_fit": "Owns agent orchestration, planning, tool use, guardrails and agent-quality evaluation for a production platform; direct match to Nick's agent harness and validation-gate work; gap: early-stage, West Coast remote preferred.",
+   "jd_evidence": [
+    [
+     "Design and build the agents that let MINERVA understand requests, reason, and take action. Own orchestration, planning, and tool use, and keep it dependable.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Build evaluation for agent quality, including accuracy, groundedness, and safety.",
+     "inputs/master_cv.md:23"
+    ]
+   ],
+   "red_flags": [
+    "West Coast remote preferred; Seattle base",
+    "application asks to describe agentic systems built (2-4 sentences)"
+   ],
+   "us_eligibility_basis": "structured: Greenhouse location is 'Seattle, WA or West Coast Remote Preferred' (US); no non-US location listed.",
+   "lane": "agent-tooling-evals",
+   "level_inferred": true,
+   "level_quote": "Five or more years in software engineering, with strong recent work in applied AI or ML.",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08T06:28:47-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-08T06:28:47-05:00"
+   }
+  },
+  {
+   "key": "ashby|plotly|b4996190-f3fd-4628-8cce-a858f52ed7ee",
+   "company": "Plotly",
+   "title": "Senior Software Engineer, Agentic Automation & Test | Ingénieur·e logiciel senior·e en automatisation agentique et test",
+   "location": "Canada; USA; Remote",
+   "url": "https://jobs.ashbyhq.com/plotly/b4996190-f3fd-4628-8cce-a858f52ed7ee",
+   "ats": "ashby",
+   "board": "plotly",
+   "job_id": "b4996190-f3fd-4628-8cce-a858f52ed7ee",
+   "comp": "not stated",
+   "fit": 9,
+   "why_fit": "Role is agentic CI, AI code-review and release tooling built on Claude/Codex harnesses and agent orchestration, which is Nick's Crucible/Consensus verification work; gaps are Go-primary stack and no Plotly/Dash background.",
+   "jd_evidence": [
+    [
+     "design and build agentic CI, code review, and release tooling that takes on more of that heavy lifting",
+     "inputs/master_cv.md:39"
+    ],
+    [
+     "AI & Agents: Claude, Codex, Gemini, LLM APIs, custom harnesses, and agent orchestration",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Build and maintain the automated test suites and tooling the team relies on",
+     "inputs/master_cv.md:65"
+    ]
+   ],
+   "red_flags": [
+    "bilingual EN/FR posting; Canada listed first, USA as secondary location"
+   ],
+   "us_eligibility_basis": "structured: Ashby secondaryLocations lists USA, workplaceType Remote, and JSON-LD applicantLocationRequirements are United States and Canada; JD says 'Fully remote work environment'.",
+   "lane": "ai-devtools-qa",
+   "level_inferred": false,
+   "level_quote": "Proven production depth (7+ years)",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08T06:28:47-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-08T06:28:47-05:00"
+   }
+  },
+  {
+   "key": "ashby|supabase|da282b12-4c4a-4eb1-b983-58543ed58ec5",
+   "company": "Supabase",
+   "title": "Engineering Productivity Engineer",
+   "location": "Remote, Global",
+   "url": "https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5",
+   "ats": "ashby",
+   "board": "supabase",
+   "job_id": "da282b12-4c4a-4eb1-b983-58543ed58ec5",
+   "comp": "not stated",
+   "fit": 7,
+   "why_fit": "Developer-productivity role that integrates coding agents, automated code review and CI test tooling, and builds skills/plugins for agents, matching Nick's agent-harness and skill-system work; gaps are Rust/monorepo build-cache depth.",
+   "jd_evidence": [
+    [
+     "Evaluate, integrate, and promote AI coding agents and assistants where they deliver real leverage without sacrificing quality or maintainability",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Build and curate the skills, extensions, and plugins that make those tools effective in our codebase",
+     "inputs/master_cv.md:26"
+    ],
+    [
+     "Integrate and optimize code review tooling and automated review",
+     "inputs/master_cv.md:24"
+    ]
+   ],
+   "red_flags": [
+    "global remote, no US-specific location line"
+   ],
+   "us_eligibility_basis": "jd_text: Ashby location is 'Remote, Global' with workplaceType Remote; JD says 'We hire globally. We believe you can do your best work from anywhere.' with no country restriction, so US-based candidates are eligible.",
+   "lane": "ai-devtools-qa",
+   "level_inferred": true,
+   "level_quote": "Have 7+ years of software engineering experience, with a focus on developer productivity, infrastructure, or platform engineering",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08T06:28:47-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-08T06:28:47-05:00"
+   }
+  },
+  {
+   "key": "ashby|nexxa|21e899e9-9a45-4d34-838b-3b69256a27d7",
+   "company": "Nexxa.ai",
+   "title": "Senior Software Development Engineer in Test (SDET), QA - AI Systems",
+   "location": "SF Bay area (Hybrid)",
+   "url": "https://jobs.ashbyhq.com/nexxa/21e899e9-9a45-4d34-838b-3b69256a27d7",
+   "ats": "ashby",
+   "board": "nexxa",
+   "job_id": "21e899e9-9a45-4d34-838b-3b69256a27d7",
+   "comp": "not stated",
+   "fit": 8,
+   "why_fit": "Owns quality for autonomous LLM agents: eval harnesses, regression suites and CI/CD quality gates for agent releases, which is Nick's Crucible/Consensus validation-gate work; gaps are Python-preferred test-framework history and industrial/OT domain.",
+   "jd_evidence": [
+    [
+     "Design, build, and maintain test frameworks, evaluation harnesses, and regression suites for LLM-based agents",
+     "inputs/master_cv.md:23"
+    ],
+    [
+     "integrate them into CI/CD as enforceable quality gates",
+     "inputs/master_cv.md:39"
+    ],
+    [
+     "Establish quality bars, release criteria, and sign-off processes for new agent capabilities",
+     "inputs/master_cv.md:25"
+    ]
+   ],
+   "red_flags": [
+    "Ashby workplaceType Hybrid in SF Bay Area (isRemote true); confirm remote at application"
+   ],
+   "us_eligibility_basis": "structured: Ashby address is Sunnyvale, California, United States (JSON-LD jobLocation Sunnyvale, CA; location label 'SF Bay area').",
+   "lane": "ai-devtools-qa",
+   "level_inferred": false,
+   "level_quote": "5+ years as an SDET, QA engineer, or software engineer with a strong testing focus, with demonstrated ownership of test strategy and automation for complex distributed systems",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08T06:28:47-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-08T06:28:47-05:00"
+   }
+  },
+  {
+   "key": "greenhouse|keepersecurity|4438839009",
+   "company": "Keeper Security",
+   "title": "Senior Software Development Test Engineer (SDET), AI & Automation",
+   "location": "Remote, US",
+   "url": "https://job-boards.greenhouse.io/keepersecurity/jobs/4438839009",
+   "ats": "greenhouse",
+   "board": "keepersecurity",
+   "job_id": "4438839009",
+   "comp": "not stated",
+   "fit": 7,
+   "why_fit": "Embedded SDET on Keeper's AI team building eval harnesses for agents/tool-calling and CI/CD quality gates for non-deterministic AI, matching Nick's validation-gate work; gaps are Playwright/Pytest/TestRail QA tooling and a security-product domain.",
+   "jd_evidence": [
+    [
+     "Develop test harnesses and evaluation workflows for prompts, models, agents, tool-calling workflows and AI-integrated applications",
+     "inputs/master_cv.md:23"
+    ],
+    [
+     "Integrate automated validation and quality gates into CI/CD pipelines using GitHub Actions, Jenkins, GitLab CI or similar platforms",
+     "inputs/master_cv.md:23"
+    ],
+    [
+     "Reduce flaky tests and improve the speed, stability and maintainability of automated test suites",
+     "inputs/master_cv.md:65"
+    ]
+   ],
+   "red_flags": [
+    "requires U.S. Person (citizen or lawful permanent resident) for FedRAMP work",
+    "application asks for compensation expectations"
+   ],
+   "us_eligibility_basis": "structured: Greenhouse location and office are 'Remote, US'; JD says 'This is a 100% remote position, with an opportunity to work a hybrid schedule' for El Dorado Hills, CA or Chicago, IL candidates.",
+   "lane": "ai-devtools-qa",
+   "level_inferred": false,
+   "level_quote": "5+ years of experience in SDET, software development, test automation or another code-intensive quality engineering role",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08T06:28:47-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-08T06:28:47-05:00"
+   }
+  },
+  {
+   "key": "workday|fico/External|32157",
+   "company": "FICO",
+   "title": "Sr/Lead AI Harness Engineer",
+   "location": "Work from Home, United States",
+   "url": "https://fico.wd1.myworkdayjobs.com/External/job/Work-from-Home-United-States/Sr-Lead-AI-Harness-Engineer-_32157",
+   "ats": "workday",
+   "board": "fico/External",
+   "job_id": "32157",
+   "comp": "$105,000 to $165,000 base",
+   "fit": 9,
+   "why_fit": "Harness Engineering for AI coding agents (guides, skills, verification loops, LLM-as-judge review, quality gates) is the exact work behind Nick's Crucible/Consensus/Orbit and skill systems; gap is a large-enterprise analytics employer and comp band on the low side.",
+   "jd_evidence": [
+    [
+     "Build feedback sensors — custom linters, static analysis, structural and architecture-fitness tests, verification loops, and LLM-as-judge reviewers — that catch issues before they reach human reviewers",
+     "inputs/master_cv.md:23"
+    ],
+    [
+     "Build feedforward guides — agent instruction files, reusable skills, architectural rules, reference docs, and codemods — that help agents get it right the first time",
+     "inputs/master_cv.md:26"
+    ],
+    [
+     "Hands-on experience with AI coding agents (e.g. Claude Code, Codex, or similar) and a feel for where they succeed and fail",
+     "inputs/master_cv.md:22"
+    ]
+   ],
+   "red_flags": [
+    "comp band $105-165k is low for a Lead scope",
+    "Workday SPA: Apply proof is cxs canApply true, not static HTML"
+   ],
+   "us_eligibility_basis": "Structured: cxs location 'Work from Home, United States' and country 'United States of America' (JSON-LD addressCountry matches).",
+   "lane": "ai-devtools-qa",
+   "level_inferred": false,
+   "level_quote": "build and own the individual controls that make up that harness, working end-to-end from problem to production",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08T06:27:14-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-08T06:27:14-05:00"
+   }
+  },
+  {
+   "key": "workday|workday/Workday|JR-0110691",
+   "company": "Workday",
+   "title": "Senior Software Development Engineer - AI Tools",
+   "location": "USA, CA, Pleasanton",
+   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Senior-Software-Development-Engineer---AI-Tools_JR-0110691-1",
+   "ats": "workday",
+   "board": "workday/Workday",
+   "job_id": "JR-0110691",
+   "comp": "$151,200 - $226,800",
+   "fit": 9,
+   "why_fit": "Workday AI Tools team builds LLM gateways, MCP registries and AI agents for developer workflow: the same agent-harness/MCP/eval territory as Crucible/Consensus; Python/TS stack matches; gap: no enterprise HRIS background (not needed).",
+   "jd_evidence": [
+    [
+     "Design and build the AI platform layer: LLM gateways, MCP registries, abstraction APIs, and shared infrastructure that teams across Workday build on",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Hands-on experience designing and building AI agents, including fluency with agentic frameworks and patterns such as ReAct",
+     "inputs/master_cv.md:39"
+    ]
+   ],
+   "red_flags": [
+    "Flex Work (hybrid) at Pleasanton CA; relocation not stated",
+    "Comp varies by location tier"
+   ],
+   "us_eligibility_basis": "Structured: cxs country 'United States of America', location 'USA, CA, Pleasanton', remoteType 'Flex' (JSON-LD jobLocationType TELECOMMUTE).",
+   "lane": "enterprise-ai-workday",
+   "level_inferred": false,
+   "level_quote": "5+ years of software engineering experience",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08T06:27:15-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-08T06:27:15-05:00"
+   }
+  },
+  {
+   "key": "workday|verizon/verizon-careers|R-1103670",
+   "company": "Verizon",
+   "title": "Principal Forward Deployed AI Engineer",
+   "location": "Basking Ridge, New Jersey; Alpharetta, Georgia; Irving, Texas; Temple Terrace, Florida",
+   "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Principal-Forward-Deployed-AI-Engineer_R-1103670-1",
+   "ats": "workday",
+   "board": "verizon/verizon-careers",
+   "job_id": "R-1103670",
+   "comp": "$120,500.00 - $231,000.00",
+   "fit": 9,
+   "why_fit": "Principal forward-deployed AI engineer building multi-agent orchestration, eval harnesses and Claude Code-style agent workflows for Verizon business units; direct match to agent harness/eval work; hybrid 3 days/week in office (Basking Ridge NJ is commutable from NYC).",
+   "jd_evidence": [
+    [
+     "Extensive hands-on experience leveraging frontier LLMs (Anthropic Claude, OpenAI, Google Gemini) and agentic developer frameworks (Claude Code, Cursor, Copilot)",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Proven track record implementing both offline evaluation benchmarks and online evaluation/observability pipelines",
+     "inputs/master_cv.md:23"
+    ]
+   ],
+   "red_flags": [
+    "Hybrid: minimum three days per week in office (Basking Ridge NJ primary)",
+    "Same Principal FDAI role reposted as R-1103666, R-1103928, R-1103673 (siblings)"
+   ],
+   "us_eligibility_basis": "Structured: cxs country 'United States of America'; location Basking Ridge, New Jersey plus additionalLocations Alpharetta GA, Irving TX, Temple Terrace FL.",
+   "lane": "enterprise-ai-workday",
+   "level_inferred": false,
+   "level_quote": "Six or more years of relevant experience required",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08T06:27:15-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-08T06:27:15-05:00"
+   }
+  },
+  {
+   "key": "workday|target/targetcareers|R0000482170",
+   "company": "Target",
+   "title": "Sr Engineer - Agentic Developer AI Platform / ThinkTank (Java, LLMs, Gen AI)",
+   "location": "7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445",
+   "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Sr-Engineer---Agentic-Developer-AI-Platform---ThinkTank--Java--LLMs--Gen-AI-_R0000482170",
+   "ats": "workday",
+   "board": "target/targetcareers",
+   "job_id": "R0000482170",
+   "comp": "$98,000.00 - $176,000.00",
+   "fit": 8,
+   "why_fit": "Target Thinktank Agent Platform team builds agent orchestration, evaluation and observability platform: core agent-platform/eval work; Python/Go acceptable; gap: Java/Kotlin preferred stack, onsite-hybrid at Target HQ Minnesota.",
+   "jd_evidence": [
+    [
+     "The Thinktank Agent Platform Team is building Target’s enterprise platform for developing, evaluating, deploying, and operating intelligent AI agents at scale.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Build and enhance evaluation capabilities, including offline and online evaluations, test suites, quality metrics, and agent optimization",
+     "inputs/master_cv.md:23"
+    ]
+   ],
+   "red_flags": [
+    "Hybrid/Flex at Target HQ Brooklyn Park MN; relocation not stated",
+    "Title says Java but JD accepts Java, Kotlin, Go or Python"
+   ],
+   "us_eligibility_basis": "Structured: cxs country 'United States of America', location Brooklyn Park, MN; JD says Hybrid/Flex at Target HQ MN (US-based, not remote).",
+   "lane": "enterprise-ai-workday",
+   "level_inferred": false,
+   "level_quote": "5+ years of experience in backend, platform, or distributed systems engineering",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08T06:27:17-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-08T06:27:17-05:00"
+   }
+  },
+  {
+   "key": "workday|target/targetcareers|R0000480043",
+   "company": "Target",
+   "title": "Lead Forward Deployed Engineer (FDE) - AI Platforms (ML, LLMs, APIs, ML Ops)",
+   "location": "7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445",
+   "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Lead-Forward-Deployed-Engineer--FDE----AI-Platforms--ML--LLMs--APIs--ML-Ops-_R0000480043",
+   "ats": "workday",
+   "board": "target/targetcareers",
+   "job_id": "R0000480043",
+   "comp": "$132,000.00 - $238,000.00",
+   "fit": 8,
+   "why_fit": "Lead forward-deployed engineer on Target AI Platforms: builds and productionizes LLM/agentic apps with evaluation frameworks, remote-or-hybrid possible; matches applied-AI/FDE target; Sr FDE sibling R0000475428.",
+   "jd_evidence": [
+    [
+     "Hands-on experience building and productionizing AI apps using LLMs, agentic architectures, model APIs, retrieval/context patterns, tool integration and evaluation frameworks",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Demonstrated ability to lead complex technical initiatives from design through production, guide architectural decisions, and navigate ambiguous engineering challenges across teams or systems",
+     "inputs/master_cv.md:64"
+    ]
+   ],
+   "red_flags": [
+    "Remote or Hybrid (Flex for Your Day) per posting; default hybrid at Target HQ MN"
+   ],
+   "us_eligibility_basis": "Structured: cxs country 'United States of America', location Brooklyn Park, MN, remoteType 'Remote or Hybrid'.",
+   "lane": "enterprise-ai-workday",
+   "level_inferred": false,
+   "level_quote": "5+ years of software development experience with strong hands-on engineering and programming skills",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08T06:27:18-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-08T06:27:18-05:00"
+   }
+  },
+  {
+   "key": "workday|target/targetcareers|R0000475423",
+   "company": "Target",
+   "title": "Principal Engineer - AI Platform (Forward Deployed Engineering and AI Builder Experience)",
+   "location": "7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445; 100 Mathilda Place,Ste 100 Sunnyvale,CA 94086-6017",
+   "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Principal-Engineer---AI-Platform--Forward-Deployed-Engineering-and-AI-Builder-Experience-_R0000475423",
+   "ats": "workday",
+   "board": "target/targetcareers",
+   "job_id": "R0000475423",
+   "comp": "$168,000.00 - $356,000.00",
+   "fit": 7,
+   "why_fit": "Principal engineer for Target AI Platform builder experience and forward-deployed engineering: SDKs, dev tooling, eval/observability for AI apps; fits agent-platform lane; gap: asks MS/PhD or equivalent industry experience.",
+   "jd_evidence": [
+    [
+     "Experience building developer-facing capabilities such as APIs, SDKs, frameworks, libraries, developer tooling, templates, or self-service platform experiences",
+     "inputs/master_cv.md:39"
+    ],
+    [
+     "Proven ability to mentor and provide technical leadership to senior engineers while influencing architecture and engineering standards without direct authority",
+     "inputs/master_cv.md:64"
+    ]
+   ],
+   "red_flags": [
+    "MS or PhD preferred \"or equivalent industry experience\"",
+    "Remote or Hybrid per posting; default hybrid at Target HQ MN"
+   ],
+   "us_eligibility_basis": "Structured: cxs country 'United States of America', location Brooklyn Park, MN plus additional Sunnyvale, CA, remoteType 'Remote or Hybrid'.",
+   "lane": "enterprise-ai-workday",
+   "level_inferred": false,
+   "level_quote": "8 plus years of experience designing, building, and operating large-scale software platforms, developer platforms, AI/ML systems, or distributed systems in production environments",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08T06:27:19-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-08T06:27:19-05:00"
+   }
+  },
+  {
+   "key": "workday|adobe/external_experienced|R173802",
+   "company": "Adobe",
+   "title": "Senior Engineer, Backend & AI Systems",
+   "location": "San Jose; San Francisco; Seattle; Lehi",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Senior-Engineer--Backend---AI-Systems_R173802-1",
+   "ats": "workday",
+   "board": "adobe/external_experienced",
+   "job_id": "R173802",
+   "comp": "$142,200 - $266,700",
+   "fit": 8,
+   "why_fit": "Adobe incubator team needs a senior backend engineer owning eval infrastructure and agentic workflows on Node/TypeScript, Kubernetes, AWS: direct fit with eval-harness and TS/K8s experience.",
+   "jd_evidence": [
+    [
+     "Own the eval infrastructure by defining what “good” looks like for our AI systems, build evaluation pipelines, and drive quality improvements from signal",
+     "inputs/master_cv.md:23"
+    ],
+    [
+     "6+ years of backend engineering experience, with strong TypeScript/Node.js fundamentals",
+     "inputs/master_cv.md:27"
+    ]
+   ],
+   "red_flags": [
+    "Adobe JD: use of AI or recording tools during live interviews not permitted unless invited (record only)"
+   ],
+   "us_eligibility_basis": "Structured: cxs country 'United States of America', location San Jose plus additionalLocations San Francisco, Seattle, Lehi; JD gives a U.S. pay range of $142,200 - $266,700.",
+   "lane": "enterprise-ai-workday",
+   "level_inferred": false,
+   "level_quote": "6+ years of backend engineering experience, with strong TypeScript/Node.js fundamentals",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08T06:27:20-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-08T06:27:20-05:00"
+   }
+  },
+  {
+   "key": "workday|workday/Workday|JR-0111467",
+   "company": "Workday",
+   "title": "Principal Forward Deployed Engineer (FDE) - Developer Platform",
+   "location": "USA, CA, Pleasanton; USA, GA, Atlanta",
+   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Principal-Forward-Deployed-Engineer_JR-0111467-1",
+   "ats": "workday",
+   "board": "workday/Workday",
+   "job_id": "JR-0111467",
+   "comp": "$206,400 USD - $309,600 USD (primary location); $173,300 - $309,600 (other US)",
+   "fit": 7,
+   "why_fit": "Principal FDE for Workday Developer Platform building custom agents on the Workday Agent Harness for customers: applied-AI/FDE fit with Python/Java hands-on; gap: customer-facing executive engagements and 20% travel.",
+   "jd_evidence": [
+    [
+     "bridge hands-on agent engineering with high-impact customer technical strategy",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Hands-on coding and debugging skills (for example, Python, Java, or similar)",
+     "inputs/master_cv.md:27"
+    ]
+   ],
+   "red_flags": [
+    "Travel up to 20%",
+    "Flex Work, Pleasanton CA or Atlanta GA"
+   ],
+   "us_eligibility_basis": "Structured: cxs country 'United States of America', location USA, CA, Pleasanton plus USA, GA, Atlanta, remoteType 'Flex'; JD lists US location pay ranges.",
+   "lane": "enterprise-ai-workday",
+   "level_inferred": false,
+   "level_quote": "10+ years of experience in Forward Deployed Engineering, Solutions Engineering, Technical Consulting, or Software Development",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08T06:27:21-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-08T06:27:21-05:00"
+   }
+  },
+  {
+   "key": "workday|capitalone/Capital_One|R1003168",
+   "company": "Capital One",
+   "title": "AI Engineer 5 (Gen AI Platform Services: Agentic AI, Guardrails, Evaluation)",
+   "location": "San Francisco,  CA; McLean, VA; Cambridge, MA; San Jose, CA",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Francisco--CA/AI-Engineer-5--Gen-AI-Platform-Services--Agentic-AI--Guardrails--Evaluation-_R1003168-1",
+   "ats": "workday",
+   "board": "capitalone/Capital_One",
+   "job_id": "R1003168",
+   "comp": "$229,900 - $262,400",
+   "fit": 7,
+   "why_fit": "Capital One Gen AI Platform Services team: agents, multi-agent workflows, guardrails and evaluation platform; fits agent-platform/eval; gaps: ML-flavoured 6+ years requirement and bank hybrid on-site policy.",
+   "jd_evidence": [
+    [
+     "Design, develop, test, deploy, and support AI software components including foundation model training, large language model inference, agents and multi-agent workflows",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Experience in building agentic AI systems and agentic workflows",
+     "inputs/master_cv.md:39"
+    ]
+   ],
+   "red_flags": [
+    "Hybrid on-site policy at designated office",
+    "Many near-identical Gen AI Platform Services AI Engineer 4/5 postings (siblings R1003178, R1003179, R1006497)"
+   ],
+   "us_eligibility_basis": "Structured: cxs country 'United States of America', location San Francisco, CA plus McLean VA, Cambridge MA, San Jose CA, New York NY.",
+   "lane": "enterprise-ai-workday",
+   "level_inferred": false,
+   "level_quote": "At least 6 years of experience programming with Python, Go, Scala, CUDA, or Java",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08T06:27:21-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-08T06:27:21-05:00"
+   }
+  },
+  {
+   "key": "workday|expedia/search|R-109437",
+   "company": "Expedia Group",
+   "title": "Senior Software Development Engineer - GenAI",
+   "location": "USA - Illinois - Chicago",
+   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/USA---Illinois---Chicago/Senior-Software-Development-Engineer---GenAI_R-109437-1",
+   "ats": "workday",
+   "board": "expedia/search",
+   "job_id": "R-109437",
+   "comp": "$171,500.00 to $240,000.00",
+   "fit": 7,
+   "why_fit": "Expedia GenAI Platform team: shared generative AI platform with AI registry grading for agents, MCP servers and skills, Python/FastAPI on AWS; matches agent platform/eval; gap: Python backend-service focus and 8+ years.",
+   "jd_evidence": [
+    [
+     "Partner with the AI Registry team to define and implement grading standards for AI assets, including AI agents, MCP servers, and skills",
+     "inputs/master_cv.md:23"
+    ],
+    [
+     "Proven proficiency in Python and experience developing production-grade web services using FastAPI or similar modern frameworks",
+     "inputs/master_cv.md:27"
+    ]
+   ],
+   "red_flags": [
+    "Chicago office location only"
+   ],
+   "us_eligibility_basis": "Structured: cxs country 'United States of America', location 'USA - Illinois - Chicago'.",
+   "lane": "enterprise-ai-workday",
+   "level_inferred": false,
+   "level_quote": "8+ years of relevant professional experience",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08T06:27:22-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-08T06:27:22-05:00"
+   }
+  },
+  {
+   "key": "ashby|atomic|d0821cab-0812-4a92-8bcd-79e2b5e0502b",
+   "company": "Atomic",
+   "title": "Founding Engineer",
+   "location": "Remote - US",
+   "url": "https://jobs.ashbyhq.com/atomic/d0821cab-0812-4a92-8bcd-79e2b5e0502b",
+   "ats": "ashby",
+   "board": "atomic",
+   "job_id": "d0821cab-0812-4a92-8bcd-79e2b5e0502b",
+   "comp": "not stated",
+   "fit": 8,
+   "why_fit": "First founding engineer who grows into engineering lead, owning agent workflows, evals that gate releases and voice/chat agents, matching Nick's harness/verification work and team-lead history; gaps are healthcare/EHR domain and on-site time with clinicians.",
+   "jd_evidence": [
+    [
+     "Build the AI foundation: agent workflows, retrieval and context, evals that gate every release, human-in-the-loop review and guardrails.",
+     "inputs/master_cv.md:23"
+    ],
+    [
+     "Hire, lead and grow our first engineers, and set our engineering practices and culture.",
+     "resume/site.md:111"
+    ]
+   ],
+   "red_flags": [
+    "Healthcare domain; embeds on-site with clinicians; funding stage not stated ('backed by leading investors')"
+   ],
+   "us_eligibility_basis": "Structured: Ashby location 'Remote - US', address.postalAddress.addressCountry 'United States', secondaryLocations empty; workplaceType null and isRemote null (JD mentions some on-site time with clinicians).",
+   "lane": "founding-funded-startups",
+   "level_inferred": false,
+   "level_quote": "5+ years of hands-on engineering, building and shipping production systems.",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08T06:27:24-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-08T06:27:24-05:00"
+   }
+  },
+  {
+   "key": "ashby|maxinsights|ae01e20b-353b-4580-bf37-fe0f24cdec55",
+   "company": "MaxInsights",
+   "title": "Member of Technical Staff (Infrastructure)",
+   "location": "Santa Clara, CA (on-site)",
+   "url": "https://jobs.ashbyhq.com/maxinsights/ae01e20b-353b-4580-bf37-fe0f24cdec55",
+   "ats": "ashby",
+   "board": "maxinsights",
+   "job_id": "ae01e20b-353b-4580-bf37-fe0f24cdec55",
+   "comp": "not stated",
+   "fit": 7,
+   "why_fit": "Owns shared data-processing infrastructure and builds agent harnesses with execution traces and regression tests, matching Nick's harness/validation work and his ownership of the fuboTV VOD pipeline; gaps are no stated years, robotics-data domain and on-site Santa Clara.",
+   "jd_evidence": [
+    [
+     "Build agent harnesses for recurring engineering tasks.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Lead platform changes across teams.",
+     "inputs/master_cv.md:49"
+    ]
+   ],
+   "red_flags": [
+    "Posting says resume must include the exact word 'Maxinsights' because an internal agent filters out applications that omit it (bot-trap style note)",
+    "On-site Santa Clara; $30M seed (Oct 2026), embodied-robotics data company, not media"
+   ],
+   "us_eligibility_basis": "Structured: Ashby location 'Santa Clara', workplaceType OnSite, address 2901 Tasman Dr, Santa Clara, California, United States; on-site US role, secondaryLocations empty.",
+   "lane": "founding-funded-startups",
+   "level_inferred": true,
+   "level_quote": "you will own the shared infrastructure that product, data, research, and operations teams use to process and deliver data. You will set technical direction with those teams",
+   "status": "open",
+   "first_seen": "2026-12-08",
+   "last_verified": "2026-12-08T06:27:25-05:00",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-08T06:27:25-05:00"
+   }
   }
  ]
 }
