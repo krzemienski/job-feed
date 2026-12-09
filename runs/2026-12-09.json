@@ -1,0 +1,267 @@
+{
+ "run_id": "2026-12-09",
+ "generated_at": "2026-12-09T06:25:03-05:00",
+ "angles": [
+  {
+   "angle": "agent-tooling-evals",
+   "name": "Agent tooling, evals and agent infrastructure (seeded with unseen postings from the known-board scan)",
+   "seed_rows": 12,
+   "sourced": 5,
+   "sent_to_verify": 5,
+   "kept": 4,
+   "dropped": 1,
+   "dropped_by_reason": {
+    "verify_non_us": 1
+   }
+  },
+  {
+   "angle": "applied-ai-fde",
+   "name": "Applied AI / forward-deployed engineering (last ran 2026-12-06; seeded from the known-board scan plus ATS-targeted web searches)",
+   "seed_rows": 7,
+   "sourced": 8,
+   "sent_to_verify": 5,
+   "kept": 5,
+   "dropped": 3,
+   "dropped_by_reason": {
+    "manager_no_handson": 1,
+    "core_not_fit": 1,
+    "near_duplicate_of_seen": 1
+   }
+  },
+  {
+   "angle": "enterprise-ai-workday",
+   "name": "AI and agent platform teams at large US companies via Workday cxs keyword search, new tenants",
+   "seed_rows": 0,
+   "sourced": 10,
+   "sent_to_verify": 8,
+   "kept": 8,
+   "dropped": 2,
+   "dropped_by_reason": {
+    "manager_no_handson": 1,
+    "architect_no_handson": 1
+   }
+  },
+  {
+   "angle": "ai-x-media",
+   "name": "AI x media at studios, music, games and streaming companies via statically provable routes (Amazon search.json, Workday cxs, SmartRecruiters, sitemaps)",
+   "seed_rows": 1,
+   "sourced": 8,
+   "sent_to_verify": 4,
+   "kept": 4,
+   "dropped": 4,
+   "dropped_by_reason": {
+    "experience_gap": 1,
+    "local_only_location": 1,
+    "dedup_keys": 2
+   }
+  }
+ ],
+ "totals": {
+  "sourced": 31,
+  "merge_dedup_drops": 2,
+  "duplicate_in_run": 0,
+  "pre_verify_drops": 7,
+  "sent_to_verify": 22,
+  "new": 21,
+  "reverified": 25,
+  "closed": 1,
+  "reverify_inconclusive": 0,
+  "failed_first_verification": 1,
+  "open_in_feed": 193,
+  "closed_in_feed": 10,
+  "rows_in_feed": 203
+ },
+ "top_fail_reasons": [
+  {
+   "reason": "manager_no_handson",
+   "count": 2,
+   "stage": "lead pre-verify"
+  },
+  {
+   "reason": "dedup_keys",
+   "count": 2,
+   "stage": "lead merge (already tracked in dedup keys)"
+  },
+  {
+   "reason": "architect_no_handson",
+   "count": 1,
+   "stage": "lead pre-verify"
+  },
+  {
+   "reason": "experience_gap",
+   "count": 1,
+   "stage": "lead pre-verify"
+  },
+  {
+   "reason": "core_not_fit",
+   "count": 1,
+   "stage": "lead pre-verify"
+  },
+  {
+   "reason": "local_only_location",
+   "count": 1,
+   "stage": "lead pre-verify"
+  },
+  {
+   "reason": "near_duplicate_of_seen",
+   "count": 1,
+   "stage": "lead pre-verify"
+  },
+  {
+   "reason": "non_us",
+   "count": 1,
+   "stage": "first verification"
+  },
+  {
+   "reason": "ats_missing",
+   "count": 1,
+   "stage": "stale re-verification -> closed"
+  }
+ ],
+ "pre_verify_drops": [
+  {
+   "key": "ashby|tenexlabs|4b4c75fe-ae6d-4712-8187-1b2944e7484a",
+   "company": "Tenex",
+   "title": "Engineering Manager, Forward Deployed Engineering",
+   "lane": "applied-ai-fde",
+   "reason": "manager_no_handson"
+  },
+  {
+   "key": "workday|pfizer/PfizerCareers|4968453",
+   "company": "Pfizer",
+   "title": "Director, AI Quality, Evaluation & Observability Engineering",
+   "lane": "enterprise-ai-workday",
+   "reason": "manager_no_handson"
+  },
+  {
+   "key": "workday|cvshealth/CVS_Health_Careers|R1008622",
+   "company": "CVS Health",
+   "title": "Principal AI Architect",
+   "lane": "enterprise-ai-workday",
+   "reason": "architect_no_handson"
+  },
+  {
+   "key": "smartrecruiters|NBCUniversal3|744000165302739",
+   "company": "NBCUniversal",
+   "title": "Principal Product Engineer (AI Content and Media Product)",
+   "lane": "ai-x-media",
+   "reason": "experience_gap"
+  },
+  {
+   "key": "ashby|monk|6bff86b7-e1ba-4f85-b77c-bb74fe9f36ba",
+   "company": "Monk",
+   "title": "Engineering Lead, Financial Systems",
+   "lane": "applied-ai-fde",
+   "reason": "core_not_fit"
+  },
+  {
+   "key": "workday|umusic/UMGUS|UMG-27980",
+   "company": "Universal Music Group (Downtown Music Publishing)",
+   "title": "Senior Software Engineer (Publishing Platform)",
+   "lane": "ai-x-media",
+   "reason": "local_only_location"
+  },
+  {
+   "key": "ashby|rula|e00921e0-a0e0-425d-8987-1211fba11397",
+   "company": "Rula",
+   "title": "Senior Forward Deployed Engineer, Applied AI",
+   "lane": "applied-ai-fde",
+   "reason": "near_duplicate_of_seen"
+  }
+ ],
+ "failed_first_verification": [
+  {
+   "key": "ashby|supabase|fb0b563a-e541-43fd-8555-9eb6473aaa11",
+   "company": "Supabase",
+   "title": "Software Engineer - AI Tooling Infrastructure",
+   "lane": "agent-tooling-evals",
+   "fail_reason": "non_us",
+   "note": "Failed non_us under the rule that Remote, Global needs a concrete US-including field or JD sentence. Role is otherwise open and well-formed. Sibling Supabase postings on the same board use \"Remote, AMER\" or \"Remote, USA\" labels, which this "
+  }
+ ],
+ "closed_rows": [
+  {
+   "key": "greenhouse|arcesiumllc|5235534007",
+   "company": "Arcesium",
+   "title": "Forward Deployed Engineer, AI Transformation",
+   "fail_reason": "ats_missing",
+   "note": "Closed: Greenhouse API 404 and posting URL redirects to board root with ?error=true. Original location New York."
+  }
+ ],
+ "stale_rows_reverified": {
+  "rule": "open rows whose last_verified date is on or before 2026-12-06 (run date minus 3 days)",
+  "eligible": 26,
+  "passed": 25,
+  "closed": 1,
+  "inconclusive": 0
+ },
+ "angle_skip_rule": "Skipped because they ran in the last two runs and kept fewer than 5: video-streaming-infra (2026-12-07, kept 0) and founding-funded-startups (2026-12-08, kept 2). agent-tooling-evals and enterprise-ai-workday repeated on their yield (8 and 9 on 2026-12-08); applied-ai-fde (4 on 2026-12-06) and ai-x-media (3 on 2026-12-03) were outside the two-run window. ai-devtools-qa rotated out (seeds nearly exhausted on 2026-12-08). Lanes kept below 5 today: agent-tooling-evals (4) and ai-x-media (4): skip both in the next two runs.",
+ "delta": {
+  "runner": "hosted",
+  "since": "2026-12-04",
+  "postings": 39736,
+  "new_since": 2010,
+  "not_seen": 1877,
+  "title_strict": 85,
+  "title_loose": 376,
+  "location_ok": 262,
+  "shortlist": 262,
+  "next_since": "2026-12-04",
+  "triaged": 13,
+  "older_window_pool": {
+   "since": "2026-08-01",
+   "postings": 39815,
+   "new_since": 30186,
+   "not_seen": 26888,
+   "title_strict": 1169,
+   "title_loose": 6336,
+   "location_ok": 4673,
+   "shortlist": 4673
+  },
+  "note": "No separate known-board-delta lane ran (four angle lanes used the lane cap). The lead scored both scans by JD keyword counts into 20 seed rows for three angle lanes (13 from the 2026-12-04 window); the rest of that window was screened by score only, so next_since stays 2026-12-04 and no triaged-id file was written."
+ },
+ "siblings": [
+  {
+   "key": "workday|citi/2|261002775",
+   "siblings": [
+    "261002781",
+    "261002786",
+    "261003036",
+    "261002851"
+   ],
+   "note": "same Forward Deployed AI Engineer role posted at several levels in NYC; one row published"
+  }
+ ],
+ "new_keys": [
+  "ashby|snowflake|58937cf4-7faf-4c91-9004-8b68bcb6a733",
+  "greenhouse|securityscorecard|8350285",
+  "greenhouse|sapienceaicorporation|4539640009",
+  "greenhouse|kalepa|6238099004",
+  "amazon|amazon.jobs|10525077",
+  "amazon|amazon.jobs|10619131",
+  "workday|sonyglobal/SonyGlobalCareers|JR-119813",
+  "smartrecruiters|NBCUniversal1|744000160908209",
+  "greenhouse|tebra|4759321005",
+  "greenhouse|gradial|4338055009",
+  "greenhouse|talkdesk2|8401153",
+  "greenhouse|nearform|7619114003",
+  "greenhouse|banyansoftware|5293509007",
+  "workday|cvshealth/CVS_Health_Careers|R1073556",
+  "workday|cvshealth/CVS_Health_Careers|R1070115",
+  "workday|citi/2|261002775",
+  "workday|citi/2|26984350",
+  "workday|citi/2|261008831",
+  "workday|humana/Humana_External_Career_Site|R-425558",
+  "workday|travelers/External|R-53193",
+  "workday|wf/WellsFargoJobs|R-587511"
+ ],
+ "notes": [
+  "Four sourcer lanes in one workflow, one sourcing round. The 26 stale rows were re-verified in a separate workflow that ran first; the 22 merged new rows were verified afterwards in 2 batches. Verifiers saw only key/company/title/location/url/ats/board/job_id and judged rows they did not source.",
+  "Lead pre-verify drops (7): Tenex EM FDE (coding limited to PR review), Pfizer Director AI Quality (people-leadership director, no coding line), CVS Principal AI Architect (architect, coding share unclear), NBCUniversal Principal Product Engineer (15+ years required), Monk Engineering Lead Financial Systems (fintech/ERP integration core), UMG Senior SWE Nashville (JD seeks Nashville-local candidates only), Rula Senior FDE (junior-titled twin of the tracked Staff FDE role). The Pfizer, CVS architect, NBCU, Monk, UMG and Rula drops follow earlier runs' precedent (Taskrabbit/Comcast/NVIDIA/BambooHR-style and the MoonPay/Lorikeet level-twin rule) and are the lead's proposed reading, not a stated rule from Nick; the Rula Senior and tracked Staff FDE JDs share 12 of 23 sentences.",
+  "Lead substring-checked every jd_evidence quote of the 22 sent rows against the live JD (Greenhouse, Ashby, Workday cxs, Amazon search.json, SmartRecruiters API): all matched; cited fact-base lines were read alongside each quote.",
+  "SmartRecruiters (NBCUniversal/DreamWorks) row passed with API active=true, a 200 page and static apply anchors labelled \"I'm interested\" (data-sr-track=apply); accepting that label as the Apply control is the lead's proposed reading, recorded in the row red_flags.",
+  "Several Workday rows carry a posting endDate (CVS R1073556 2026-12-11, CVS R1070115 2026-12-19, Wells Fargo R-587511 2026-12-28, Citi 261002775 2026-12-31) with canApply true today; recorded as red flags.",
+  "Arcesium FDE (greenhouse|arcesiumllc|5235534007) closed: Greenhouse API 404 and the posting URL redirects to the board root.",
+  "Firecrawl unavailable; proofs came from public ATS APIs and curl."
+ ]
+}
