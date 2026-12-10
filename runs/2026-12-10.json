@@ -1,0 +1,279 @@
+{
+ "run_id": "2026-12-10",
+ "pass_number": 1,
+ "generated_at": "2026-12-10T06:30:29-05:00",
+ "angles": [
+  {
+   "angle": "enterprise-ai-workday",
+   "name": "AI and agent platform teams at large US companies via Workday cxs keyword search, tenants never searched before (kept 8 and 9 in the two 12-09 passes)",
+   "seed_rows": 0,
+   "sourced": 11,
+   "sent_to_verify": 11,
+   "verified": 11,
+   "kept": 10,
+   "dropped": 1,
+   "dropped_by_reason": {
+    "experience_gap": 1
+   }
+  },
+  {
+   "angle": "vertical-ai-agents",
+   "name": "Vertical AI-agent companies in verticals not covered before: construction/AEC, manufacturing and supply chain, education, HR, energy, retail ops, travel (kept 8 on 12-09 pass 2)",
+   "seed_rows": 6,
+   "sourced": 7,
+   "sent_to_verify": 6,
+   "verified": 6,
+   "kept": 6,
+   "dropped": 1,
+   "dropped_by_reason": {
+    "near_duplicate_of_seen": 1
+   }
+  },
+  {
+   "angle": "applied-ai-fde",
+   "name": "Applied AI / forward-deployed engineering via ATS-targeted web searches, title variants and sibling titles, plus a small seed list from the known-board scan (kept 5 and 5 on 12-09)",
+   "seed_rows": 10,
+   "sourced": 10,
+   "sent_to_verify": 8,
+   "verified": 8,
+   "kept": 6,
+   "dropped": 4,
+   "dropped_by_reason": {
+    "near_duplicate_of_seen": 1,
+    "employer_unnamed": 1,
+    "lead_hold_stale_vc_board_posting": 2
+   }
+  },
+  {
+   "angle": "saas-agent-products",
+   "name": "Established SaaS and consumer-tech companies building customer-facing AI agents, on Greenhouse/Ashby/Lever/SmartRecruiters (untried)",
+   "seed_rows": 12,
+   "sourced": 7,
+   "sent_to_verify": 7,
+   "verified": 7,
+   "kept": 7,
+   "dropped": 0,
+   "dropped_by_reason": {}
+  }
+ ],
+ "totals": {
+  "sourced": 35,
+  "merge_dedup_drops": 0,
+  "duplicate_in_run": 0,
+  "pre_verify_drops": 3,
+  "sent_to_verify": 32,
+  "failed_first_verification": 0,
+  "lead_post_verify_holds": 3,
+  "new": 29,
+  "reverified": 119,
+  "reverified_passed": 113,
+  "closed": 6,
+  "reverify_inconclusive": 0,
+  "open_in_feed": 239,
+  "closed_in_feed": 19,
+  "rows_in_feed": 258
+ },
+ "top_fail_reasons": [
+  {
+   "reason": "ats_missing",
+   "count": 3,
+   "stage": "stale re-verification -> closed"
+  },
+  {
+   "reason": "near_duplicate_of_seen",
+   "count": 2,
+   "stage": "lead pre-verify"
+  },
+  {
+   "reason": "non_us",
+   "count": 2,
+   "stage": "stale re-verification -> closed"
+  },
+  {
+   "reason": "closed_banner",
+   "count": 1,
+   "stage": "stale re-verification -> closed"
+  },
+  {
+   "reason": "employer_unnamed",
+   "count": 1,
+   "stage": "lead pre-verify"
+  },
+  {
+   "reason": "lead_hold_stale_vc_board_posting",
+   "count": 2,
+   "stage": "lead post-verify"
+  },
+  {
+   "reason": "experience_gap",
+   "count": 1,
+   "stage": "lead post-verify"
+  }
+ ],
+ "pre_verify_drops": [
+  {
+   "key": "ashby|rula|e00921e0-a0e0-425d-8987-1211fba11397",
+   "company": "Rula",
+   "title": "Senior Forward Deployed Engineer, Applied AI",
+   "lane": "applied-ai-fde",
+   "reason": "near_duplicate_of_seen"
+  },
+  {
+   "key": "ashby|Pear-VC|16c07f5a-b9e5-4397-bad1-78289b42f634",
+   "company": "FlowGen Labs",
+   "title": "Software Engineering Lead",
+   "lane": "applied-ai-fde",
+   "reason": "employer_unnamed"
+  },
+  {
+   "key": "ashby|level|473dba32-2fe2-43ca-8bd4-9aa41c249760",
+   "company": "Level",
+   "title": "Applied AI Engineer",
+   "lane": "vertical-ai-agents",
+   "reason": "near_duplicate_of_seen"
+  }
+ ],
+ "lead_post_verify_holds": [
+  {
+   "key": "ashby|Pear-VC|52410934-9e7e-4f94-9ae7-d064c133710c",
+   "company": "Atrix",
+   "title": "Founding Backend Engineer (AI Focus)",
+   "lane": "applied-ai-fde",
+   "fail_reason": "lead_hold_stale_vc_board_posting",
+   "stage": "lead post-verify"
+  },
+  {
+   "key": "ashby|Pear-VC|f10facd6-fa09-4465-b282-a5976abdffbd",
+   "company": "Tanagram",
+   "title": "Staff Engineer",
+   "lane": "applied-ai-fde",
+   "fail_reason": "lead_hold_stale_vc_board_posting",
+   "stage": "lead post-verify"
+  },
+  {
+   "key": "workday|motorolasolutions/Careers|R68335",
+   "company": "Motorola Solutions (Hyper)",
+   "title": "Sr Software Engineer, AI Agent Platform",
+   "lane": "enterprise-ai-workday",
+   "fail_reason": "experience_gap",
+   "stage": "lead post-verify"
+  }
+ ],
+ "failed_first_verification": [],
+ "closed_rows": [
+  {
+   "key": "ashby|supabase|3b5d54ca-741b-45ac-bd3f-31605a0d3541",
+   "company": "Supabase",
+   "title": "AI Platform Engineer",
+   "fail_reason": "non_us"
+  },
+  {
+   "key": "yc|cloudglue|j9Xc587",
+   "company": "Cloudglue",
+   "title": "Founding Engineer, Full Stack",
+   "fail_reason": "ats_missing"
+  },
+  {
+   "key": "successfactors|careers.paramount.com|1389235900",
+   "company": "Paramount Skydance (Paramount+ / Pluto TV)",
+   "title": "Senior Software Engineer (Video)",
+   "fail_reason": "closed_banner"
+  },
+  {
+   "key": "workday|fico/External|32157",
+   "company": "FICO",
+   "title": "Sr/Lead AI Harness Engineer",
+   "fail_reason": "ats_missing"
+  },
+  {
+   "key": "ashby|supabase|da282b12-4c4a-4eb1-b983-58543ed58ec5",
+   "company": "Supabase",
+   "title": "Engineering Productivity Engineer",
+   "fail_reason": "non_us"
+  },
+  {
+   "key": "greenhouse|keepersecurity|4438839009",
+   "company": "Keeper Security",
+   "title": "Senior Software Development Test Engineer (SDET), AI & Automation",
+   "fail_reason": "ats_missing"
+  }
+ ],
+ "stale_rows_reverified": {
+  "rule": "open rows whose last_verified is more than 3 days (72h) before this pass (on or before 2026-12-07)",
+  "eligible": 0,
+  "early_reverified": 119,
+  "early_rule": "all 119 open rows last verified 2026-12-08 (the oldest cohort; they would cross 72h before the next run) were re-verified early",
+  "passed": 113,
+  "closed": 6,
+  "inconclusive": 0
+ },
+ "angle_skip_rule": "Skipped because they ran in one of the last two runs (both 2026-12-09 passes) and kept fewer than 5: agent-tooling-evals (4), ai-x-media (4), ai-platform-llmops (4); founding-funded-startups (2 on 12-08) also left out. enterprise-ai-workday (8, 9), applied-ai-fde (5, 5) and vertical-ai-agents (8) repeated on their yield; saas-agent-products was untried.",
+ "delta": {
+  "runner": "hosted",
+  "since": "2026-12-04",
+  "postings": 38426,
+  "new_since": 2564,
+  "not_seen": 2414,
+  "title_strict": 113,
+  "title_loose": 502,
+  "location_ok": 353,
+  "shortlist": 353,
+  "next_since": "2026-12-04",
+  "triaged": 8,
+  "older_window_pool": {
+   "since": "2026-08-01",
+   "postings": 38424,
+   "new_since": 29338,
+   "not_seen": 26589,
+   "title_strict": 1192,
+   "title_loose": 6377,
+   "location_ok": 4740,
+   "shortlist": 4740
+  },
+  "note": "No separate known-board-delta lane (the session brief allows 4 angle lanes). The lead ranked both scan windows by JD agent-term counts and gave 28 hand-picked seed rows to three angle lanes; the rest of the window was screened by score only, so next_since stays 2026-12-04 and no triaged-id file was written. Seeds published: 7."
+ },
+ "new_keys": [
+  "ashby|doss|f698df9b-0fe0-49e6-88d1-f936f1aa301f",
+  "ashby|a16z-speedrun|c9191bd5-f7be-4789-9936-62c248c571c1",
+  "greenhouse|livefront|4532493009",
+  "workday|gapinc/GAPINC|R218243",
+  "workday|blackstone/Blackstone_Careers|43676",
+  "workday|motorolasolutions/Careers|R69228",
+  "workday|att/ATTGeneral|R-129311",
+  "workday|zendesk/zendesk|R35976",
+  "workday|cna/CNA_Careers|R-8394",
+  "greenhouse|zuora|8281563",
+  "greenhouse|tanium|8357200",
+  "greenhouse|gusto|8417564",
+  "ashby|Playlab|a91ee3c2-0379-4c2c-8fd8-a42b9dbbf312",
+  "ashby|orderful|3761faee-42c6-4c53-a182-f56ca4bea647",
+  "greenhouse|hearst|4518103009",
+  "ashby|Pear-VC|c1d73167-cb15-43ae-bedc-c39fc9e229d1",
+  "lever|thinkahead|1ffb36db-8d38-497e-8eb6-21ad13889464",
+  "greenhouse|livefront|4309632009",
+  "workday|homedepot/CareerDepot|Req200384",
+  "workday|raymondjames/RaymondJamesCareers|R-0013459",
+  "workday|regeneron/Careers|R50147",
+  "workday|jj/JJ|R-108444",
+  "greenhouse|zuora|8281559",
+  "ashby|vClusterLabs|b43cacdc-341b-461f-b8cd-be5145222de4",
+  "greenhouse|steercrm|5271059007",
+  "greenhouse|zetaglobal|6141018004",
+  "ashby|flowengineering|790f1dfd-d408-49ff-9a65-0e5b73414263",
+  "ashby|reflow|93f13445-4562-405c-a6f7-565d534ec14f",
+  "greenhouse|acuitymd|6281242004"
+ ],
+ "notes": [
+  "One sourcing workflow (4 job-sourcer lanes, one round); then two verifier workflows: 5 batches of the 119 oldest open rows and 2 mixed-lane batches of the 32 new rows. Verifiers saw only key/company/title/location/url/ats/board/job_id and judged rows they did not source.",
+  "Lead pre-verify drops are the lead's proposed reading, not rules from Nick: Level Applied AI Engineer (28 of 34 JD sentences identical to the tracked Level Senior Applied AI Engineer), Rula Senior FDE Applied AI (twin of the open Rula Staff FDE row; the 12-09 lead dropped the same posting), FlowGen Labs Software Engineering Lead (VC-board posting whose JD never names the employer).",
+  "Reconciliation: 35 sourced = 3 lead pre-verify drops + 32 sent to verification; 32 verified (0 failed) - 3 lead post-verify holds = 29 new rows (first_seen 2026-12-10). Stale cohort: 119 re-verified = 113 passed + 6 closed.",
+  "Lead post-verify holds (proposed readings, not rules from Nick): Atrix Founding Backend Engineer and Tanagram Staff Engineer on Pear VC's Ashby board both passed verification but were published there in 2025-07 (17 months old) and the apply form belongs to the VC (Atrix's own board lacks the role; Tanagram's own site applies by mailto and does not link the Pear posting); Motorola Solutions (Hyper) Sr Software Engineer, AI Agent Platform requires 5+ years in realtime communication systems with deep Speech-to-Text/Text-to-Speech/VAD expertise, which the fact base does not show (experience_gap).",
+  "Two published rows come from VC portfolio boards (Pear-VC: Frontdesk, posted 2026-08; a16z-speedrun: Primitive Labs, posted 2026-07) and carry red_flags saying so; verifiers corroborated identity via the companies' own careers pages (Frontdesk's careers page links the exact posting id; Primitive Labs lists the same title).",
+  "Borderline keeps (lead readings): Gusto Gustie Assist kept because the core is the LLM agent runtime, tool layer and eval system, with the Rails/GraphQL backend one of several surfaces (red_flag recorded); CNA and Blackstone ask 5+ years building/operating AI/ML or GenAI systems in production, read as GenAI/agent-platform years rather than years as an ML engineer; Blackstone is an internal builder role with hands-on execution, prototypes and internal tooling.",
+  "The Home Depot was first dropped by the capped-company check because the capped list holds the generic token 'the' (from The Trade Desk / Disney rows); the lead restored it after checking the board slug and full name.",
+  "The Hearst Greenhouse board row is labelled QGenda (a Hearst company), following the JD's brand.",
+  "Every jd_evidence quote of the 29 published rows was substring-checked against the live JD (Ashby, Greenhouse double-unescaped, Lever, Workday cxs): all matched. Four fact-base citations were normalised to resume/site.md and one Regeneron citation moved off a section heading.",
+  "Stale closures: Supabase x2 non_us (Ashby Remote, Global with no US wording; verifiers flagged this as a judgment call matching the 12-09 precedent), Cloudglue (YC 404), Keeper Security (Greenhouse 404 + ?error=true), FICO 32157 (cxs 403, absent from listing; lead spot-check cxs 404), Paramount 1389235900 (closed banner, absent from sitemap; lead spot-check confirmed absence). StackBlitz 'Remote' passed on JD text that says US location is not required.",
+  "Workday rows (new and stale) pass on cxs canApply + JD, since posting pages are JS shells; posting endDates are recorded in each row's red_flags (new: AT&T 12-14, J&J 12-24, Home Depot 2027-02-28; stale rows flagged this run: Target x2 12-11 and one 2027-01-02, DIRECTV 12-12, Verizon 12-19, Expedia 12-21)."
+ ]
+}
