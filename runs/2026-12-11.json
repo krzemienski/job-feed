@@ -1,0 +1,242 @@
+{
+ "run_id": "2026-12-11",
+ "pass_number": 1,
+ "generated_at": "2026-12-11T06:39:19-05:00",
+ "angles": [
+  {
+   "angle": "enterprise-ai-workday",
+   "name": "AI and agent platform teams at large US companies via Workday cxs keyword search, tenants never searched before (automotive, industrials, health, pharma, software vendors)",
+   "seed_rows": 0,
+   "sourced": 10,
+   "sent_to_verify": 8,
+   "verified": 8,
+   "kept": 8,
+   "dropped": 2,
+   "dropped_by_reason": {
+    "level_unsupported": 2
+   }
+  },
+  {
+   "angle": "agent-tooling-evals",
+   "name": "Agent platforms, harnesses, evals, MCP/tool layers and AI developer tooling at startups and mid-size companies (rested since 12-09 pass 1)",
+   "seed_rows": 10,
+   "seeds_kept": 5,
+   "sourced": 8,
+   "sent_to_verify": 8,
+   "verified": 8,
+   "kept": 8,
+   "dropped": 0,
+   "dropped_by_reason": {}
+  },
+  {
+   "angle": "ai-x-media",
+   "name": "AI x media via static routes only: SmartRecruiters, Workday media tenants, Paramount/Fox sitemaps, Amazon media teams, generative video/voice startups (rested since 12-09 pass 1)",
+   "seed_rows": 2,
+   "seeds_kept": 1,
+   "sourced": 4,
+   "sent_to_verify": 4,
+   "verified": 4,
+   "kept": 4,
+   "dropped": 0,
+   "dropped_by_reason": {},
+   "low_yield": true
+  },
+  {
+   "angle": "big-tech-agent-teams",
+   "name": "Agent, LLM-platform and AI developer-tooling teams at large non-Workday tech companies via static career APIs (untried)",
+   "seed_rows": 0,
+   "sourced": 5,
+   "sent_to_verify": 4,
+   "verified": 4,
+   "kept": 4,
+   "dropped": 1,
+   "dropped_by_reason": {
+    "fit_below_7": 1
+   },
+   "sourcer_held_not_sourced": {
+    "attestation_checkbox": 2
+   },
+   "low_yield": true
+  }
+ ],
+ "totals": {
+  "sourced": 27,
+  "merge_dedup_drops": 0,
+  "duplicate_in_run": 0,
+  "pre_verify_drops": 3,
+  "sent_to_verify": 24,
+  "failed_first_verification": 0,
+  "verify_inconclusive": 0,
+  "lead_post_verify_holds": 0,
+  "new": 24,
+  "reverified": 97,
+  "reverified_passed": 93,
+  "closed": 4,
+  "reverify_inconclusive": 0,
+  "open_in_feed": 259,
+  "closed_in_feed": 23,
+  "rows_in_feed": 282
+ },
+ "top_fail_reasons": [
+  {
+   "reason": "ats_missing",
+   "count": 4,
+   "stage": "stale re-verification -> closed"
+  },
+  {
+   "reason": "level_unsupported",
+   "count": 2,
+   "stage": "lead pre-verify"
+  },
+  {
+   "reason": "attestation_checkbox",
+   "count": 2,
+   "stage": "sourcer hold (not written to candidates)"
+  },
+  {
+   "reason": "fit_below_7",
+   "count": 1,
+   "stage": "lead pre-verify"
+  }
+ ],
+ "pre_verify_drops": [
+  {
+   "key": "ashby|plaid|9d0d825c-08be-4460-82f1-ef464029d588",
+   "company": "Plaid",
+   "title": "Staff Software Engineer - KYA & Agent Intelligence",
+   "lane": "big-tech-agent-teams",
+   "reason": "fit_below_7",
+   "note": "12-09 lead read this same posting as fraud/identity product work at fit 6 (dead-ends.md); kept that reading"
+  },
+  {
+   "key": "workday|lilly/LLY|R-113801",
+   "company": "Eli Lilly",
+   "title": "Principal AI/ML Engineer – Market Access",
+   "lane": "enterprise-ai-workday",
+   "reason": "level_unsupported",
+   "note": "minimum is Bachelor+4 yrs / Master+2 yrs and the core includes training, fine-tuning and distillation pipelines"
+  },
+  {
+   "key": "workday|zelis/ZelisCareers|JR111778",
+   "company": "Zelis",
+   "title": "AI Platform Engineer",
+   "lane": "enterprise-ai-workday",
+   "reason": "level_unsupported",
+   "note": "untitled level, no years line and no lead/owner scope; sibling Zelis Agentic AI Engineer asks 3-5 yrs"
+  }
+ ],
+ "sourcer_holds": [
+  {
+   "company": "Twilio",
+   "count": 2,
+   "reason": "attestation_checkbox",
+   "note": "required application box 'I affirm that all the information and materials I submit ... will reflect my own work and experience'; same treatment as the 12-09 Twilio drop"
+  }
+ ],
+ "failed_first_verification": [],
+ "closed_rows": [
+  {
+   "key": "workday|cvshealth/CVS_Health_Careers|R1073556",
+   "company": "CVS Health",
+   "title": "Senior Agentic AI Platform Engineer",
+   "fail_reason": "ats_missing"
+  },
+  {
+   "key": "workday|wf/WellsFargoJobs|R-587511",
+   "company": "Wells Fargo",
+   "title": "Principal Engineer, AI Engineering ",
+   "fail_reason": "ats_missing"
+  },
+  {
+   "key": "lever|zoox|48a6b2ac-0dcb-4481-ab26-386ce62decab",
+   "company": "Zoox",
+   "title": "Lead AI Engineer – Enterprise Data & AI",
+   "fail_reason": "ats_missing"
+  },
+  {
+   "key": "workday|genesys/Genesys|JR113089",
+   "company": "Genesys",
+   "title": "AI Forward Deployed Engineer",
+   "fail_reason": "ats_missing"
+  }
+ ],
+ "title_updates": [
+  {
+   "key": "ashby|vals-ai|de59bff8-d14d-489a-96d9-b0a5cfceea4f",
+   "old": "Member of Technical Staff - Platform",
+   "new": "Senior Platform Engineer"
+  }
+ ],
+ "stale_rows_reverified": {
+  "rule": "open rows whose last_verified is more than 3 days (72h) before this pass (on or before 2026-12-08)",
+  "eligible": 0,
+  "early_reverified": 97,
+  "early_rule": "all 97 open rows last verified 2026-12-09 (the oldest cohort; they cross 72h before the next run) were re-verified early",
+  "passed": 93,
+  "closed": 4,
+  "inconclusive": 0
+ },
+ "angle_skip_rule": "Last two runs were 2026-12-10 and 2026-12-09 pass 2. ai-platform-llmops (4 kept on 12-09 pass 2) was skipped. enterprise-ai-workday repeated on its yield (9, 10). agent-tooling-evals and ai-x-media last ran 12-09 pass 1, outside the window, and were rotated back in; applied-ai-fde, vertical-ai-agents and saas-agent-products ran on 12-10 and were rotated out; big-tech-agent-teams was untried.",
+ "delta": {
+  "runner": "hosted",
+  "since": "2026-12-04",
+  "postings": 38327,
+  "new_since": 3081,
+  "not_seen": 2901,
+  "title_strict": 136,
+  "title_loose": 588,
+  "location_ok": 408,
+  "shortlist": 408,
+  "next_since": "2026-12-04",
+  "triaged": 12,
+  "older_window_pool": {
+   "since": "2026-08-01",
+   "postings": 38325,
+   "new_since": 29336,
+   "not_seen": 26612,
+   "title_strict": 1205,
+   "title_loose": 6365,
+   "location_ok": 4715,
+   "shortlist": 4715
+  },
+  "note": "No separate known-board-delta lane (this session brief allows 4 angle lanes). The lead ranked both scan windows by JD agent-term counts after capped/dedup/senior-title/Greenhouse-host filters and handed 12 seed rows to two angle lanes (10 agent-tooling-evals, 2 ai-x-media); 6 seeds were published. The shortlist was not read in full, so next_since stays 2026-12-04 and no triaged-id file was written."
+ },
+ "new_keys": [
+  "ashby|amplitude|598357ed-786e-4bde-80c2-8b815470487f",
+  "ashby|f2-ai|b405a259-a578-430a-a696-2e6f0f20c01d",
+  "ashby|Overjet|fdd0379c-fd5a-4222-99ca-3fe827285c15",
+  "ashby|kira|6a983396-b071-41cb-9090-8e87f5690d3a",
+  "greenhouse|blinkhealth|8980946002",
+  "ashby|Coalesce|ad7db3b7-2633-46a4-b664-ce0d36dc59a2",
+  "ashby|negotiate-ai|57ea8828-9c7d-48e8-bade-bfa2a2e7cf6f",
+  "lever|lyrahealth|92833b1f-fd88-4db9-a12e-3733764f3e78",
+  "greenhouse|stabilityai|5055166101",
+  "smartrecruiters|NBCUniversal3|744000166239571",
+  "workday|spe/SonyPicturesEntertainment|JR115329",
+  "workday|fox/Domestic|R50034364",
+  "amazon|amazon.jobs|10617976",
+  "amazon|amazon.jobs|10578116",
+  "amazon|amazon.jobs|10574802",
+  "amazon|amazon.jobs|10585756",
+  "workday|generalmotors/Careers_GM|JR-202620744",
+  "workday|generalmotors/Careers_GM|JR-202621933",
+  "workday|generalmotors/Careers_GM|JR-202608454",
+  "workday|freddiemac/External|JR17840",
+  "workday|blackbaud/ExternalCareers|R0014783",
+  "workday|analogdevices/External|R266396",
+  "workday|analogdevices/External|R266928",
+  "workday|guidewire/external|JR_15324"
+ ],
+ "notes": [
+  "One sourcing workflow (4 job-sourcer lanes, one round), then two verifier workflows: 4 batches of the 97 oldest open rows and 2 mixed-lane batches of the 24 new rows. Verifiers saw only key/company/title/location/url/ats/board/job_id and judged rows they did not source.",
+  "Reconciliation: 27 sourced = 3 lead pre-verify drops + 24 sent to verification; 24 verified (0 failed) = 24 new rows (first_seen 2026-12-11). Stale cohort: 97 re-verified = 93 passed + 4 closed. Feed: 258 rows before + 24 new = 282 rows; 239 open - 4 closed + 24 new = 259 open.",
+  "Lead pre-verify drops are proposed readings, not rules from Nick: Plaid Staff SWE KYA & Agent Intelligence (the 12-09 lead read the same posting as fraud/identity product work at fit 6; kept that reading), Eli Lilly Principal AI/ML Engineer Market Access (minimum Bachelor+4 / Master+2 years and the core includes training, fine-tuning and distillation pipelines), Zelis AI Platform Engineer (untitled level, no years line and no lead/owner scope; the sibling Zelis role asks 3-5 years).",
+  "Twilio Staff Developer Enablement and Agent Shield (fit 8-9) were held by the sourcer and not written to candidates: every Twilio application carries a required affirmation box, a standing-rule attestation drop. They are not counted in sourced.",
+  "Borderline keeps (lead readings): Guidewire Senior AI Engineer keeps fit 9 with a red flag (the JD wants ML/deep-learning depth and voice/telephony work, but voice systems are listed as nice-to-have); Analog Devices Principal FDE kept at fit 7 with an advisory-weighting flag; FOX Sports AI Solutions Architect kept at fit 7 because the JD is build-and-deploy (AI pipelines for real-time video) rather than pre-sales; Amazon Talent Management AI Evaluation keeps its red flag that the team works by driving agentic coding tools rather than hand-writing code.",
+  "Renames and labels: the NegotiateAI Ashby board now shows the company as Aron (the verifier found aron.ai titled as formerly NegotiateAI), so the row is labelled Aron (formerly NegotiateAI). The stale Vals AI row (de59bff8) is now titled Senior Platform Engineer on the ATS; the feed title was updated. The verifier noted the EvolutionIQ JD describes CCC Intelligent Solutions; the label was left unchanged.",
+  "Workday rows use cxs canApply=true plus a 200 posting URL with JobPosting JSON-LD as the Apply proof (the 12-08 convention); the FOX row is keyed to its Workday record but its url is the static foxcareers.com page, which has an Apply Now anchor.",
+  "ai-x-media (4) and big-tech-agent-teams (4) kept fewer than 5 and should sit out the next two runs.",
+  "25 verify.apply_control values that verifiers returned as descriptive strings (24 stale rows and the closed Zoox row) were normalised to booleans, with the text kept in verify.apply_control_detail. The Zoox row keeps apply_control true (its stale hosted page still links /apply) but id_present false and ats_http 404, which is why it closed.",
+  "Lead edits after verification: Guidewire fit lowered from 9 to 8 (the JD profile asks for real ML/deep-learning depth); age red flags added to two GM rows and Amazon 10574802 (posted 2026-09-30 to 2026-10-09, still live); a North-America location flag added to Stability AI; weak jd_evidence pairs removed from the two AWS rows (each keeps 2). The lead independently re-checked the FOX foxcareers page (200, Apply Now) and the NBCU SmartRecruiters API (active=true), plus the Zoox Lever API 404."
+ ]
+}
