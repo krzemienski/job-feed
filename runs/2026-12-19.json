@@ -1,180 +1,129 @@
 {
  "run_id": "2026-12-19",
- "pass_number": 5,
- "generated_at": "2026-12-19T10:40:00-05:00",
+ "pass_number": 6,
+ "generated_at": "2026-12-19T11:16:42-05:00",
  "angles": [
   {
-   "angle": "enterprise-ai-workday",
-   "name": "Senior agent / AI-platform engineering roles at US employers on Workday, new tenants only (found via myworkdayjobs.com title-phrase searches)",
-   "seed_rows": 0,
-   "sourced": 3,
-   "sent_to_verify": 3,
-   "verified": 3,
-   "kept": 3,
-   "dropped": 0,
-   "dropped_by_reason": {},
-   "low_yield": true,
-   "note": "tenth run; ~35 unseen tenant/site pairs from 20 searches, only Workiva (wd503) and Trellix yielded; about a dozen search hits were already closed. Kept 3 (<5) for the first time"
-  },
-  {
-   "angle": "internal-ai-builders",
-   "name": "Engineers building agents, MCP connectors, evals or internal AI platforms for established non-AI employers (Greenhouse/Ashby/Lever)",
-   "seed_rows": 0,
-   "sourced": 5,
-   "sent_to_verify": 3,
-   "verified": 3,
-   "kept": 2,
-   "dropped": 3,
-   "dropped_by_reason": {
-    "clearance_or_citizenship": 1,
-    "experience_gap": 2
-   },
-   "low_yield": true,
-   "note": "untried; keeps came from bulk slug guessing of untracked boards (NinjaOne, Geotab; Trustly verified but lead-held for experience_gap), not from title searches; lane overran its search and company budget"
-  },
-  {
-   "angle": "smartrecruiters-workable-boards",
-   "name": "Senior agent / applied-AI roles at US companies on SmartRecruiters and Workable public APIs",
+   "angle": "funding-90d",
+   "name": "US seed-Series C startups whose round was announced 2026-11-20..12-19, agent/AI-platform roles",
    "seed_rows": 0,
    "sourced": 2,
-   "sent_to_verify": 2,
+   "sent_to_verify": 1,
    "verified": 1,
    "kept": 1,
    "dropped": 1,
    "dropped_by_reason": {
-    "fetch_error": 1
+    "level_unsupported": 1
    },
    "low_yield": true,
-   "note": "untried; SR and Workable cross-company search are noisy (recruiters, consultancies, already tracked); Workable posting pages are JS shells, so Workable rows fail verification"
+   "note": "crosswalk.to daily deals (286 rounds in 30 days), ~70 AI names slug-probed, ~35 readable boards; nearly every funded-startup MTS role lacks a years line, so the level gate killed yield. Meadowport kept; Narrative held. Lane exceeded its 25-company research cap (35)."
   },
   {
-   "angle": "ai-devtools-qa",
-   "name": "AI developer tools, coding agents, AI QA/testing and agentic developer-experience roles",
+   "angle": "vc-yc-boards",
+   "name": "Senior and founding roles at venture-backed startups via YC (2025-2026 batches) and Getro/Consider VC boards, postings from the last 21 days",
    "seed_rows": 0,
-   "sourced": 4,
+   "sourced": 5,
+   "sent_to_verify": 3,
+   "verified": 3,
+   "kept": 3,
+   "dropped": 2,
+   "dropped_by_reason": {
+    "already_tracked": 1,
+    "experience_gap": 1
+   },
+   "low_yield": true,
+   "note": "Getro created_at filter over ~19 boards gave the keeps (Pelico, Dashlane, Mattermost); YC recent batches had 429 of 888 postings with null lastActive and only 3 US 5+ yr roles; Consider boards low yield. one row already tracked; Multifactor dropped. Lane exceeded its 25-company cap (34)."
+  },
+  {
+   "angle": "ai-media-voice",
+   "name": "Generative video, voice, audio and media-understanding AI startups (AI x media)",
+   "seed_rows": 0,
+   "sourced": 0,
    "sent_to_verify": 0,
    "verified": 0,
    "kept": 0,
-   "dropped": 4,
-   "dropped_by_reason": {
-    "state_restricted_remote": 3,
-    "stale_vc_board_posting": 1
-   },
+   "dropped": 0,
+   "dropped_by_reason": {},
    "low_yield": true,
-   "note": "rested since 12-08; large-company devtools roles mostly on company-hosted Greenhouse pages; the four sourced rows repeated earlier lead decisions (BambooHR Utah-only remote, Tanagram 2025 Pear-VC posting); lane overran its search budget"
+   "note": "aiinnyc media-voice list drained; Krisp voice-AI tracker US names had no readable feed or fitting role; ElevenLabs roles carry no level line; YC media/voice companies all junior or stale. Treat AI x media sourcing as exhausted until new names appear."
+  },
+  {
+   "angle": "agent-tooling-evals",
+   "name": "Agent harnesses, agent platforms, evals/verification, MCP and AI developer tooling",
+   "seed_rows": 0,
+   "sourced": 2,
+   "sent_to_verify": 2,
+   "verified": 2,
+   "kept": 2,
+   "dropped": 0,
+   "dropped_by_reason": {},
+   "low_yield": true,
+   "note": "33 title-variant searches returned 117 ATS URLs, 110 on already-tracked boards; both keeps (Yaklabs Self Improvement, Shield AI AI Governance & Operations) came from a bulk scan of tracked boards for unseen siblings ranked by agent/eval terms."
   }
  ],
  "totals": {
-  "sourced": 14,
-  "merge_dedup_drops": 0,
+  "sourced": 9,
+  "merge_dedup_drops": 1,
   "merge_capped_drops": 0,
   "duplicate_in_run": 0,
-  "pre_verify_drops": 6,
-  "sent_to_verify": 8,
-  "verified": 7,
-  "post_verify_holds": 1,
-  "failed_first_verification": 1,
-  "verify_inconclusive": 1,
+  "fit_below_7_drops": 0,
+  "pre_verify_drops": 2,
+  "sent_to_verify": 6,
+  "verified": 6,
+  "post_verify_holds": 0,
+  "failed_first_verification": 0,
+  "verify_inconclusive": 0,
   "new": 6,
   "reverified": 25,
   "reverified_passed": 25,
   "closed": 0,
   "reverify_inconclusive": 0,
-  "open_in_feed": 321,
+  "open_in_feed": 327,
   "closed_in_feed": 40,
-  "rows_in_feed": 361
+  "rows_in_feed": 367
  },
  "top_fail_reasons": [
   {
-   "reason": "state_restricted_remote",
-   "count": 3,
-   "stage": "lead pre-verify"
-  },
-  {
-   "reason": "fetch_error",
-   "count": 1,
-   "stage": "verification"
-  },
-  {
-   "reason": "stale_vc_board_posting",
-   "count": 1,
-   "stage": "lead pre-verify"
-  },
-  {
-   "reason": "clearance_or_citizenship",
+   "reason": "level_unsupported",
    "count": 1,
    "stage": "lead pre-verify"
   },
   {
    "reason": "experience_gap",
-   "count": 2,
-   "stage": "lead pre-verify (1) and post-verify hold (1)"
+   "count": 1,
+   "stage": "lead pre-verify"
+  },
+  {
+   "reason": "already_tracked",
+   "count": 1,
+   "stage": "merge"
   }
  ],
- "merge_drops": [],
+ "merge_drops": [
+  {
+   "lane": "vc-yc-boards",
+   "reason": "already_tracked"
+  }
+ ],
  "pre_verify_drops": [
   {
-   "key": "greenhouse|bamboohr17|6147522004",
-   "company": "BambooHR",
-   "title": "Staff Agentic Engineer",
-   "lane": "ai-devtools-qa",
-   "reason": "state_restricted_remote (standing reading (dead-ends 2026-12-09): remote limited to Utah, not US-wide; Sr. Agentic Engineer is its level twin)"
+   "key": "ashby|narrative|0ea646b5-c797-45ca-aa19-002653ec58a7",
+   "company": "Narrative",
+   "title": "Member of Technical Staff, Applied AI",
+   "lane": "funding-90d",
+   "reason": "level_unsupported: no years line; MTS is Narrative's title for every engineer and the ownership text is generic (same reading the funding lane applied to Narrative MTS Platform, Valkai, Concept)"
   },
   {
-   "key": "greenhouse|bamboohr17|6204296004",
-   "company": "BambooHR",
-   "title": "Sr. Agentic Engineer",
-   "lane": "ai-devtools-qa",
-   "reason": "state_restricted_remote (standing reading (dead-ends 2026-12-09): remote limited to Utah, not US-wide; level twin of Staff Agentic Engineer)"
-  },
-  {
-   "key": "greenhouse|bamboohr17|6145893004",
-   "company": "BambooHR",
-   "title": "Principal Architect, AI-Native Developer Experience",
-   "lane": "ai-devtools-qa",
-   "reason": "state_restricted_remote (remote only in 13 listed states (no NY), same class as the 12-09 BambooHR drop; PHP/React/MySQL fluency asked, fit 7)"
-  },
-  {
-   "key": "ashby|Pear-VC|f10facd6-fa09-4465-b282-a5976abdffbd",
-   "company": "Tanagram",
-   "title": "Staff Engineer \u2014 Tanagram",
-   "lane": "ai-devtools-qa",
-   "reason": "stale_vc_board_posting (held as on 2026-12-10: Pear-VC board posting published 2025-07-12 with the VC apply form; employer page offers only a mailto for a differently titled role)"
-  },
-  {
-   "key": "greenhouse|lts|4340374009",
-   "company": "LTS",
-   "title": "Senior Agentic AI Software Engineer",
-   "lane": "internal-ai-builders",
-   "reason": "clearance_or_citizenship (Public Trust clearance plus US-citizen application question at fit 7 (dropped by pass-1 SaaS lane for the same reason))"
-  },
-  {
-   "key": "greenhouse|geotab|5485515008",
-   "company": "Geotab",
-   "title": "Senior AI Platform Developer",
-   "lane": "internal-ai-builders",
-   "reason": "experience_gap (experience_gap/level: JD level line 3-5 years, body calls it Senior Data Platform Developer, fine-tuning/Ray preferred (Geotab 3-5 yrs dead-end))"
+   "key": "yc|multifactor|JR7YPJD",
+   "company": "Multifactor",
+   "title": "Senior Software Engineer, Agent Infrastructure",
+   "lane": "vc-yc-boards",
+   "reason": "experience_gap: JD must-haves include production stealth browser automation and bot-detection evasion (patched Chromium, TLS fingerprints), outside the fact base; also SF in person 5 days"
   }
  ],
- "post_verify_holds": [
-  {
-   "key": "ashby|trustly|d1eea385-5687-4bd5-88e6-8f254c632b65",
-   "company": "Trustly",
-   "title": "Staff AI Enablement Engineer",
-   "lane": "internal-ai-builders",
-   "reason": "experience_gap (lead hold after verification, proposed reading): JD requires at least 3 years focused on AI/ML systems or LLM infrastructure plus deep fine-tuning/RAG experience, the fact base shows two years of agentic work; San Francisco with no remote flag; AI embedded in payments, risk and fraud. Consistent with the LTS drop for a 3+ years production-AI ask"
-  }
- ],
+ "post_verify_holds": [],
  "duplicates_in_run": [],
- "failed_first_verification": [
-  {
-   "key": "workable|xora-innovation|99F4E23F09",
-   "company": "Xora Innovation (ELEMYNT)",
-   "title": "Agentic AI Engineer (Xora Portfolio Company)",
-   "lane": "smartrecruiters-workable-boards",
-   "fail_reason": "fetch_error"
-  }
- ],
+ "failed_first_verification": [],
  "closed_rows": [],
  "stale_rows_reverified": {
   "rule": "open rows whose last_verified is more than 3 days before this pass (on or before 2026-12-16)",
@@ -185,40 +134,259 @@
   "closed": 0,
   "inconclusive": 0
  },
- "angle_skip_rule": "The last two runs were today's pass 4 and pass 3. Skipped because they ran in one of those and kept fewer than 5: big-tech-agent-teams (2), ai-platform-llmops (4) and enterprise-ai-other-ats (0) in pass 4; ai-x-media (0) in pass 3. enterprise-ai-workday repeated on yield (7, 9); ai-devtools-qa last ran 12-08 (5); internal-ai-builders and smartrecruiters-workable-boards are untried.",
+ "angle_skip_rule": "The last two runs were today's pass 5 and pass 4. Skipped because they ran in one of those and kept fewer than 5: enterprise-ai-workday (3), internal-ai-builders (2), smartrecruiters-workable-boards (1) and ai-devtools-qa (0) in pass 5; big-tech-agent-teams (2), ai-platform-llmops (4) and enterprise-ai-other-ats (0) in pass 4. Chosen: agent-tooling-evals (last ran pass 2), funding-90d (last 12-05), vc-yc-boards (YC last 12-08, VC boards 12-04) and ai-media-voice (last 12-06).",
  "delta": {
   "runner": "hosted",
   "since": "2026-12-12",
-  "postings": 41277,
-  "new_since": 3506,
-  "not_seen": 3197,
-  "title_strict": 124,
-  "title_loose": 648,
-  "location_ok": 430,
-  "shortlist": 430,
+  "postings": 41414,
+  "new_since": 3524,
+  "not_seen": 3210,
+  "title_strict": 125,
+  "title_loose": 658,
+  "location_ok": 437,
+  "shortlist": 437,
   "next_since": "2026-12-12",
   "triaged": 0,
   "mode": "scan only this pass (no fixed delta lane; the session spec gives 4 angles)",
-  "note": "since = pass 4 next_since (the 7-day clamp). After capped, title and company-hosted filters the shortlist held no plausible seed beyond rows earlier passes had already judged, so none was handed to lanes; nothing triaged and next_since stays at this run's since."
+  "note": "since = pass 5 next_since (the 7-day clamp). The shortlist was essentially unchanged from pass 5 (430 -> 437), whose triage found no plausible seed, so none was handed to lanes; nothing triaged and next_since stays at this run's since."
  },
  "new_keys": [
-  "workday|workiva/careers|R12779",
-  "workday|workiva/careers|R11993",
-  "workday|trellix/EnterpriseCareers|JR0037943",
-  "greenhouse|ninjaone|4559320009",
-  "greenhouse|geotab|5482047008",
-  "smartrecruiters|IFS1|744000159974010"
+  "ashby|yaklabs|f5d8654e-40a6-4bae-95bd-b8487f133ab1",
+  "ashby|shield|9b8e37a3-1903-42e6-97e3-c9fbbacfc3be",
+  "ashby|meadowport|d9d38d1f-5b66-4133-82f3-1934ab3a897a",
+  "ashby|Pelico|c0acf6ae-b6e4-428f-9df6-552d522f0d15",
+  "greenhouse|dashlane|8473423",
+  "greenhouse|mattermost|5515817008"
  ],
  "notes": [
-  "This is the fifth pass on 2026-12-19; passes 4, 3, 2 and 1 are kept under earlier_passes as a flat list. Totals above are for this pass only, except open_in_feed, closed_in_feed and rows_in_feed, which describe the feed after it.",
-  "Sourcing: one round, 4 lanes. Verification: 2 job-verifier runs (1 early re-verify of 25 published rows, 1 batch of 8 new rows); no row was verified by a lane that sourced it. 7 of 8 new rows verified; the lead held 1 (Trustly, experience_gap, a proposed reading) after verification, so 6 were published.",
-  "Lead pre-verify drops followed readings already recorded by earlier runs: BambooHR Utah-only / state-list remote (2026-12-09), Tanagram Pear-VC posting from 2025-07 (2026-12-10), LTS Public Trust (pass 1 today), Geotab 3-5 years (pass 1 today). Whether state-restricted US remote counts as US-eligible is a proposed reading for Nick to confirm, not his rule.",
-  "Two sourcer lanes (internal-ai-builders, ai-devtools-qa) exceeded their 40-search and 25-company budgets.",
-  "Trellix JR0037943: listing says Remote United States, JD body says hybrid Frisco TX; recorded in location and red_flags. Workiva R11993 is a separate Senior Staff posting from R12779: sentence overlap 15 of 55 / 52, all company boilerplate (benefits, EEO, intro), so not a level twin.",
-  "The early re-verifier noted that an existing feed row, Voyager 4509297009, requires U.S. Person status and a Secret clearance; it passed verification and was left open for Nick to judge.",
-  "Existing feed rows from companies capped after they were published (e.g. Forus, Amazon) were left in place, as no row is ever deleted."
+  "Sixth pass on 2026-12-19; earlier passes are kept under earlier_passes (newest first).",
+  "All four angles kept fewer than 5 rows; sources mined by five earlier passes today are close to exhausted.",
+  "Two lanes exceeded the 25-company research cap (funding-90d 35, vc-yc-boards 34); ai-media-voice and agent-tooling-evals used 39 of 40 searches.",
+  "Rows held for level or fit were left out rather than published.",
+  "Proposed reading: Yaklabs Self Improvement was kept on its founding-team owner scope (no years line), the same basis on which two Yaklabs siblings were already published; its 38 shared sentences are identical across all four sibling postings (boilerplate, not a twin). Narrative MTS Applied AI was held because MTS is its title for every engineer and the ownership text is generic, with no senior or lead line."
  ],
  "earlier_passes": [
+  {
+   "run_id": "2026-12-19",
+   "pass_number": 5,
+   "generated_at": "2026-12-19T10:40:00-05:00",
+   "angles": [
+    {
+     "angle": "enterprise-ai-workday",
+     "name": "Senior agent / AI-platform engineering roles at US employers on Workday, new tenants only (found via myworkdayjobs.com title-phrase searches)",
+     "seed_rows": 0,
+     "sourced": 3,
+     "sent_to_verify": 3,
+     "verified": 3,
+     "kept": 3,
+     "dropped": 0,
+     "dropped_by_reason": {},
+     "low_yield": true,
+     "note": "tenth run; ~35 unseen tenant/site pairs from 20 searches, only Workiva (wd503) and Trellix yielded; about a dozen search hits were already closed. Kept 3 (<5) for the first time"
+    },
+    {
+     "angle": "internal-ai-builders",
+     "name": "Engineers building agents, MCP connectors, evals or internal AI platforms for established non-AI employers (Greenhouse/Ashby/Lever)",
+     "seed_rows": 0,
+     "sourced": 5,
+     "sent_to_verify": 3,
+     "verified": 3,
+     "kept": 2,
+     "dropped": 3,
+     "dropped_by_reason": {
+      "clearance_or_citizenship": 1,
+      "experience_gap": 2
+     },
+     "low_yield": true,
+     "note": "untried; keeps came from bulk slug guessing of untracked boards (NinjaOne, Geotab; Trustly verified but lead-held for experience_gap), not from title searches; lane overran its search and company budget"
+    },
+    {
+     "angle": "smartrecruiters-workable-boards",
+     "name": "Senior agent / applied-AI roles at US companies on SmartRecruiters and Workable public APIs",
+     "seed_rows": 0,
+     "sourced": 2,
+     "sent_to_verify": 2,
+     "verified": 1,
+     "kept": 1,
+     "dropped": 1,
+     "dropped_by_reason": {
+      "fetch_error": 1
+     },
+     "low_yield": true,
+     "note": "untried; SR and Workable cross-company search are noisy (recruiters, consultancies, already tracked); Workable posting pages are JS shells, so Workable rows fail verification"
+    },
+    {
+     "angle": "ai-devtools-qa",
+     "name": "AI developer tools, coding agents, AI QA/testing and agentic developer-experience roles",
+     "seed_rows": 0,
+     "sourced": 4,
+     "sent_to_verify": 0,
+     "verified": 0,
+     "kept": 0,
+     "dropped": 4,
+     "dropped_by_reason": {
+      "state_restricted_remote": 3,
+      "stale_vc_board_posting": 1
+     },
+     "low_yield": true,
+     "note": "rested since 12-08; large-company devtools roles mostly on company-hosted Greenhouse pages; the four sourced rows repeated earlier lead decisions (BambooHR Utah-only remote, Tanagram 2025 Pear-VC posting); lane overran its search budget"
+    }
+   ],
+   "totals": {
+    "sourced": 14,
+    "merge_dedup_drops": 0,
+    "merge_capped_drops": 0,
+    "duplicate_in_run": 0,
+    "pre_verify_drops": 6,
+    "sent_to_verify": 8,
+    "verified": 7,
+    "post_verify_holds": 1,
+    "failed_first_verification": 1,
+    "verify_inconclusive": 1,
+    "new": 6,
+    "reverified": 25,
+    "reverified_passed": 25,
+    "closed": 0,
+    "reverify_inconclusive": 0,
+    "open_in_feed": 321,
+    "closed_in_feed": 40,
+    "rows_in_feed": 361
+   },
+   "top_fail_reasons": [
+    {
+     "reason": "state_restricted_remote",
+     "count": 3,
+     "stage": "lead pre-verify"
+    },
+    {
+     "reason": "fetch_error",
+     "count": 1,
+     "stage": "verification"
+    },
+    {
+     "reason": "stale_vc_board_posting",
+     "count": 1,
+     "stage": "lead pre-verify"
+    },
+    {
+     "reason": "clearance_or_citizenship",
+     "count": 1,
+     "stage": "lead pre-verify"
+    },
+    {
+     "reason": "experience_gap",
+     "count": 2,
+     "stage": "lead pre-verify (1) and post-verify hold (1)"
+    }
+   ],
+   "merge_drops": [],
+   "pre_verify_drops": [
+    {
+     "key": "greenhouse|bamboohr17|6147522004",
+     "company": "BambooHR",
+     "title": "Staff Agentic Engineer",
+     "lane": "ai-devtools-qa",
+     "reason": "state_restricted_remote (standing reading (dead-ends 2026-12-09): remote limited to Utah, not US-wide; Sr. Agentic Engineer is its level twin)"
+    },
+    {
+     "key": "greenhouse|bamboohr17|6204296004",
+     "company": "BambooHR",
+     "title": "Sr. Agentic Engineer",
+     "lane": "ai-devtools-qa",
+     "reason": "state_restricted_remote (standing reading (dead-ends 2026-12-09): remote limited to Utah, not US-wide; level twin of Staff Agentic Engineer)"
+    },
+    {
+     "key": "greenhouse|bamboohr17|6145893004",
+     "company": "BambooHR",
+     "title": "Principal Architect, AI-Native Developer Experience",
+     "lane": "ai-devtools-qa",
+     "reason": "state_restricted_remote (remote only in 13 listed states (no NY), same class as the 12-09 BambooHR drop; PHP/React/MySQL fluency asked, fit 7)"
+    },
+    {
+     "key": "ashby|Pear-VC|f10facd6-fa09-4465-b282-a5976abdffbd",
+     "company": "Tanagram",
+     "title": "Staff Engineer \u2014 Tanagram",
+     "lane": "ai-devtools-qa",
+     "reason": "stale_vc_board_posting (held as on 2026-12-10: Pear-VC board posting published 2025-07-12 with the VC apply form; employer page offers only a mailto for a differently titled role)"
+    },
+    {
+     "key": "greenhouse|lts|4340374009",
+     "company": "LTS",
+     "title": "Senior Agentic AI Software Engineer",
+     "lane": "internal-ai-builders",
+     "reason": "clearance_or_citizenship (Public Trust clearance plus US-citizen application question at fit 7 (dropped by pass-1 SaaS lane for the same reason))"
+    },
+    {
+     "key": "greenhouse|geotab|5485515008",
+     "company": "Geotab",
+     "title": "Senior AI Platform Developer",
+     "lane": "internal-ai-builders",
+     "reason": "experience_gap (experience_gap/level: JD level line 3-5 years, body calls it Senior Data Platform Developer, fine-tuning/Ray preferred (Geotab 3-5 yrs dead-end))"
+    }
+   ],
+   "post_verify_holds": [
+    {
+     "key": "ashby|trustly|d1eea385-5687-4bd5-88e6-8f254c632b65",
+     "company": "Trustly",
+     "title": "Staff AI Enablement Engineer",
+     "lane": "internal-ai-builders",
+     "reason": "experience_gap (lead hold after verification, proposed reading): JD requires at least 3 years focused on AI/ML systems or LLM infrastructure plus deep fine-tuning/RAG experience, the fact base shows two years of agentic work; San Francisco with no remote flag; AI embedded in payments, risk and fraud. Consistent with the LTS drop for a 3+ years production-AI ask"
+    }
+   ],
+   "duplicates_in_run": [],
+   "failed_first_verification": [
+    {
+     "key": "workable|xora-innovation|99F4E23F09",
+     "company": "Xora Innovation (ELEMYNT)",
+     "title": "Agentic AI Engineer (Xora Portfolio Company)",
+     "lane": "smartrecruiters-workable-boards",
+     "fail_reason": "fetch_error"
+    }
+   ],
+   "closed_rows": [],
+   "stale_rows_reverified": {
+    "rule": "open rows whose last_verified is more than 3 days before this pass (on or before 2026-12-16)",
+    "eligible": 0,
+    "early_reverified": 25,
+    "early_rule": "proposed reading: every open row was verified earlier today, so none was stale; the 25 open rows with the oldest verification timestamps (11:55Z) were re-verified early, in parallel with sourcing, by a verifier that did not source them",
+    "passed": 25,
+    "closed": 0,
+    "inconclusive": 0
+   },
+   "angle_skip_rule": "The last two runs were today's pass 4 and pass 3. Skipped because they ran in one of those and kept fewer than 5: big-tech-agent-teams (2), ai-platform-llmops (4) and enterprise-ai-other-ats (0) in pass 4; ai-x-media (0) in pass 3. enterprise-ai-workday repeated on yield (7, 9); ai-devtools-qa last ran 12-08 (5); internal-ai-builders and smartrecruiters-workable-boards are untried.",
+   "delta": {
+    "runner": "hosted",
+    "since": "2026-12-12",
+    "postings": 41277,
+    "new_since": 3506,
+    "not_seen": 3197,
+    "title_strict": 124,
+    "title_loose": 648,
+    "location_ok": 430,
+    "shortlist": 430,
+    "next_since": "2026-12-12",
+    "triaged": 0,
+    "mode": "scan only this pass (no fixed delta lane; the session spec gives 4 angles)",
+    "note": "since = pass 4 next_since (the 7-day clamp). After capped, title and company-hosted filters the shortlist held no plausible seed beyond rows earlier passes had already judged, so none was handed to lanes; nothing triaged and next_since stays at this run's since."
+   },
+   "new_keys": [
+    "workday|workiva/careers|R12779",
+    "workday|workiva/careers|R11993",
+    "workday|trellix/EnterpriseCareers|JR0037943",
+    "greenhouse|ninjaone|4559320009",
+    "greenhouse|geotab|5482047008",
+    "smartrecruiters|IFS1|744000159974010"
+   ],
+   "notes": [
+    "This is the fifth pass on 2026-12-19; passes 4, 3, 2 and 1 are kept under earlier_passes as a flat list. Totals above are for this pass only, except open_in_feed, closed_in_feed and rows_in_feed, which describe the feed after it.",
+    "Sourcing: one round, 4 lanes. Verification: 2 job-verifier runs (1 early re-verify of 25 published rows, 1 batch of 8 new rows); no row was verified by a lane that sourced it. 7 of 8 new rows verified; the lead held 1 (Trustly, experience_gap, a proposed reading) after verification, so 6 were published.",
+    "Lead pre-verify drops followed readings already recorded by earlier runs: BambooHR Utah-only / state-list remote (2026-12-09), Tanagram Pear-VC posting from 2025-07 (2026-12-10), LTS Public Trust (pass 1 today), Geotab 3-5 years (pass 1 today). Whether state-restricted US remote counts as US-eligible is a proposed reading for Nick to confirm, not his rule.",
+    "Two sourcer lanes (internal-ai-builders, ai-devtools-qa) exceeded their 40-search and 25-company budgets.",
+    "Trellix JR0037943: listing says Remote United States, JD body says hybrid Frisco TX; recorded in location and red_flags. Workiva R11993 is a separate Senior Staff posting from R12779: sentence overlap 15 of 55 / 52, all company boilerplate (benefits, EEO, intro), so not a level twin.",
+    "The early re-verifier noted that an existing feed row, Voyager 4509297009, requires U.S. Person status and a Secret clearance; it passed verification and was left open for Nick to judge.",
+    "Existing feed rows from companies capped after they were published (e.g. Forus, Amazon) were left in place, as no row is ever deleted."
+   ]
+  },
   {
    "run_id": "2026-12-19",
    "pass_number": 4,
