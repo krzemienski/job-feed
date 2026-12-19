@@ -1,122 +1,93 @@
 {
  "run_id": "2026-12-19",
- "pass_number": 4,
- "generated_at": "2026-12-19T10:03:25-05:00",
+ "pass_number": 5,
+ "generated_at": "2026-12-19T10:40:00-05:00",
  "angles": [
   {
    "angle": "enterprise-ai-workday",
-   "name": "Senior agent / AI-platform engineering roles at mid-size and large US employers on Workday, new tenants only (found through myworkdayjobs.com title searches)",
+   "name": "Senior agent / AI-platform engineering roles at US employers on Workday, new tenants only (found via myworkdayjobs.com title-phrase searches)",
    "seed_rows": 0,
-   "sourced": 7,
-   "sent_to_verify": 7,
-   "verified": 7,
-   "kept": 7,
+   "sourced": 3,
+   "sent_to_verify": 3,
+   "verified": 3,
+   "kept": 3,
    "dropped": 0,
    "dropped_by_reason": {},
-   "low_yield": false,
-   "note": "26 title-phrase searches surfaced ~49 unseen tenant/site pairs (~36 scanned); 7 published from 5 new tenants: Datasite x2, Relativity x2, iHerb, Chatham Financial, Data Innovations; ninth run with >=5"
+   "low_yield": true,
+   "note": "tenth run; ~35 unseen tenant/site pairs from 20 searches, only Workiva (wd503) and Trellix yielded; about a dozen search hits were already closed. Kept 3 (<5) for the first time"
   },
   {
-   "angle": "big-tech-agent-teams",
-   "name": "Agent, AI-platform and eval teams inside very large tech companies with statically provable postings (fresh Amazon queries; untried Oracle, IBM, Intuit, Stripe and peers)",
+   "angle": "internal-ai-builders",
+   "name": "Engineers building agents, MCP connectors, evals or internal AI platforms for established non-AI employers (Greenhouse/Ashby/Lever)",
    "seed_rows": 0,
-   "sourced": 11,
-   "sent_to_verify": 4,
-   "verified": 2,
+   "sourced": 5,
+   "sent_to_verify": 3,
+   "verified": 3,
    "kept": 2,
-   "dropped": 9,
+   "dropped": 3,
    "dropped_by_reason": {
-    "capped_or_excluded": 7,
-    "verify_no_apply_control": 2
+    "clearance_or_citizenship": 1,
+    "experience_gap": 2
    },
    "low_yield": true,
-   "note": "7 Amazon rows were dropped at merge (company is on the skip list; its earlier feed rows stay); 2 Oracle rows failed verification (Oracle Cloud page is a JS shell, no static Apply); 2 Intuit rows published from server-rendered jobs.intuit.com pages; IBM, Palantir and big-tech Greenhouse boards gave nothing provable or fitting"
+   "note": "untried; keeps came from bulk slug guessing of untracked boards (NinjaOne, Geotab; Trustly verified but lead-held for experience_gap), not from title searches; lane overran its search and company budget"
   },
   {
-   "angle": "ai-platform-llmops",
-   "name": "Hands-on senior engineers building internal or product AI platforms (agent runtimes, AI enablement, developer productivity for coding agents) at growth companies on Greenhouse/Ashby",
+   "angle": "smartrecruiters-workable-boards",
+   "name": "Senior agent / applied-AI roles at US companies on SmartRecruiters and Workable public APIs",
    "seed_rows": 0,
-   "sourced": 6,
-   "sent_to_verify": 4,
-   "verified": 4,
-   "kept": 4,
-   "dropped": 2,
-   "dropped_by_reason": {
-    "not_engineering_seat": 1,
-    "non_us": 1
-   },
-   "low_yield": true,
-   "note": "6 sourced; lead dropped Supabase AI Tooling Infrastructure (Remote, Global; failed as non_us on 12-09) and Forus AI Platform & Enablement Lead (operations seat); published Kingdom, Forus Developer Productivity, Arca MTS Platform, Blink Health Senior SWE (AI Automation)"
-  },
-  {
-   "angle": "enterprise-ai-other-ats",
-   "name": "Untried: senior agent / GenAI engineering roles at large non-tech US employers on non-Workday ATSs (iCIMS, SmartRecruiters, Oracle Cloud HCM, Avature, SuccessFactors)",
-   "seed_rows": 0,
-   "sourced": 10,
-   "sent_to_verify": 6,
+   "sourced": 2,
+   "sent_to_verify": 2,
    "verified": 1,
-   "kept": 0,
-   "dropped": 10,
+   "kept": 1,
+   "dropped": 1,
    "dropped_by_reason": {
-    "fit_below_7": 2,
-    "experience_gap": 2,
-    "verify_fetch_error": 1,
-    "verify_no_apply_control": 4,
-    "post_verify_lead_hold": 1
+    "fetch_error": 1
    },
    "low_yield": true,
-   "note": "10 sourced; lead dropped 2 Deloitte rows, 1 JPMorgan Chase Lead ML Engineer and 1 Experian architect; all 4 JPMorgan Chase rows (Oracle Cloud HCM) failed no_apply_control and Crum & Forster (iCIMS, 504 to curl) failed fetch_error; EVERSANA (SmartRecruiters) verified but was held by the lead (client-facing consulting role at a marketing agency); 0 published"
+   "note": "untried; SR and Workable cross-company search are noisy (recruiters, consultancies, already tracked); Workable posting pages are JS shells, so Workable rows fail verification"
+  },
+  {
+   "angle": "ai-devtools-qa",
+   "name": "AI developer tools, coding agents, AI QA/testing and agentic developer-experience roles",
+   "seed_rows": 0,
+   "sourced": 4,
+   "sent_to_verify": 0,
+   "verified": 0,
+   "kept": 0,
+   "dropped": 4,
+   "dropped_by_reason": {
+    "state_restricted_remote": 3,
+    "stale_vc_board_posting": 1
+   },
+   "low_yield": true,
+   "note": "rested since 12-08; large-company devtools roles mostly on company-hosted Greenhouse pages; the four sourced rows repeated earlier lead decisions (BambooHR Utah-only remote, Tanagram 2025 Pear-VC posting); lane overran its search budget"
   }
  ],
  "totals": {
-  "sourced": 34,
+  "sourced": 14,
   "merge_dedup_drops": 0,
-  "merge_capped_drops": 7,
+  "merge_capped_drops": 0,
   "duplicate_in_run": 0,
   "pre_verify_drops": 6,
-  "sent_to_verify": 21,
-  "verified": 14,
+  "sent_to_verify": 8,
+  "verified": 7,
   "post_verify_holds": 1,
-  "failed_first_verification": 7,
+  "failed_first_verification": 1,
   "verify_inconclusive": 1,
-  "new": 13,
+  "new": 6,
   "reverified": 25,
   "reverified_passed": 25,
   "closed": 0,
   "reverify_inconclusive": 0,
-  "open_in_feed": 315,
+  "open_in_feed": 321,
   "closed_in_feed": 40,
-  "rows_in_feed": 355
+  "rows_in_feed": 361
  },
  "top_fail_reasons": [
   {
-   "reason": "capped_or_excluded",
-   "count": 7,
-   "stage": "lead merge"
-  },
-  {
-   "reason": "no_apply_control",
-   "count": 6,
-   "stage": "verification"
-  },
-  {
-   "reason": "fit_below_7",
-   "count": 2,
-   "stage": "lead pre-verify"
-  },
-  {
-   "reason": "experience_gap",
-   "count": 2,
-   "stage": "lead pre-verify"
-  },
-  {
-   "reason": "not_engineering_seat",
-   "count": 1,
-   "stage": "lead pre-verify"
-  },
-  {
-   "reason": "non_us",
-   "count": 1,
+   "reason": "state_restricted_remote",
+   "count": 3,
    "stage": "lead pre-verify"
   },
   {
@@ -125,165 +96,83 @@
    "stage": "verification"
   },
   {
-   "reason": "post_verify_lead_hold",
+   "reason": "stale_vc_board_posting",
    "count": 1,
-   "stage": "lead post-verify"
+   "stage": "lead pre-verify"
+  },
+  {
+   "reason": "clearance_or_citizenship",
+   "count": 1,
+   "stage": "lead pre-verify"
+  },
+  {
+   "reason": "experience_gap",
+   "count": 2,
+   "stage": "lead pre-verify (1) and post-verify hold (1)"
   }
  ],
- "merge_drops": [
-  {
-   "key": "amazon|amazon.jobs|10602858",
-   "company": "Amazon",
-   "title": "Senior Software Development Engineer, Ads Experience Framework",
-   "lane": "big-tech-agent-teams",
-   "reason": "capped_or_excluded"
-  },
-  {
-   "key": "amazon|amazon.jobs|10622197",
-   "company": "Amazon",
-   "title": "Software Development Engineer, Ads Agentic Targeting Experience, Ads Demand Tech Products, Targeting",
-   "lane": "big-tech-agent-teams",
-   "reason": "capped_or_excluded"
-  },
-  {
-   "key": "amazon|amazon.jobs|10604854",
-   "company": "Amazon",
-   "title": "Sr. Software Development Engineer, Agentic AI, Velocity Labs",
-   "lane": "big-tech-agent-teams",
-   "reason": "capped_or_excluded"
-  },
-  {
-   "key": "amazon|amazon.jobs|10502605",
-   "company": "Amazon",
-   "title": "Sr. Software Dev Engineer, Benefits Experience and Technology (BXT)",
-   "lane": "big-tech-agent-teams",
-   "reason": "capped_or_excluded"
-  },
-  {
-   "key": "amazon|amazon.jobs|10630345",
-   "company": "Amazon",
-   "title": "Sr Forward Deployed Engineer, AWS Forward Deployed Engineering",
-   "lane": "big-tech-agent-teams",
-   "reason": "capped_or_excluded"
-  },
-  {
-   "key": "amazon|amazon.jobs|10517792",
-   "company": "Amazon",
-   "title": "Senior Software Engineer, AWS Applied AI Solutions",
-   "lane": "big-tech-agent-teams",
-   "reason": "capped_or_excluded"
-  },
-  {
-   "key": "amazon|amazon.jobs|10603767",
-   "company": "Amazon",
-   "title": "Principal, Senior Principal and Distinguished Engineer, AWS Agentic AI",
-   "lane": "big-tech-agent-teams",
-   "reason": "capped_or_excluded"
-  }
- ],
+ "merge_drops": [],
  "pre_verify_drops": [
   {
-   "key": "ashby|forus|84974c35-f365-4d0d-85da-95cf0fc25236",
-   "company": "Forus",
-   "title": "AI Platform & Enablement Lead",
-   "lane": "ai-platform-llmops",
-   "reason": "not_engineering_seat (Operations & Scaling department; 5-10 years as a product manager, optimizer or builder)"
+   "key": "greenhouse|bamboohr17|6147522004",
+   "company": "BambooHR",
+   "title": "Staff Agentic Engineer",
+   "lane": "ai-devtools-qa",
+   "reason": "state_restricted_remote (standing reading (dead-ends 2026-12-09): remote limited to Utah, not US-wide; Sr. Agentic Engineer is its level twin)"
   },
   {
-   "key": "ashby|supabase|fb0b563a-e541-43fd-8555-9eb6473aaa11",
-   "company": "Supabase",
-   "title": "Software Engineer - AI Tooling Infrastructure",
-   "lane": "ai-platform-llmops",
-   "reason": "non_us (Remote, Global with no US-specific location; same posting failed verification as non_us on 2026-12-09; same team as a tracked row)"
+   "key": "greenhouse|bamboohr17|6204296004",
+   "company": "BambooHR",
+   "title": "Sr. Agentic Engineer",
+   "lane": "ai-devtools-qa",
+   "reason": "state_restricted_remote (standing reading (dead-ends 2026-12-09): remote limited to Utah, not US-wide; level twin of Staff Agentic Engineer)"
   },
   {
-   "key": "smartrecruiters|Experian|744000167566538",
-   "company": "Experian",
-   "title": "Staff Software Architect (AI)",
-   "lane": "enterprise-ai-other-ats",
-   "reason": "fit_below_7 on lead read (architect role whose core is real-time API platform/gateway scalability; agents and coding tools are secondary)"
+   "key": "greenhouse|bamboohr17|6145893004",
+   "company": "BambooHR",
+   "title": "Principal Architect, AI-Native Developer Experience",
+   "lane": "ai-devtools-qa",
+   "reason": "state_restricted_remote (remote only in 13 listed states (no NY), same class as the 12-09 BambooHR drop; PHP/React/MySQL fluency asked, fit 7)"
   },
   {
-   "key": "oracle-hcm|jpmc.fa.oraclecloud.com/CX_1001|210769872",
-   "company": "JPMorgan Chase",
-   "title": "Lead Machine Learning Engineer - Generative AI and Agent Platforms",
-   "lane": "enterprise-ai-other-ats",
-   "reason": "experience_gap (Lead ML Engineer: 5+ years applied AI/ML plus 4+ years delivering AI/ML solutions)"
+   "key": "ashby|Pear-VC|f10facd6-fa09-4465-b282-a5976abdffbd",
+   "company": "Tanagram",
+   "title": "Staff Engineer \u2014 Tanagram",
+   "lane": "ai-devtools-qa",
+   "reason": "stale_vc_board_posting (held as on 2026-12-10: Pear-VC board posting published 2025-07-12 with the VC apply form; employer page offers only a mailto for a differently titled role)"
   },
   {
-   "key": "avature|apply.deloitte.com|361646",
-   "company": "Deloitte",
-   "title": "Lead Applied AI Engineer II",
-   "lane": "enterprise-ai-other-ats",
-   "reason": "fit_below_7 on lead read (stack list led by Angular/C#/.NET/Java; 3+ years building AI/ML applications required)"
+   "key": "greenhouse|lts|4340374009",
+   "company": "LTS",
+   "title": "Senior Agentic AI Software Engineer",
+   "lane": "internal-ai-builders",
+   "reason": "clearance_or_citizenship (Public Trust clearance plus US-citizen application question at fit 7 (dropped by pass-1 SaaS lane for the same reason))"
   },
   {
-   "key": "avature|apply.deloitte.com|363947",
-   "company": "Deloitte",
-   "title": "Agentic AI Engineer - Senior - Anthropic Claude",
-   "lane": "enterprise-ai-other-ats",
-   "reason": "experience_gap + consulting client delivery (4+ years production AI/ML; travel up to 50%)"
+   "key": "greenhouse|geotab|5485515008",
+   "company": "Geotab",
+   "title": "Senior AI Platform Developer",
+   "lane": "internal-ai-builders",
+   "reason": "experience_gap (experience_gap/level: JD level line 3-5 years, body calls it Senior Data Platform Developer, fine-tuning/Ray preferred (Geotab 3-5 yrs dead-end))"
   }
  ],
  "post_verify_holds": [
   {
-   "key": "smartrecruiters|EVERSANA1|744000162776622",
-   "company": "EVERSANA",
-   "title": "Sr. AI Developer, Engineering (Senior AI Agency Engineer)",
-   "lane": "enterprise-ai-other-ats",
-   "reason": "lead hold after verification: client-facing consulting and solutions-architect role at a life-sciences marketing agency (same shape as the dropped Deloitte rows), fit 7"
+   "key": "ashby|trustly|d1eea385-5687-4bd5-88e6-8f254c632b65",
+   "company": "Trustly",
+   "title": "Staff AI Enablement Engineer",
+   "lane": "internal-ai-builders",
+   "reason": "experience_gap (lead hold after verification, proposed reading): JD requires at least 3 years focused on AI/ML systems or LLM infrastructure plus deep fine-tuning/RAG experience, the fact base shows two years of agentic work; San Francisco with no remote flag; AI embedded in payments, risk and fraud. Consistent with the LTS drop for a 3+ years production-AI ask"
   }
  ],
  "duplicates_in_run": [],
  "failed_first_verification": [
   {
-   "key": "icims|careers-cfins.icims.com|5106",
-   "company": "Crum & Forster",
-   "title": "Principal, AI Engineer (Remote)",
-   "lane": "enterprise-ai-other-ats",
+   "key": "workable|xora-innovation|99F4E23F09",
+   "company": "Xora Innovation (ELEMYNT)",
+   "title": "Agentic AI Engineer (Xora Portfolio Company)",
+   "lane": "smartrecruiters-workable-boards",
    "fail_reason": "fetch_error"
-  },
-  {
-   "key": "oracle-hcm|careers.oracle.com|343362",
-   "company": "Oracle",
-   "title": "Lead Principal Platform Software Engineer",
-   "lane": "big-tech-agent-teams",
-   "fail_reason": "no_apply_control"
-  },
-  {
-   "key": "oracle-hcm|careers.oracle.com|352439",
-   "company": "Oracle",
-   "title": "Principal Platform Software Engineer",
-   "lane": "big-tech-agent-teams",
-   "fail_reason": "no_apply_control"
-  },
-  {
-   "key": "oracle-hcm|jpmc.fa.oraclecloud.com/CX_1001|210768627",
-   "company": "JPMorgan Chase",
-   "title": "Lead Software Engineer - ML Engineer for Agent Platform",
-   "lane": "enterprise-ai-other-ats",
-   "fail_reason": "no_apply_control"
-  },
-  {
-   "key": "oracle-hcm|jpmc.fa.oraclecloud.com/CX_1001|210809007",
-   "company": "JPMorgan Chase",
-   "title": "Lead Software Engineer- Gen AI/Python/AWS",
-   "lane": "enterprise-ai-other-ats",
-   "fail_reason": "no_apply_control"
-  },
-  {
-   "key": "oracle-hcm|jpmc.fa.oraclecloud.com/CX_1001|210778106",
-   "company": "JPMorgan Chase",
-   "title": "Lead Software Engineer - Agentic AI",
-   "lane": "enterprise-ai-other-ats",
-   "fail_reason": "no_apply_control"
-  },
-  {
-   "key": "oracle-hcm|jpmc.fa.oraclecloud.com/CX_1001|210790822",
-   "company": "JPMorgan Chase",
-   "title": "Lead Software Engineer - Agentic AI",
-   "lane": "enterprise-ai-other-ats",
-   "fail_reason": "no_apply_control"
   }
  ],
  "closed_rows": [],
@@ -291,53 +180,385 @@
   "rule": "open rows whose last_verified is more than 3 days before this pass (on or before 2026-12-16)",
   "eligible": 0,
   "early_reverified": 25,
-  "early_rule": "proposed reading: every open row was verified earlier today, so none was stale; the 25 open rows with the oldest verification timestamps were re-verified early, in parallel with sourcing, by a verifier that did not source them",
+  "early_rule": "proposed reading: every open row was verified earlier today, so none was stale; the 25 open rows with the oldest verification timestamps (11:55Z) were re-verified early, in parallel with sourcing, by a verifier that did not source them",
   "passed": 25,
   "closed": 0,
   "inconclusive": 0
  },
- "angle_skip_rule": "The last two runs were today's pass 3 and pass 2. Skipped because they ran in one of those and kept fewer than 5: ai-x-media (0) in pass 3; vertical-ai-agents (1), agent-tooling-evals (2) and remote-niche-boards (0) in pass 2. enterprise-ai-workday (9, 11), big-tech-agent-teams (11) and ai-platform-llmops (5) repeated on yield; enterprise-ai-other-ats is untried. applied-ai-fde and saas-agent-products (low in pass 1) were not repeated.",
+ "angle_skip_rule": "The last two runs were today's pass 4 and pass 3. Skipped because they ran in one of those and kept fewer than 5: big-tech-agent-teams (2), ai-platform-llmops (4) and enterprise-ai-other-ats (0) in pass 4; ai-x-media (0) in pass 3. enterprise-ai-workday repeated on yield (7, 9); ai-devtools-qa last ran 12-08 (5); internal-ai-builders and smartrecruiters-workable-boards are untried.",
  "delta": {
   "runner": "hosted",
   "since": "2026-12-12",
-  "postings": 41324,
-  "new_since": 3505,
-  "not_seen": 3195,
-  "title_strict": 122,
-  "title_loose": 646,
+  "postings": 41277,
+  "new_since": 3506,
+  "not_seen": 3197,
+  "title_strict": 124,
+  "title_loose": 648,
   "location_ok": 430,
   "shortlist": 430,
   "next_since": "2026-12-12",
   "triaged": 0,
   "mode": "scan only this pass (no fixed delta lane; the session spec gives 4 angles)",
-  "note": "since = pass 3 next_since (2026-12-12, the 7-day clamp). The scan ran in parallel with verification; no shortlist rows were handed to lanes this pass, so nothing was triaged and next_since stays at this run's since. The window was already shown by pass 3 to hold no plausible seeds after filters."
+  "note": "since = pass 4 next_since (the 7-day clamp). After capped, title and company-hosted filters the shortlist held no plausible seed beyond rows earlier passes had already judged, so none was handed to lanes; nothing triaged and next_since stays at this run's since."
  },
  "new_keys": [
-  "talentbrew|jobs.intuit.com|104363050432",
-  "talentbrew|jobs.intuit.com|102340338848",
-  "workday|datasite/datasite|R36297",
-  "workday|datasite/datasite|R36487",
-  "workday|kcura/External_Career_Site|26-0436",
-  "workday|kcura/External_Career_Site|26-0441",
-  "workday|iherb/Careers|R106998",
-  "workday|chathamfinancial/ChathamFinancial|R-100377",
-  "workday|datainnovations/DIcareers|JR100013",
-  "greenhouse|blinkhealth|8976743002",
-  "ashby|Kingdom|dd7599cb-4e64-4bdf-97da-f7e9cb1f875e",
-  "ashby|forus|76ade715-6381-4d1f-bb54-7392710bb9a6",
-  "ashby|arca|9310f793-c4e3-4ac6-905a-1bd411cd8096"
+  "workday|workiva/careers|R12779",
+  "workday|workiva/careers|R11993",
+  "workday|trellix/EnterpriseCareers|JR0037943",
+  "greenhouse|ninjaone|4559320009",
+  "greenhouse|geotab|5482047008",
+  "smartrecruiters|IFS1|744000159974010"
  ],
  "notes": [
-  "This is the fourth pass on 2026-12-19; passes 3, 2 and 1 are kept under earlier_passes. Totals above are for this pass only, except open_in_feed, closed_in_feed and rows_in_feed, which describe the feed after it.",
-  "Sourcing: one round, 4 lanes. Verification: 3 job-verifier batches (1 early re-verify of 25 published rows, 2 batches of 10 and 11 new rows); no row was verified by a lane that sourced it. 14 new rows verified; the lead held 1 (EVERSANA) after verification, so 13 were published.",
-  "7 Amazon rows sourced this pass were dropped at merge because Amazon is now on the skip list. The 18 Amazon rows already in the feed were published before that and are left in place (rows are never deleted).",
-  "Dedup (job_id, id-in-URL, board|title), capped and excluded-company checks were re-run against the tracked-keys list, the skip list and feed.json just before the feed was written; none of the 13 new rows hit.",
-  "Oracle Cloud Candidate Experience rows (Oracle x2, JPMorgan Chase x4) were not published: the public REST API returns the requisition and JD, but the posting page is a JavaScript shell with no static Apply control, so they failed verification as no_apply_control.",
-  "Workday rows are proven by the cxs API (canApply true, POST search presence) plus a 200 posting page with JobPosting JSON-LD, as on earlier passes; the static page has no Apply anchor. Intuit rows have a static Apply Now anchor whose target returns the application page for the live req.",
-  "Lead checks after verification: every jd_evidence quote and level_quote on the 13 new rows is a substring of the live JD text (Workday cxs, Ashby posting-api, Greenhouse API, Intuit page); cited fact-base lines were read against each quote. Same-team siblings of feed rows (Blink Health Senior vs Staff AI Automation: 11 of 40 sentences shared; Arca Platform vs Agent Platform: 15 of 55, mostly boilerplate) were kept as distinct roles.",
-  "Proposed readings by the lead: Forus Developer Productivity and Arca MTS Platform are untitled with no years line and are kept on concrete org-wide owner scope (level_inferred true); Chatham Financial Engineering Manager is a player-coach role with hands-on eval/platform work; iHerb Principal (remoteType Remote, Home Office CA) is US-eligible but US-wide remote is not stated (flagged)."
+  "This is the fifth pass on 2026-12-19; passes 4, 3, 2 and 1 are kept under earlier_passes as a flat list. Totals above are for this pass only, except open_in_feed, closed_in_feed and rows_in_feed, which describe the feed after it.",
+  "Sourcing: one round, 4 lanes. Verification: 2 job-verifier runs (1 early re-verify of 25 published rows, 1 batch of 8 new rows); no row was verified by a lane that sourced it. 7 of 8 new rows verified; the lead held 1 (Trustly, experience_gap, a proposed reading) after verification, so 6 were published.",
+  "Lead pre-verify drops followed readings already recorded by earlier runs: BambooHR Utah-only / state-list remote (2026-12-09), Tanagram Pear-VC posting from 2025-07 (2026-12-10), LTS Public Trust (pass 1 today), Geotab 3-5 years (pass 1 today). Whether state-restricted US remote counts as US-eligible is a proposed reading for Nick to confirm, not his rule.",
+  "Two sourcer lanes (internal-ai-builders, ai-devtools-qa) exceeded their 40-search and 25-company budgets.",
+  "Trellix JR0037943: listing says Remote United States, JD body says hybrid Frisco TX; recorded in location and red_flags. Workiva R11993 is a separate Senior Staff posting from R12779: sentence overlap 15 of 55 / 52, all company boilerplate (benefits, EEO, intro), so not a level twin.",
+  "The early re-verifier noted that an existing feed row, Voyager 4509297009, requires U.S. Person status and a Secret clearance; it passed verification and was left open for Nick to judge.",
+  "Existing feed rows from companies capped after they were published (e.g. Forus, Amazon) were left in place, as no row is ever deleted."
  ],
  "earlier_passes": [
+  {
+   "run_id": "2026-12-19",
+   "pass_number": 4,
+   "generated_at": "2026-12-19T10:03:25-05:00",
+   "angles": [
+    {
+     "angle": "enterprise-ai-workday",
+     "name": "Senior agent / AI-platform engineering roles at mid-size and large US employers on Workday, new tenants only (found through myworkdayjobs.com title searches)",
+     "seed_rows": 0,
+     "sourced": 7,
+     "sent_to_verify": 7,
+     "verified": 7,
+     "kept": 7,
+     "dropped": 0,
+     "dropped_by_reason": {},
+     "low_yield": false,
+     "note": "26 title-phrase searches surfaced ~49 unseen tenant/site pairs (~36 scanned); 7 published from 5 new tenants: Datasite x2, Relativity x2, iHerb, Chatham Financial, Data Innovations; ninth run with >=5"
+    },
+    {
+     "angle": "big-tech-agent-teams",
+     "name": "Agent, AI-platform and eval teams inside very large tech companies with statically provable postings (fresh Amazon queries; untried Oracle, IBM, Intuit, Stripe and peers)",
+     "seed_rows": 0,
+     "sourced": 11,
+     "sent_to_verify": 4,
+     "verified": 2,
+     "kept": 2,
+     "dropped": 9,
+     "dropped_by_reason": {
+      "capped_or_excluded": 7,
+      "verify_no_apply_control": 2
+     },
+     "low_yield": true,
+     "note": "7 Amazon rows were dropped at merge (company is on the skip list; its earlier feed rows stay); 2 Oracle rows failed verification (Oracle Cloud page is a JS shell, no static Apply); 2 Intuit rows published from server-rendered jobs.intuit.com pages; IBM, Palantir and big-tech Greenhouse boards gave nothing provable or fitting"
+    },
+    {
+     "angle": "ai-platform-llmops",
+     "name": "Hands-on senior engineers building internal or product AI platforms (agent runtimes, AI enablement, developer productivity for coding agents) at growth companies on Greenhouse/Ashby",
+     "seed_rows": 0,
+     "sourced": 6,
+     "sent_to_verify": 4,
+     "verified": 4,
+     "kept": 4,
+     "dropped": 2,
+     "dropped_by_reason": {
+      "not_engineering_seat": 1,
+      "non_us": 1
+     },
+     "low_yield": true,
+     "note": "6 sourced; lead dropped Supabase AI Tooling Infrastructure (Remote, Global; failed as non_us on 12-09) and Forus AI Platform & Enablement Lead (operations seat); published Kingdom, Forus Developer Productivity, Arca MTS Platform, Blink Health Senior SWE (AI Automation)"
+    },
+    {
+     "angle": "enterprise-ai-other-ats",
+     "name": "Untried: senior agent / GenAI engineering roles at large non-tech US employers on non-Workday ATSs (iCIMS, SmartRecruiters, Oracle Cloud HCM, Avature, SuccessFactors)",
+     "seed_rows": 0,
+     "sourced": 10,
+     "sent_to_verify": 6,
+     "verified": 1,
+     "kept": 0,
+     "dropped": 10,
+     "dropped_by_reason": {
+      "fit_below_7": 2,
+      "experience_gap": 2,
+      "verify_fetch_error": 1,
+      "verify_no_apply_control": 4,
+      "post_verify_lead_hold": 1
+     },
+     "low_yield": true,
+     "note": "10 sourced; lead dropped 2 Deloitte rows, 1 JPMorgan Chase Lead ML Engineer and 1 Experian architect; all 4 JPMorgan Chase rows (Oracle Cloud HCM) failed no_apply_control and Crum & Forster (iCIMS, 504 to curl) failed fetch_error; EVERSANA (SmartRecruiters) verified but was held by the lead (client-facing consulting role at a marketing agency); 0 published"
+    }
+   ],
+   "totals": {
+    "sourced": 34,
+    "merge_dedup_drops": 0,
+    "merge_capped_drops": 7,
+    "duplicate_in_run": 0,
+    "pre_verify_drops": 6,
+    "sent_to_verify": 21,
+    "verified": 14,
+    "post_verify_holds": 1,
+    "failed_first_verification": 7,
+    "verify_inconclusive": 1,
+    "new": 13,
+    "reverified": 25,
+    "reverified_passed": 25,
+    "closed": 0,
+    "reverify_inconclusive": 0,
+    "open_in_feed": 315,
+    "closed_in_feed": 40,
+    "rows_in_feed": 355
+   },
+   "top_fail_reasons": [
+    {
+     "reason": "capped_or_excluded",
+     "count": 7,
+     "stage": "lead merge"
+    },
+    {
+     "reason": "no_apply_control",
+     "count": 6,
+     "stage": "verification"
+    },
+    {
+     "reason": "fit_below_7",
+     "count": 2,
+     "stage": "lead pre-verify"
+    },
+    {
+     "reason": "experience_gap",
+     "count": 2,
+     "stage": "lead pre-verify"
+    },
+    {
+     "reason": "not_engineering_seat",
+     "count": 1,
+     "stage": "lead pre-verify"
+    },
+    {
+     "reason": "non_us",
+     "count": 1,
+     "stage": "lead pre-verify"
+    },
+    {
+     "reason": "fetch_error",
+     "count": 1,
+     "stage": "verification"
+    },
+    {
+     "reason": "post_verify_lead_hold",
+     "count": 1,
+     "stage": "lead post-verify"
+    }
+   ],
+   "merge_drops": [
+    {
+     "key": "amazon|amazon.jobs|10602858",
+     "company": "Amazon",
+     "title": "Senior Software Development Engineer, Ads Experience Framework",
+     "lane": "big-tech-agent-teams",
+     "reason": "capped_or_excluded"
+    },
+    {
+     "key": "amazon|amazon.jobs|10622197",
+     "company": "Amazon",
+     "title": "Software Development Engineer, Ads Agentic Targeting Experience, Ads Demand Tech Products, Targeting",
+     "lane": "big-tech-agent-teams",
+     "reason": "capped_or_excluded"
+    },
+    {
+     "key": "amazon|amazon.jobs|10604854",
+     "company": "Amazon",
+     "title": "Sr. Software Development Engineer, Agentic AI, Velocity Labs",
+     "lane": "big-tech-agent-teams",
+     "reason": "capped_or_excluded"
+    },
+    {
+     "key": "amazon|amazon.jobs|10502605",
+     "company": "Amazon",
+     "title": "Sr. Software Dev Engineer, Benefits Experience and Technology (BXT)",
+     "lane": "big-tech-agent-teams",
+     "reason": "capped_or_excluded"
+    },
+    {
+     "key": "amazon|amazon.jobs|10630345",
+     "company": "Amazon",
+     "title": "Sr Forward Deployed Engineer, AWS Forward Deployed Engineering",
+     "lane": "big-tech-agent-teams",
+     "reason": "capped_or_excluded"
+    },
+    {
+     "key": "amazon|amazon.jobs|10517792",
+     "company": "Amazon",
+     "title": "Senior Software Engineer, AWS Applied AI Solutions",
+     "lane": "big-tech-agent-teams",
+     "reason": "capped_or_excluded"
+    },
+    {
+     "key": "amazon|amazon.jobs|10603767",
+     "company": "Amazon",
+     "title": "Principal, Senior Principal and Distinguished Engineer, AWS Agentic AI",
+     "lane": "big-tech-agent-teams",
+     "reason": "capped_or_excluded"
+    }
+   ],
+   "pre_verify_drops": [
+    {
+     "key": "ashby|forus|84974c35-f365-4d0d-85da-95cf0fc25236",
+     "company": "Forus",
+     "title": "AI Platform & Enablement Lead",
+     "lane": "ai-platform-llmops",
+     "reason": "not_engineering_seat (Operations & Scaling department; 5-10 years as a product manager, optimizer or builder)"
+    },
+    {
+     "key": "ashby|supabase|fb0b563a-e541-43fd-8555-9eb6473aaa11",
+     "company": "Supabase",
+     "title": "Software Engineer - AI Tooling Infrastructure",
+     "lane": "ai-platform-llmops",
+     "reason": "non_us (Remote, Global with no US-specific location; same posting failed verification as non_us on 2026-12-09; same team as a tracked row)"
+    },
+    {
+     "key": "smartrecruiters|Experian|744000167566538",
+     "company": "Experian",
+     "title": "Staff Software Architect (AI)",
+     "lane": "enterprise-ai-other-ats",
+     "reason": "fit_below_7 on lead read (architect role whose core is real-time API platform/gateway scalability; agents and coding tools are secondary)"
+    },
+    {
+     "key": "oracle-hcm|jpmc.fa.oraclecloud.com/CX_1001|210769872",
+     "company": "JPMorgan Chase",
+     "title": "Lead Machine Learning Engineer - Generative AI and Agent Platforms",
+     "lane": "enterprise-ai-other-ats",
+     "reason": "experience_gap (Lead ML Engineer: 5+ years applied AI/ML plus 4+ years delivering AI/ML solutions)"
+    },
+    {
+     "key": "avature|apply.deloitte.com|361646",
+     "company": "Deloitte",
+     "title": "Lead Applied AI Engineer II",
+     "lane": "enterprise-ai-other-ats",
+     "reason": "fit_below_7 on lead read (stack list led by Angular/C#/.NET/Java; 3+ years building AI/ML applications required)"
+    },
+    {
+     "key": "avature|apply.deloitte.com|363947",
+     "company": "Deloitte",
+     "title": "Agentic AI Engineer - Senior - Anthropic Claude",
+     "lane": "enterprise-ai-other-ats",
+     "reason": "experience_gap + consulting client delivery (4+ years production AI/ML; travel up to 50%)"
+    }
+   ],
+   "post_verify_holds": [
+    {
+     "key": "smartrecruiters|EVERSANA1|744000162776622",
+     "company": "EVERSANA",
+     "title": "Sr. AI Developer, Engineering (Senior AI Agency Engineer)",
+     "lane": "enterprise-ai-other-ats",
+     "reason": "lead hold after verification: client-facing consulting and solutions-architect role at a life-sciences marketing agency (same shape as the dropped Deloitte rows), fit 7"
+    }
+   ],
+   "duplicates_in_run": [],
+   "failed_first_verification": [
+    {
+     "key": "icims|careers-cfins.icims.com|5106",
+     "company": "Crum & Forster",
+     "title": "Principal, AI Engineer (Remote)",
+     "lane": "enterprise-ai-other-ats",
+     "fail_reason": "fetch_error"
+    },
+    {
+     "key": "oracle-hcm|careers.oracle.com|343362",
+     "company": "Oracle",
+     "title": "Lead Principal Platform Software Engineer",
+     "lane": "big-tech-agent-teams",
+     "fail_reason": "no_apply_control"
+    },
+    {
+     "key": "oracle-hcm|careers.oracle.com|352439",
+     "company": "Oracle",
+     "title": "Principal Platform Software Engineer",
+     "lane": "big-tech-agent-teams",
+     "fail_reason": "no_apply_control"
+    },
+    {
+     "key": "oracle-hcm|jpmc.fa.oraclecloud.com/CX_1001|210768627",
+     "company": "JPMorgan Chase",
+     "title": "Lead Software Engineer - ML Engineer for Agent Platform",
+     "lane": "enterprise-ai-other-ats",
+     "fail_reason": "no_apply_control"
+    },
+    {
+     "key": "oracle-hcm|jpmc.fa.oraclecloud.com/CX_1001|210809007",
+     "company": "JPMorgan Chase",
+     "title": "Lead Software Engineer- Gen AI/Python/AWS",
+     "lane": "enterprise-ai-other-ats",
+     "fail_reason": "no_apply_control"
+    },
+    {
+     "key": "oracle-hcm|jpmc.fa.oraclecloud.com/CX_1001|210778106",
+     "company": "JPMorgan Chase",
+     "title": "Lead Software Engineer - Agentic AI",
+     "lane": "enterprise-ai-other-ats",
+     "fail_reason": "no_apply_control"
+    },
+    {
+     "key": "oracle-hcm|jpmc.fa.oraclecloud.com/CX_1001|210790822",
+     "company": "JPMorgan Chase",
+     "title": "Lead Software Engineer - Agentic AI",
+     "lane": "enterprise-ai-other-ats",
+     "fail_reason": "no_apply_control"
+    }
+   ],
+   "closed_rows": [],
+   "stale_rows_reverified": {
+    "rule": "open rows whose last_verified is more than 3 days before this pass (on or before 2026-12-16)",
+    "eligible": 0,
+    "early_reverified": 25,
+    "early_rule": "proposed reading: every open row was verified earlier today, so none was stale; the 25 open rows with the oldest verification timestamps were re-verified early, in parallel with sourcing, by a verifier that did not source them",
+    "passed": 25,
+    "closed": 0,
+    "inconclusive": 0
+   },
+   "angle_skip_rule": "The last two runs were today's pass 3 and pass 2. Skipped because they ran in one of those and kept fewer than 5: ai-x-media (0) in pass 3; vertical-ai-agents (1), agent-tooling-evals (2) and remote-niche-boards (0) in pass 2. enterprise-ai-workday (9, 11), big-tech-agent-teams (11) and ai-platform-llmops (5) repeated on yield; enterprise-ai-other-ats is untried. applied-ai-fde and saas-agent-products (low in pass 1) were not repeated.",
+   "delta": {
+    "runner": "hosted",
+    "since": "2026-12-12",
+    "postings": 41324,
+    "new_since": 3505,
+    "not_seen": 3195,
+    "title_strict": 122,
+    "title_loose": 646,
+    "location_ok": 430,
+    "shortlist": 430,
+    "next_since": "2026-12-12",
+    "triaged": 0,
+    "mode": "scan only this pass (no fixed delta lane; the session spec gives 4 angles)",
+    "note": "since = pass 3 next_since (2026-12-12, the 7-day clamp). The scan ran in parallel with verification; no shortlist rows were handed to lanes this pass, so nothing was triaged and next_since stays at this run's since. The window was already shown by pass 3 to hold no plausible seeds after filters."
+   },
+   "new_keys": [
+    "talentbrew|jobs.intuit.com|104363050432",
+    "talentbrew|jobs.intuit.com|102340338848",
+    "workday|datasite/datasite|R36297",
+    "workday|datasite/datasite|R36487",
+    "workday|kcura/External_Career_Site|26-0436",
+    "workday|kcura/External_Career_Site|26-0441",
+    "workday|iherb/Careers|R106998",
+    "workday|chathamfinancial/ChathamFinancial|R-100377",
+    "workday|datainnovations/DIcareers|JR100013",
+    "greenhouse|blinkhealth|8976743002",
+    "ashby|Kingdom|dd7599cb-4e64-4bdf-97da-f7e9cb1f875e",
+    "ashby|forus|76ade715-6381-4d1f-bb54-7392710bb9a6",
+    "ashby|arca|9310f793-c4e3-4ac6-905a-1bd411cd8096"
+   ],
+   "notes": [
+    "This is the fourth pass on 2026-12-19; passes 3, 2 and 1 are kept under earlier_passes. Totals above are for this pass only, except open_in_feed, closed_in_feed and rows_in_feed, which describe the feed after it.",
+    "Sourcing: one round, 4 lanes. Verification: 3 job-verifier batches (1 early re-verify of 25 published rows, 2 batches of 10 and 11 new rows); no row was verified by a lane that sourced it. 14 new rows verified; the lead held 1 (EVERSANA) after verification, so 13 were published.",
+    "7 Amazon rows sourced this pass were dropped at merge because Amazon is now on the skip list. The 18 Amazon rows already in the feed were published before that and are left in place (rows are never deleted).",
+    "Dedup (job_id, id-in-URL, board|title), capped and excluded-company checks were re-run against the tracked-keys list, the skip list and feed.json just before the feed was written; none of the 13 new rows hit.",
+    "Oracle Cloud Candidate Experience rows (Oracle x2, JPMorgan Chase x4) were not published: the public REST API returns the requisition and JD, but the posting page is a JavaScript shell with no static Apply control, so they failed verification as no_apply_control.",
+    "Workday rows are proven by the cxs API (canApply true, POST search presence) plus a 200 posting page with JobPosting JSON-LD, as on earlier passes; the static page has no Apply anchor. Intuit rows have a static Apply Now anchor whose target returns the application page for the live req.",
+    "Lead checks after verification: every jd_evidence quote and level_quote on the 13 new rows is a substring of the live JD text (Workday cxs, Ashby posting-api, Greenhouse API, Intuit page); cited fact-base lines were read against each quote. Same-team siblings of feed rows (Blink Health Senior vs Staff AI Automation: 11 of 40 sentences shared; Arca Platform vs Agent Platform: 15 of 55, mostly boilerplate) were kept as distinct roles.",
+    "Proposed readings by the lead: Forus Developer Productivity and Arca MTS Platform are untitled with no years line and are kept on concrete org-wide owner scope (level_inferred true); Chatham Financial Engineering Manager is a player-coach role with hands-on eval/platform work; iHerb Principal (remoteType Remote, Home Office CA) is US-eligible but US-wide remote is not stated (flagged)."
+   ]
+  },
   {
    "run_id": "2026-12-19",
    "pass_number": 3,
