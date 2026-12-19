@@ -1,560 +1,735 @@
 {
- "run_id": "2026-12-19",
- "pass_number": 2,
- "generated_at": "2026-12-19T08:58:00-05:00",
- "angles": [
-  {
-   "angle": "vertical-ai-agents",
-   "name": "Companies whose product is an AI agent for one industry, leaning to verticals not mined before (construction, logistics, manufacturing, energy, government, education, hospitality, auto retail, field services, procurement, compliance)",
-   "seed_rows": 0,
-   "sourced": 1,
-   "sent_to_verify": 1,
-   "verified": 1,
-   "kept": 1,
-   "dropped": 0,
-   "dropped_by_reason": {},
-   "low_yield": true,
-   "note": "39 boards read; Metropolis Senior AI Engineer (internal forward-deployed agentic workflows, NYC) was the only fit-7 row; the agent lane found the same posting (counted once, here)"
-  },
-  {
-   "angle": "agent-tooling-evals",
-   "name": "Agent platforms, evals, observability, MCP and developer-experience roles, second lane of the day using title variants other than Applied AI",
-   "seed_rows": 4,
-   "seeds_kept": 0,
-   "sourced": 5,
-   "duplicate_in_run": 1,
-   "sent_to_verify": 2,
-   "verified": 2,
-   "kept": 2,
-   "dropped": 2,
-   "dropped_by_reason": {
-    "already_tracked": 1,
-    "stack_mismatch": 1
-   },
-   "note": "MeridianLink (title search) and Justworks (old-window delta pool, JD-term ranking); Cribl Sr. Staff SWE Cribl AI is already in dedup titles; Machinify Software Architect needs deep Python and Scala/Java with 10+ yrs architecture"
-  },
-  {
-   "angle": "enterprise-ai-workday",
-   "name": "AI and agent platform roles at large and mid-cap US companies via Workday cxs, only tenants not searched this morning (new name guesses plus tenants discovered from myworkdayjobs.com search-result URLs)",
-   "seed_rows": 0,
-   "sourced": 11,
-   "sent_to_verify": 11,
-   "verified": 11,
-   "kept": 11,
-   "dropped": 0,
-   "dropped_by_reason": {},
-   "note": "First American, DIRECTV AdTech applied AI, Alkami (internal FDE), Fullsteam, Vantor, HUB International, Commerce, Flexera, DoubleVerify, Morgan Stanley x2; 5 of 11 came from tenants surfaced by web search"
-  },
-  {
-   "angle": "remote-niche-boards",
-   "name": "Remote-US senior roles from Jobicy, We Work Remotely RSS and Himalayas, resolved to the employer's ATS",
-   "seed_rows": 0,
-   "sourced": 1,
-   "sent_to_verify": 0,
-   "verified": 0,
-   "kept": 0,
-   "dropped": 1,
-   "dropped_by_reason": {
-    "stack_mismatch": 1
-   },
-   "low_yield": true,
-   "note": "agent/AI roles on the aggregators were already tracked; the one sourced row (Fleetio Senior FDE) names Ruby on Rails as the core stack, and pass 1 already dropped Fleetio for Rails"
-  }
- ],
- "totals": {
-  "sourced": 18,
-  "merge_dedup_drops": 0,
-  "duplicate_in_run": 1,
-  "pre_verify_drops": 3,
-  "sent_to_verify": 14,
-  "failed_first_verification": 0,
-  "verify_inconclusive": 0,
-  "new": 14,
-  "reverified": 25,
-  "reverified_passed": 25,
-  "closed": 0,
-  "reverify_inconclusive": 0,
-  "open_in_feed": 277,
-  "closed_in_feed": 40,
-  "rows_in_feed": 317
- },
- "top_fail_reasons": [
-  {
-   "reason": "stack_mismatch",
-   "count": 2,
-   "stage": "lead pre-verify"
-  },
-  {
-   "reason": "already_tracked",
-   "count": 1,
-   "stage": "lead merge (dedup board|title)"
-  },
-  {
-   "reason": "duplicate_in_run",
-   "count": 1,
-   "stage": "lead merge"
-  }
- ],
- "pre_verify_drops": [
-  {
-   "key": "ashby|cribl|b15dc6ba-34ad-4001-9ee9-d958cceccdd2",
-   "company": "Cribl",
-   "title": "Sr. Staff Software Engineer, Cribl AI",
-   "lane": "agent-tooling-evals",
-   "reason": "already_tracked",
-   "note": "exact board|title already in dedup titles"
-  },
-  {
-   "key": "greenhouse|machinifyinc|4222312009",
-   "company": "Machinify",
-   "title": "Software Architect",
-   "lane": "agent-tooling-evals",
-   "reason": "stack_mismatch",
-   "note": "requires deep experience writing APIs in Python and Scala/Java plus 10+ years of architecture ownership; Java-centric skip-stack"
-  },
-  {
-   "key": "greenhouse|fleetio|5217902007",
-   "company": "Fleetio",
-   "title": "Senior Forward Deployed Engineer",
-   "lane": "remote-niche-boards",
-   "reason": "stack_mismatch",
-   "note": "JD names Ruby on Rails and Postgres as the core stack; consistent with pass 1's Fleetio Rails drop"
-  }
- ],
- "duplicates_in_run": [
-  {
-   "key": "greenhouse|metropolis|7693671003",
-   "lanes": [
-    "vertical-ai-agents",
-    "agent-tooling-evals"
-   ],
-   "kept_in": "vertical-ai-agents"
-  }
- ],
- "failed_first_verification": [],
- "closed_rows": [],
- "stale_rows_reverified": {
-  "rule": "open rows whose last_verified is more than 3 days before this pass (on or before 2026-12-16)",
-  "eligible": 0,
-  "early_reverified": 25,
-  "early_rule": "proposed reading: pass 1 re-verified every open row this morning, so none was stale; the 11 rows with a recorded end or 'accepting until' date plus the Sluicebox static-page row and the 13 oldest-timestamped rows were re-verified early",
-  "passed": 25,
-  "closed": 0,
-  "inconclusive": 0,
-  "note": "DIRECTV R260311's end date flag was corrected: Workday now shows endDate 2027-01-09"
- },
- "angle_skip_rule": "Last two runs were 2026-12-11 and this morning's 2026-12-19 pass 1. Skipped because they ran in one of those and kept fewer than 5: applied-ai-fde (3) and saas-agent-products (2) this morning, ai-x-media (4) and big-tech-agent-teams (4) on 12-11. enterprise-ai-workday (8) and agent-tooling-evals (8) repeated on yield with different slices (new tenants only; title variants other than Applied AI). vertical-ai-agents last ran 12-10 (6) and remote-niche-boards last ran 12-04 (3), both outside the window.",
- "delta": {
-  "runner": "hosted",
-  "since": "2026-12-11",
-  "postings": 41323,
-  "new_since": 4055,
-  "not_seen": 3716,
-  "title_strict": 158,
-  "title_loose": 777,
-  "location_ok": 531,
-  "shortlist": 531,
-  "next_since": "2026-12-11",
-  "triaged": 35,
-  "mode": "seeds for angle lanes (no fixed delta lane; the session spec gives 4 angles)",
-  "note": "re-run of pass 1's window about an hour later: after dedup, capped, title, host and agent-term filters 35 rows remained, only 4 weak seeds (Beacon AI, Faire, Zeta Global x2), all dropped by the agent lane; the agent lane's own older-window scan (--since 2026-01-01) supplied Justworks. Shortlist > 40, so next_since stays 2026-12-11"
- },
- "new_keys": [
-  "ashby|meridianlink|e6f8bdc7-0859-45b9-bbc6-fdacfe402319",
-  "greenhouse|metropolis|7693671003",
-  "greenhouse|justworks|7727631",
-  "workday|firstam/firstamericancareers|R057901",
-  "workday|directv/Careers|R260310",
-  "workday|alkami/Alkami|JR-000920",
-  "workday|fullsteam/External|JR102371",
-  "workday|maxar/Vantor|R24922",
-  "workday|hubinternational/HUBInternational|R0038434",
-  "workday|bigcommerce/Commerce|JR102829",
-  "workday|flexerasoftware/FlexeraSoftware|17761",
-  "workday|doubleverify/DV_Careers|JR00001088",
-  "workday|ms/External|PT-JR041902",
-  "workday|ms/External|PT-JR042095"
- ],
- "notes": [
-  "This is the second pass on 2026-12-19; pass 1's full report is kept under earlier_passes. Totals above are for this pass only, except open_in_feed, closed_in_feed and rows_in_feed, which describe the feed after it.",
-  "Sourcing: one round, 4 lanes. Verification: 3 job-verifier batches (1 early re-verify of 25 published rows, 2 batches of new rows); no row was verified by a lane that sourced it.",
-  "Every jd_evidence quote on the 14 new rows was checked by the lead as a verbatim substring of the live JD; one Morgan Stanley citation was re-pointed to the agent-orchestration line.",
-  "Twin tests (sentence overlap with the live JD): Metropolis Senior AI Engineer vs tracked Senior Software Engineer, AI Agentic Platform shares 15 sentences, all company boilerplate; Justworks Senior Developer Experience Engineer vs feed Senior AI Enablement Engineer, People shares 18, all boilerplate; DIRECTV R260310 vs feed R260311 shares 13, all boilerplate. All kept as distinct roles.",
-  "Recorded, not dropped: Vantor's JD says 'Must be a U.S. Citizen' and also requires a U.S. Person (citizen, permanent resident, asylee or refugee) under export control; not a clearance role; Commerce's interview process includes Persona ID and biometric verification; HUB International requires hands-on Claude skills/plug-ins experience; Metropolis is office-first 4 days a week in NYC.",
-  "Lane budgets were overrun (vertical 39 companies, agent 62, Workday ~95 against a 25-company guide); most were single cheap board reads.",
-  "Proposed readings by the lead: Morgan Stanley AI Platform Engineer / Architect - VP kept as a hands-on platform-building role (8+ yrs, Python, Kubernetes/OpenShift, agent-builder frameworks; no Java/.NET in the JD) although earlier passes dropped architecture-only titles; DIRECTV System Engineer 2 treated as an unlevelled title with a 5+ years line; Greenhouse application questions for Metropolis and Justworks were read and carry no certify, arbitration or no-AI items."
- ],
- "earlier_passes": [
-  {
-   "run_id": "2026-12-19",
-   "pass_number": 1,
-   "generated_at": "2026-12-19T07:29:34-05:00",
-   "angles": [
+  "run_id": "2026-12-19",
+  "pass_number": 3,
+  "generated_at": "2026-12-19T09:25:51-05:00",
+  "angles": [
     {
-     "angle": "enterprise-ai-workday",
-     "name": "AI and agent platform roles at large US companies via Workday cxs keyword search: postings new since 12-11 on known tenants plus newly resolved tenants",
-     "seed_rows": 0,
-     "sourced": 11,
-     "sent_to_verify": 8,
-     "verified": 8,
-     "kept": 8,
-     "dropped": 3,
-     "dropped_by_reason": {
-      "experience_gap": 1,
-      "near_duplicate_of_seen": 1,
-      "fit_below_7": 1
-     }
+      "angle": "enterprise-ai-workday",
+      "name": "Senior agent / AI-platform engineering roles at large US employers on Workday, new tenants only (found through myworkdayjobs.com title searches)",
+      "seed_rows": 0,
+      "sourced": 10,
+      "sent_to_verify": 9,
+      "verified": 9,
+      "kept": 9,
+      "dropped": 1,
+      "dropped_by_reason": {
+        "near_duplicate_in_run": 1
+      },
+      "low_yield": false,
+      "note": "~88 new tenant/site pairs searched; 9 published from new tenants (Rapid7, Ovative, Horizon Media, Prologis x2, Trio WFS, Allegion, Fractal, Las Vegas Sands); Wolters Kluwer Lead/Staff collapsed into the same-team Principal row credited to ai-platform-llmops"
     },
     {
-     "angle": "agent-tooling-evals",
-     "name": "Agent platforms, harnesses, evals, MCP/tool layers, agent identity/security tooling and AI developer tooling at startups and mid-size companies",
-     "seed_rows": 7,
-     "sourced": 10,
-     "sent_to_verify": 9,
-     "verified": 9,
-     "kept": 8,
-     "dropped": 1,
-     "dropped_by_reason": {
-      "near_duplicate_of_seen": 1
-     },
-     "seeds_kept": 4,
-     "lead_post_verify_holds": 1
+      "angle": "big-tech-agent-teams",
+      "name": "Agent, AI-platform and eval teams inside very large tech companies with statically provable postings (Amazon search.json)",
+      "seed_rows": 0,
+      "sourced": 11,
+      "sent_to_verify": 11,
+      "verified": 11,
+      "kept": 11,
+      "dropped": 0,
+      "dropped_by_reason": {},
+      "low_yield": false,
+      "note": "All Amazon; 4 of 9 spares from an earlier run still held up (1 delisted, others collapsed as same-team twins), 7 fresh agent/MCP/agent-identity roles; one row per team, twin reqs listed as siblings; 7 of 11 posted more than 60 days ago (flagged)"
     },
     {
-     "angle": "applied-ai-fde",
-     "name": "Applied AI and forward-deployed engineering roles that ship LLM/agent systems (customer-facing and internal-AI FDE)",
-     "seed_rows": 7,
-     "sourced": 5,
-     "sent_to_verify": 3,
-     "verified": 3,
-     "kept": 3,
-     "dropped": 2,
-     "dropped_by_reason": {
-      "fit_below_7": 2
-     },
-     "seeds_kept": 1,
-     "low_yield": true
+      "angle": "ai-x-media",
+      "name": "AI inside media, streaming, generative video, voice/audio and live sports via static media routes and AI-media startups",
+      "seed_rows": 4,
+      "sourced": 0,
+      "sent_to_verify": 0,
+      "verified": 0,
+      "kept": 0,
+      "dropped": 0,
+      "dropped_by_reason": {},
+      "low_yield": true,
+      "note": "48 postings read across SmartRecruiters, sitemap, Workday media tenants, YC, Getro and HN; best domain matches failed on level (15+ yrs, 2+ yrs/new grads) or location; 4 of 4 seeds dropped"
     },
     {
-     "angle": "saas-agent-products",
-     "name": "Customer-facing AI agents and LLM features inside established SaaS, fintech and vertical-software products",
-     "seed_rows": 10,
-     "sourced": 4,
-     "sent_to_verify": 2,
-     "verified": 2,
-     "kept": 2,
-     "dropped": 2,
-     "dropped_by_reason": {
-      "near_duplicate_of_seen": 1,
-      "fit_below_7": 1
-     },
-     "seeds_kept": 1,
-     "low_yield": true
+      "angle": "ai-platform-llmops",
+      "name": "Hands-on senior engineers building internal or product AI platforms (LLM gateways, agent runtimes, AI enablement, eval infrastructure) at mid-size companies",
+      "seed_rows": 40,
+      "sourced": 6,
+      "sent_to_verify": 5,
+      "verified": 5,
+      "kept": 5,
+      "dropped": 1,
+      "dropped_by_reason": {
+        "level_unsupported": 1
+      },
+      "low_yield": false,
+      "note": "0 of 40 seeds kept; keeps came from the wider older-window pool (CloudZero, MaintainX x2), an aggregator search (b.well, Paycor-hosted) and a Workday search (Wolters Kluwer Principal)"
     }
-   ],
-   "totals": {
-    "sourced": 30,
+  ],
+  "totals": {
+    "sourced": 27,
     "merge_dedup_drops": 0,
-    "duplicate_in_run": 0,
-    "pre_verify_drops": 8,
-    "sent_to_verify": 22,
+    "duplicate_in_run": 1,
+    "pre_verify_drops": 1,
+    "sent_to_verify": 25,
     "failed_first_verification": 0,
     "verify_inconclusive": 0,
-    "new": 21,
-    "reverified": 259,
-    "reverified_passed": 242,
-    "closed": 17,
+    "new": 25,
+    "reverified": 25,
+    "reverified_passed": 25,
+    "closed": 0,
     "reverify_inconclusive": 0,
-    "open_in_feed": 263,
+    "open_in_feed": 302,
     "closed_in_feed": 40,
-    "rows_in_feed": 303,
-    "lead_post_verify_holds": 1
-   },
-   "top_fail_reasons": [
+    "rows_in_feed": 342
+  },
+  "top_fail_reasons": [
     {
-     "reason": "ats_missing",
-     "count": 17,
-     "stage": "stale re-verification -> closed"
+      "reason": "level_unsupported",
+      "count": 1,
+      "stage": "lead pre-verify"
     },
     {
-     "reason": "fit_below_7",
-     "count": 4,
-     "stage": "lead pre-verify"
-    },
-    {
-     "reason": "near_duplicate_of_seen",
-     "count": 3,
-     "stage": "lead pre-verify"
-    },
-    {
-     "reason": "experience_gap",
-     "count": 1,
-     "stage": "lead pre-verify"
-    },
-    {
-     "reason": "level_unsupported",
-     "count": 1,
-     "stage": "lead post-verify hold"
+      "reason": "near_duplicate_in_run",
+      "count": 1,
+      "stage": "lead merge"
     }
-   ],
-   "pre_verify_drops": [
+  ],
+  "pre_verify_drops": [
     {
-     "key": "ashby|rillet|2fd3529b-d2d9-424c-8b54-3b19b8de2d1e",
-     "company": "Rillet",
-     "title": "Staff Applied AI Engineer, Agent Platform",
-     "lane": "agent-tooling-evals",
-     "reason": "near_duplicate_of_seen",
-     "note": "level twin of tracked Senior Applied AI Engineer, Agent Platform on the same board (21 of 31 JD sentences identical)"
-    },
-    {
-     "key": "ashby|Clark|7231f5a3-17a1-4b92-92f1-e0c6f057fdc6",
-     "company": "Clark",
-     "title": "Senior Forward Deployed Engineer",
-     "lane": "applied-ai-fde",
-     "reason": "fit_below_7",
-     "note": "LLM/agent work is only a nice-to-have; audit-software customer deployments; on-site NYC. Clark was a 12-09 vertical-lane drop"
-    },
-    {
-     "key": "greenhouse|pagaya|7855240003",
-     "company": "Pagaya",
-     "title": "Senior Applied AI Engineer",
-     "lane": "applied-ai-fde",
-     "reason": "fit_below_7",
-     "note": "core is internal BI/data-engineering automation (6+ yrs data engineering/BI line); saas lane scored it 6, fde lane 7; kept the lower reading. Also a required 2-minute video submission"
-    },
-    {
-     "key": "workday|nvidia/NVIDIAExternalCareerSite|JR2031697",
-     "company": "NVIDIA",
-     "title": "Senior Software Engineer, Agent Infrastructure",
-     "lane": "enterprise-ai-workday",
-     "reason": "experience_gap",
-     "note": "required deep Linux internals (PAM, namespaces, Landlock/seccomp/SELinux/eBPF) plus LDAP/AD/SPIFFE identity experience; same class as earlier sandbox-runtime drops"
-    },
-    {
-     "key": "workday|workday/Workday|JR-0111466",
-     "company": "Workday",
-     "title": "Senior Forward Deployed Engineer (FDE) - Developer Platform",
-     "lane": "enterprise-ai-workday",
-     "reason": "near_duplicate_of_seen",
-     "note": "level twin of the open feed row Principal Forward Deployed Engineer (FDE) - Developer Platform (29 of ~75 JD sentences identical, same team)"
-    },
-    {
-     "key": "workday|workday/Workday|JR-0110208",
-     "company": "Workday",
-     "title": "Senior Software Engineer - Context and Semantics (AI)",
-     "lane": "enterprise-ai-workday",
-     "reason": "fit_below_7",
-     "note": "core is query federation over data lakes (Trino), vector search and data engineering (8+ yrs backend/data eng; Java/Scala/Go); leans to the warehouse skip-stack"
-    },
-    {
-     "key": "greenhouse|robinhood|8488643",
-     "company": "Robinhood",
-     "title": "Senior Software Engineer, Agentic Trading.",
-     "lane": "saas-agent-products",
-     "reason": "near_duplicate_of_seen",
-     "note": "senior retitle of the tracked Software Engineer, Agentic Trading (same team; the tracked id is no longer on the board)"
-    },
-    {
-     "key": "ashby|nomic.ai|68ccd11e-bd9a-430a-b7b0-d70e9672a55b",
-     "company": "Nomic",
-     "title": "Senior Software Engineer",
-     "lane": "saas-agent-products",
-     "reason": "fit_below_7",
-     "note": "full-stack product role reporting to Head of Revenue; agent use is a workflow, not the product core; posting 6 months old"
+      "key": "ashby|firecrawl|cbb5e542-1446-41d9-975b-7b2395728eea",
+      "company": "Firecrawl",
+      "title": "AI Enablement Lead",
+      "lane": "ai-platform-llmops",
+      "reason": "level_unsupported (4+ years line; engineer-or-technical-operator coaching role, SF 3+ days onsite)"
     }
-   ],
-   "failed_first_verification": [],
-   "closed_rows": [
+  ],
+  "duplicates_in_run": [
     {
-     "key": "greenhouse|machinifyinc|4212332009",
-     "company": "Machinify",
-     "title": "Forward Deployed Engineer",
-     "fail_reason": "ats_missing"
-    },
-    {
-     "key": "ashby|docker|7c5981e1-9dcf-41f1-a6bb-58e3cf4394af",
-     "company": "Docker",
-     "title": "Staff Software Engineer, Sandbox Secrets (West Coast)",
-     "fail_reason": "ats_missing"
-    },
-    {
-     "key": "ashby|beaconai|c81f550c-4825-40f6-92a8-5b578637df6a",
-     "company": "Beacon AI",
-     "title": "Staff Software Engineer, Cloud Infrastructure ",
-     "fail_reason": "ats_missing"
-    },
-    {
-     "key": "ashby|ellipsis-health|82e8815c-f42c-4f7c-b5f0-33d846bab5c8",
-     "company": "Ellipsis Health",
-     "title": "Senior Backend Engineer, Forward Deployed",
-     "fail_reason": "ats_missing"
-    },
-    {
-     "key": "lever|stackhawk|1ceb4a60-1aa2-4cb4-b508-a51d95a4c9ac",
-     "company": "StackHawk",
-     "title": "Senior Software Engineer, Agentic Systems",
-     "fail_reason": "ats_missing"
-    },
-    {
-     "key": "greenhouse|formationbio|8213738",
-     "company": "Formation Bio",
-     "title": "Senior Software Engineer",
-     "fail_reason": "ats_missing"
-    },
-    {
-     "key": "workday|nvidia/NVIDIAExternalCareerSite|JR2017340",
-     "company": "NVIDIA",
-     "title": "Senior Software Engineer, Agentic AI",
-     "fail_reason": "ats_missing"
-    },
-    {
-     "key": "workday|verizon/verizon-careers|R-1103670",
-     "company": "Verizon",
-     "title": "Principal Forward Deployed AI Engineer",
-     "fail_reason": "ats_missing"
-    },
-    {
-     "key": "greenhouse|nearform|7619114003",
-     "company": "Nearform",
-     "title": "Forward Deployed Engineer",
-     "fail_reason": "ats_missing"
-    },
-    {
-     "key": "greenhouse|banyansoftware|5293509007",
-     "company": "Banyan Software",
-     "title": "Forward Deployed Engineer",
-     "fail_reason": "ats_missing"
-    },
-    {
-     "key": "workday|cvshealth/CVS_Health_Careers|R1070115",
-     "company": "CVS Health",
-     "title": "Principal AI Engineer",
-     "fail_reason": "ats_missing"
-    },
-    {
-     "key": "ashby|gc-ai|d036dab4-1dd9-41d3-b551-8d53e2e54284",
-     "company": "GC AI",
-     "title": "Member of Technical Staff, Founding Forward Deployed Engineer",
-     "fail_reason": "ats_missing"
-    },
-    {
-     "key": "ashby|bridger|dc42d884-7b94-4e69-ad58-8176acc46abb",
-     "company": "Bridger",
-     "title": "Senior Software Engineer, Agent Platform",
-     "fail_reason": "ats_missing"
-    },
-    {
-     "key": "workday|att/ATTGeneral|R-129311",
-     "company": "AT&T",
-     "title": "Principal AI & Agentic Software Engineer",
-     "fail_reason": "ats_missing"
-    },
-    {
-     "key": "greenhouse|gusto|8417564",
-     "company": "Gusto",
-     "title": "Staff Software Engineer, Gustie Assist",
-     "fail_reason": "ats_missing"
-    },
-    {
-     "key": "greenhouse|steercrm|5271059007",
-     "company": "Steer",
-     "title": "Principal Full Stack Engineer",
-     "fail_reason": "ats_missing"
-    },
-    {
-     "key": "workday|guidewire/external|JR_15324",
-     "company": "Guidewire",
-     "title": "Senior AI Engineer",
-     "fail_reason": "ats_missing"
+      "key": "workday|wk/External|R0052613",
+      "lanes": [
+        "enterprise-ai-workday",
+        "ai-platform-llmops"
+      ],
+      "kept_in": "ai-platform-llmops",
+      "note": "same-team level twin; Principal R0052280 published, R0052613 listed as sibling"
     }
-   ],
-   "title_updates": [
-    {
-     "key": "ashby|plotly|b4996190-f3fd-4628-8cce-a858f52ed7ee",
-     "old": "Senior Software Engineer, Agentic Automation & Test | Ing\u00e9nieur\u00b7e logiciel senior\u00b7e en automatisation agentique et test",
-     "new": "Senior/Staff Software Engineer, Agentic Automation & Test"
-    },
-    {
-     "key": "greenhouse|sapienceaicorporation|4539640009",
-     "old": "Senior Software Engineer, Internal Tools & Automation",
-     "new": "Senior Software Engineer, AI Integrations Agent Tooling"
-    },
-    {
-     "key": "greenhouse|zuora|8281559",
-     "old": "Sr Forward Deployed Engineer",
-     "new": "Principal Forward Deployed Engineer"
-    },
-    {
-     "key": "greenhouse|blinkhealth|8980946002",
-     "old": "Lead SRE, Partner AI Tooling",
-     "new": "Senior Software Engineer II, AI Automation"
-    }
-   ],
-   "stale_rows_reverified": {
+  ],
+  "failed_first_verification": [],
+  "closed_rows": [],
+  "stale_rows_reverified": {
     "rule": "open rows whose last_verified is more than 3 days before this pass (on or before 2026-12-16)",
-    "eligible": 259,
-    "reverified": 259,
-    "passed": 242,
-    "closed": 17,
-    "inconclusive": 0,
-    "note": "last pass was 2026-12-11, so every open row (last verified 12-10 or 12-11) was stale"
-   },
-   "angle_skip_rule": "Last two runs were 2026-12-11 and 2026-12-10. ai-x-media (4 kept) and big-tech-agent-teams (4 kept) ran on 12-11 below 5 and were skipped. enterprise-ai-workday (8, 10) and agent-tooling-evals (8) repeated on yield; applied-ai-fde (6) and saas-agent-products (7) rested on 12-11 and were rotated back in. The agent-security pocket was folded into agent-tooling-evals rather than given a lane.",
-   "delta": {
+    "eligible": 0,
+    "early_reverified": 25,
+    "early_rule": "proposed reading: every open row was verified earlier today, so none was stale; the 25 open rows with the oldest verification timestamps were re-verified early in parallel with sourcing",
+    "passed": 25,
+    "closed": 0,
+    "inconclusive": 0
+  },
+  "angle_skip_rule": "The last two runs were today's pass 1 and pass 2. Skipped because they ran in one of those and kept fewer than 5: applied-ai-fde (3) and saas-agent-products (2) in pass 1; vertical-ai-agents (1), agent-tooling-evals (2) and remote-niche-boards (0) in pass 2. enterprise-ai-workday kept 8 and 11 in those passes, so it repeated on yield with new tenants only. big-tech-agent-teams and ai-x-media last ran on 2026-12-11 and ai-platform-llmops on 2026-12-09, all outside the window.",
+  "delta": {
     "runner": "hosted",
-    "since": "2026-12-11",
-    "postings": 41366,
-    "new_since": 4065,
-    "not_seen": 3748,
-    "title_strict": 168,
-    "title_loose": 799,
-    "location_ok": 554,
-    "shortlist": 554,
-    "next_since": "2026-12-11",
-    "triaged": 24,
+    "since": "2026-12-12",
+    "postings": 41322,
+    "new_since": 3504,
+    "not_seen": 3193,
+    "title_strict": 123,
+    "title_loose": 645,
+    "location_ok": 430,
+    "shortlist": 430,
+    "next_since": "2026-12-12",
+    "triaged": 44,
     "mode": "seeds for angle lanes (no fixed delta lane; the session spec gives 4 angles)",
-    "note": "since set to the previous pass date (8-day gap), one day beyond the 7-day look-back cap; shortlist > 40, so next_since stays at this run since"
-   },
-   "new_keys": [
-    "greenhouse|terzo|4559879009",
-    "ashby|headway|cce5eb4c-3d4a-4833-a595-3d21db7ecdb3",
-    "ashby|nubank|b0e54e86-c328-47da-a930-0808c69fedab",
-    "ashby|amplitude|a3332f8c-ad59-4693-b517-697b5030d521",
-    "ashby|mimolabs|ce7536ee-fcbb-49ad-ac0b-117c4ed72514",
-    "ashby|sagecare|ff72deb8-047d-4f94-b09f-d5ada84d5701",
-    "ashby|sagecare|91ef00d3-f0f1-45bb-b26a-3164f0f68718",
-    "ashby|moxfive|651c1d03-087b-46f0-9c89-66171ea6913e",
-    "greenhouse|natera|6115020004",
-    "ashby|uipath|a6357dff-ac0e-4150-a939-050ec6bb5b81",
-    "ashby|insitro|4a51fc33-8153-408e-aa48-05fef4afd7b2",
-    "workday|fis/SearchJobs|JR0310117",
-    "workday|humana/Humana_External_Career_Site|R-435106",
-    "workday|cdw/Careers|R26_00003736",
-    "workday|crowdstrike/crowdstrikecareers|R30940",
-    "workday|factset/FactSetCareers|R33968",
-    "workday|workday/Workday|JR-0109720",
-    "workday|exelixis/Exel|JR7235",
-    "workday|crowdstrike/crowdstrikecareers|R29072",
-    "greenhouse|affirm|8223487003",
-    "ashby|matia|b7fc15f2-9ee4-4b18-869d-870cdb1552f0"
-   ],
-   "notes": [
-    "Sourcing: one round, 4 lanes. Verification: 13 job-verifier batches (11 stale, 2 new); no row was verified by the lane that sourced it.",
-    "Every jd_evidence quote on the 22 new rows was checked by the lead as a verbatim substring of the live JD; one citation (Headway Kubernetes/AWS) was re-pointed to the stack line.",
-    "Sluicebox row re-verified on its static careers page (mailto apply, no ATS id) as before.",
-    "Rows whose ATS lists a near endDate carry it in red_flags (Expedia 12-21, Humana and Workday 12-23, J&J 12-24).",
-    "Proposed readings by the lead: Headway Staff AI Platform and Humana Lead AI Engineer - NBA share only company boilerplate/team-intro sentences with tracked or feed siblings (23 and 11 sentences, none from responsibilities or requirements), so they were kept as distinct roles; MimoLabs auto-apply notice treated as a bot-trap record, not a no-AI pledge; Sage Care HQ-only Ashby location accepted on its Palo Alto, CA address."
-   ],
-   "lead_post_verify_holds": [
+    "note": "The hosted next_since was 2026-12-11; since is clamped to 7 days back (2026-12-12). After capped, dedup, senior-title, host and agent-term filters this window gave no plausible seeds. The 44 seeds handed to lanes came from a separate exploratory older-window scan (postings since 2026-03-01) ranked by agent/MCP/eval/LLM terms in the saved JD text; none was published. Shortlist > 40, so next_since stays at this run's since."
+  },
+  "new_keys": [
+    "workday|wk/External|R0052280",
+    "workday|mymoose/careers|R12654",
+    "workday|ovative/ovative|JR100346",
+    "workday|horizonmedia/CareerOpportunities|R0017316",
+    "workday|prologis/Prologis_External_Careers|R6684",
+    "workday|prologis/Prologis_External_Careers|R6794",
+    "workday|theahsg/Careers|JR100333",
+    "workday|allegion/careers|JR37633",
+    "workday|fractal/Careers|SR-49081",
+    "workday|sands/sands_careers|R26_0141",
+    "ashby|CloudZero|eeac6aff-5b3c-4667-9c84-0db19445c651",
+    "ashby|maintainx|289ce763-d023-4829-acbe-9b07d5fcc4f2",
+    "ashby|maintainx|350058bd-7a0e-4bfb-8090-8d7f292308d0",
+    "paycor|recruitingbypaycor:8a7883d077592447017763c3f0f91146|8a7885a8a13c11b801a14235028161a7",
+    "amazon|amazon.jobs|10590794",
+    "amazon|amazon.jobs|10632613",
+    "amazon|amazon.jobs|10443815",
+    "amazon|amazon.jobs|10567398",
+    "amazon|amazon.jobs|10612220",
+    "amazon|amazon.jobs|10449376",
+    "amazon|amazon.jobs|10563982",
+    "amazon|amazon.jobs|10631455",
+    "amazon|amazon.jobs|10467664",
+    "amazon|amazon.jobs|10561448",
+    "amazon|amazon.jobs|10421270"
+  ],
+  "notes": [
+    "This is the third pass on 2026-12-19; passes 2 and 1 are kept under earlier_passes. Totals above are for this pass only, except open_in_feed, closed_in_feed and rows_in_feed, which describe the feed after it.",
+    "Sourcing: one round, 4 lanes. Verification: 3 job-verifier batches (1 early re-verify of 25 published rows, 2 batches of 25 new rows); no row was verified by a lane that sourced it.",
+    "Dedup (job_id, id-in-URL, board|title) and capped checks were re-run against dedup/keys.json and feed.json just before the feed was written; none of the 25 hit.",
+    "Workday rows are proven by the cxs API (canApply true, POST search presence) plus a 200 posting page, as on earlier passes; the static page has no Apply anchor.",
+    "Proposed readings by the lead: b.well Connected Health row is on Paycor Recruiting (server-rendered JD, static Apply form that returns the application page; no posted date on the page); Rapid7 Principal asks 13+ years (flagged); Wolters Kluwer's no-AI-tools-in-interview note is recorded as a red flag, not a pledge drop (TRM precedent); Trio WFS is on its parent's Workday tenant but the role is Trio's in-house AI team; Fractal Analytics is an AI consultancy; the verifier read the JD as a hands-on lead role on Fractal's own GenAI product, not client staffing (the lead relied on that reading); MaintainX now reads 'An Autodesk Company'.",
+    "Lead checks after verification: every jd_evidence quote and level_quote on the 25 new rows is a substring of the live JD text (fetched from Amazon search.json, Workday cxs, Ashby posting-api and the Paycor page); two Amazon citations were re-pointed to the agent-stack line. Twin tests by sentence overlap: MaintainX Principal AI Engineer vs Principal Applied AI Engineer share 13 sentences, all Autodesk/MaintainX boilerplate; Prologis Lead AI Engineer vs Lead FDE share 17 of 47/73; the new Amazon rows share at most 18 of 50 sentences with any other Amazon feed row (company boilerplate). All kept as distinct roles.",
+    "New Amazon rows use board 'amazon.jobs', matching the existing Amazon rows' key format."
+  ],
+  "earlier_passes": [
     {
-     "key": "ashby|sagecare|a4e865c0-ce27-40a5-b2f7-33098a14a76e",
-     "company": "Sage Care",
-     "title": "MTS Software Factory",
-     "lane": "agent-tooling-evals",
-     "reason": "level_unsupported",
-     "note": "verified open, but the untitled MTS role's years line is '4 to 7+ years'; held for consistency with earlier 4+ years untitled drops; listed as a sibling of the Evals Platform row"
+      "run_id": "2026-12-19",
+      "pass_number": 2,
+      "generated_at": "2026-12-19T08:58:00-05:00",
+      "angles": [
+        {
+          "angle": "vertical-ai-agents",
+          "name": "Companies whose product is an AI agent for one industry, leaning to verticals not mined before (construction, logistics, manufacturing, energy, government, education, hospitality, auto retail, field services, procurement, compliance)",
+          "seed_rows": 0,
+          "sourced": 1,
+          "sent_to_verify": 1,
+          "verified": 1,
+          "kept": 1,
+          "dropped": 0,
+          "dropped_by_reason": {},
+          "low_yield": true,
+          "note": "39 boards read; Metropolis Senior AI Engineer (internal forward-deployed agentic workflows, NYC) was the only fit-7 row; the agent lane found the same posting (counted once, here)"
+        },
+        {
+          "angle": "agent-tooling-evals",
+          "name": "Agent platforms, evals, observability, MCP and developer-experience roles, second lane of the day using title variants other than Applied AI",
+          "seed_rows": 4,
+          "seeds_kept": 0,
+          "sourced": 5,
+          "duplicate_in_run": 1,
+          "sent_to_verify": 2,
+          "verified": 2,
+          "kept": 2,
+          "dropped": 2,
+          "dropped_by_reason": {
+            "already_tracked": 1,
+            "stack_mismatch": 1
+          },
+          "note": "MeridianLink (title search) and Justworks (old-window delta pool, JD-term ranking); Cribl Sr. Staff SWE Cribl AI is already in dedup titles; Machinify Software Architect needs deep Python and Scala/Java with 10+ yrs architecture"
+        },
+        {
+          "angle": "enterprise-ai-workday",
+          "name": "AI and agent platform roles at large and mid-cap US companies via Workday cxs, only tenants not searched this morning (new name guesses plus tenants discovered from myworkdayjobs.com search-result URLs)",
+          "seed_rows": 0,
+          "sourced": 11,
+          "sent_to_verify": 11,
+          "verified": 11,
+          "kept": 11,
+          "dropped": 0,
+          "dropped_by_reason": {},
+          "note": "First American, DIRECTV AdTech applied AI, Alkami (internal FDE), Fullsteam, Vantor, HUB International, Commerce, Flexera, DoubleVerify, Morgan Stanley x2; 5 of 11 came from tenants surfaced by web search"
+        },
+        {
+          "angle": "remote-niche-boards",
+          "name": "Remote-US senior roles from Jobicy, We Work Remotely RSS and Himalayas, resolved to the employer's ATS",
+          "seed_rows": 0,
+          "sourced": 1,
+          "sent_to_verify": 0,
+          "verified": 0,
+          "kept": 0,
+          "dropped": 1,
+          "dropped_by_reason": {
+            "stack_mismatch": 1
+          },
+          "low_yield": true,
+          "note": "agent/AI roles on the aggregators were already tracked; the one sourced row (Fleetio Senior FDE) names Ruby on Rails as the core stack, and pass 1 already dropped Fleetio for Rails"
+        }
+      ],
+      "totals": {
+        "sourced": 18,
+        "merge_dedup_drops": 0,
+        "duplicate_in_run": 1,
+        "pre_verify_drops": 3,
+        "sent_to_verify": 14,
+        "failed_first_verification": 0,
+        "verify_inconclusive": 0,
+        "new": 14,
+        "reverified": 25,
+        "reverified_passed": 25,
+        "closed": 0,
+        "reverify_inconclusive": 0,
+        "open_in_feed": 277,
+        "closed_in_feed": 40,
+        "rows_in_feed": 317
+      },
+      "top_fail_reasons": [
+        {
+          "reason": "stack_mismatch",
+          "count": 2,
+          "stage": "lead pre-verify"
+        },
+        {
+          "reason": "already_tracked",
+          "count": 1,
+          "stage": "lead merge (dedup board|title)"
+        },
+        {
+          "reason": "duplicate_in_run",
+          "count": 1,
+          "stage": "lead merge"
+        }
+      ],
+      "pre_verify_drops": [
+        {
+          "key": "ashby|cribl|b15dc6ba-34ad-4001-9ee9-d958cceccdd2",
+          "company": "Cribl",
+          "title": "Sr. Staff Software Engineer, Cribl AI",
+          "lane": "agent-tooling-evals",
+          "reason": "already_tracked",
+          "note": "exact board|title already in dedup titles"
+        },
+        {
+          "key": "greenhouse|machinifyinc|4222312009",
+          "company": "Machinify",
+          "title": "Software Architect",
+          "lane": "agent-tooling-evals",
+          "reason": "stack_mismatch",
+          "note": "requires deep experience writing APIs in Python and Scala/Java plus 10+ years of architecture ownership; Java-centric skip-stack"
+        },
+        {
+          "key": "greenhouse|fleetio|5217902007",
+          "company": "Fleetio",
+          "title": "Senior Forward Deployed Engineer",
+          "lane": "remote-niche-boards",
+          "reason": "stack_mismatch",
+          "note": "JD names Ruby on Rails and Postgres as the core stack; consistent with pass 1's Fleetio Rails drop"
+        }
+      ],
+      "duplicates_in_run": [
+        {
+          "key": "greenhouse|metropolis|7693671003",
+          "lanes": [
+            "vertical-ai-agents",
+            "agent-tooling-evals"
+          ],
+          "kept_in": "vertical-ai-agents"
+        }
+      ],
+      "failed_first_verification": [],
+      "closed_rows": [],
+      "stale_rows_reverified": {
+        "rule": "open rows whose last_verified is more than 3 days before this pass (on or before 2026-12-16)",
+        "eligible": 0,
+        "early_reverified": 25,
+        "early_rule": "proposed reading: pass 1 re-verified every open row this morning, so none was stale; the 11 rows with a recorded end or 'accepting until' date plus the Sluicebox static-page row and the 13 oldest-timestamped rows were re-verified early",
+        "passed": 25,
+        "closed": 0,
+        "inconclusive": 0,
+        "note": "DIRECTV R260311's end date flag was corrected: Workday now shows endDate 2027-01-09"
+      },
+      "angle_skip_rule": "Last two runs were 2026-12-11 and this morning's 2026-12-19 pass 1. Skipped because they ran in one of those and kept fewer than 5: applied-ai-fde (3) and saas-agent-products (2) this morning, ai-x-media (4) and big-tech-agent-teams (4) on 12-11. enterprise-ai-workday (8) and agent-tooling-evals (8) repeated on yield with different slices (new tenants only; title variants other than Applied AI). vertical-ai-agents last ran 12-10 (6) and remote-niche-boards last ran 12-04 (3), both outside the window.",
+      "delta": {
+        "runner": "hosted",
+        "since": "2026-12-11",
+        "postings": 41323,
+        "new_since": 4055,
+        "not_seen": 3716,
+        "title_strict": 158,
+        "title_loose": 777,
+        "location_ok": 531,
+        "shortlist": 531,
+        "next_since": "2026-12-11",
+        "triaged": 35,
+        "mode": "seeds for angle lanes (no fixed delta lane; the session spec gives 4 angles)",
+        "note": "re-run of pass 1's window about an hour later: after dedup, capped, title, host and agent-term filters 35 rows remained, only 4 weak seeds (Beacon AI, Faire, Zeta Global x2), all dropped by the agent lane; the agent lane's own older-window scan (--since 2026-01-01) supplied Justworks. Shortlist > 40, so next_since stays 2026-12-11"
+      },
+      "new_keys": [
+        "ashby|meridianlink|e6f8bdc7-0859-45b9-bbc6-fdacfe402319",
+        "greenhouse|metropolis|7693671003",
+        "greenhouse|justworks|7727631",
+        "workday|firstam/firstamericancareers|R057901",
+        "workday|directv/Careers|R260310",
+        "workday|alkami/Alkami|JR-000920",
+        "workday|fullsteam/External|JR102371",
+        "workday|maxar/Vantor|R24922",
+        "workday|hubinternational/HUBInternational|R0038434",
+        "workday|bigcommerce/Commerce|JR102829",
+        "workday|flexerasoftware/FlexeraSoftware|17761",
+        "workday|doubleverify/DV_Careers|JR00001088",
+        "workday|ms/External|PT-JR041902",
+        "workday|ms/External|PT-JR042095"
+      ],
+      "notes": [
+        "This is the second pass on 2026-12-19; pass 1's full report is kept under earlier_passes. Totals above are for this pass only, except open_in_feed, closed_in_feed and rows_in_feed, which describe the feed after it.",
+        "Sourcing: one round, 4 lanes. Verification: 3 job-verifier batches (1 early re-verify of 25 published rows, 2 batches of new rows); no row was verified by a lane that sourced it.",
+        "Every jd_evidence quote on the 14 new rows was checked by the lead as a verbatim substring of the live JD; one Morgan Stanley citation was re-pointed to the agent-orchestration line.",
+        "Twin tests (sentence overlap with the live JD): Metropolis Senior AI Engineer vs tracked Senior Software Engineer, AI Agentic Platform shares 15 sentences, all company boilerplate; Justworks Senior Developer Experience Engineer vs feed Senior AI Enablement Engineer, People shares 18, all boilerplate; DIRECTV R260310 vs feed R260311 shares 13, all boilerplate. All kept as distinct roles.",
+        "Recorded, not dropped: Vantor's JD says 'Must be a U.S. Citizen' and also requires a U.S. Person (citizen, permanent resident, asylee or refugee) under export control; not a clearance role; Commerce's interview process includes Persona ID and biometric verification; HUB International requires hands-on Claude skills/plug-ins experience; Metropolis is office-first 4 days a week in NYC.",
+        "Lane budgets were overrun (vertical 39 companies, agent 62, Workday ~95 against a 25-company guide); most were single cheap board reads.",
+        "Proposed readings by the lead: Morgan Stanley AI Platform Engineer / Architect - VP kept as a hands-on platform-building role (8+ yrs, Python, Kubernetes/OpenShift, agent-builder frameworks; no Java/.NET in the JD) although earlier passes dropped architecture-only titles; DIRECTV System Engineer 2 treated as an unlevelled title with a 5+ years line; Greenhouse application questions for Metropolis and Justworks were read and carry no certify, arbitration or no-AI items."
+      ]
+    },
+    {
+      "run_id": "2026-12-19",
+      "pass_number": 1,
+      "generated_at": "2026-12-19T07:29:34-05:00",
+      "angles": [
+        {
+          "angle": "enterprise-ai-workday",
+          "name": "AI and agent platform roles at large US companies via Workday cxs keyword search: postings new since 12-11 on known tenants plus newly resolved tenants",
+          "seed_rows": 0,
+          "sourced": 11,
+          "sent_to_verify": 8,
+          "verified": 8,
+          "kept": 8,
+          "dropped": 3,
+          "dropped_by_reason": {
+            "experience_gap": 1,
+            "near_duplicate_of_seen": 1,
+            "fit_below_7": 1
+          }
+        },
+        {
+          "angle": "agent-tooling-evals",
+          "name": "Agent platforms, harnesses, evals, MCP/tool layers, agent identity/security tooling and AI developer tooling at startups and mid-size companies",
+          "seed_rows": 7,
+          "sourced": 10,
+          "sent_to_verify": 9,
+          "verified": 9,
+          "kept": 8,
+          "dropped": 1,
+          "dropped_by_reason": {
+            "near_duplicate_of_seen": 1
+          },
+          "seeds_kept": 4,
+          "lead_post_verify_holds": 1
+        },
+        {
+          "angle": "applied-ai-fde",
+          "name": "Applied AI and forward-deployed engineering roles that ship LLM/agent systems (customer-facing and internal-AI FDE)",
+          "seed_rows": 7,
+          "sourced": 5,
+          "sent_to_verify": 3,
+          "verified": 3,
+          "kept": 3,
+          "dropped": 2,
+          "dropped_by_reason": {
+            "fit_below_7": 2
+          },
+          "seeds_kept": 1,
+          "low_yield": true
+        },
+        {
+          "angle": "saas-agent-products",
+          "name": "Customer-facing AI agents and LLM features inside established SaaS, fintech and vertical-software products",
+          "seed_rows": 10,
+          "sourced": 4,
+          "sent_to_verify": 2,
+          "verified": 2,
+          "kept": 2,
+          "dropped": 2,
+          "dropped_by_reason": {
+            "near_duplicate_of_seen": 1,
+            "fit_below_7": 1
+          },
+          "seeds_kept": 1,
+          "low_yield": true
+        }
+      ],
+      "totals": {
+        "sourced": 30,
+        "merge_dedup_drops": 0,
+        "duplicate_in_run": 0,
+        "pre_verify_drops": 8,
+        "sent_to_verify": 22,
+        "failed_first_verification": 0,
+        "verify_inconclusive": 0,
+        "new": 21,
+        "reverified": 259,
+        "reverified_passed": 242,
+        "closed": 17,
+        "reverify_inconclusive": 0,
+        "open_in_feed": 263,
+        "closed_in_feed": 40,
+        "rows_in_feed": 303,
+        "lead_post_verify_holds": 1
+      },
+      "top_fail_reasons": [
+        {
+          "reason": "ats_missing",
+          "count": 17,
+          "stage": "stale re-verification -> closed"
+        },
+        {
+          "reason": "fit_below_7",
+          "count": 4,
+          "stage": "lead pre-verify"
+        },
+        {
+          "reason": "near_duplicate_of_seen",
+          "count": 3,
+          "stage": "lead pre-verify"
+        },
+        {
+          "reason": "experience_gap",
+          "count": 1,
+          "stage": "lead pre-verify"
+        },
+        {
+          "reason": "level_unsupported",
+          "count": 1,
+          "stage": "lead post-verify hold"
+        }
+      ],
+      "pre_verify_drops": [
+        {
+          "key": "ashby|rillet|2fd3529b-d2d9-424c-8b54-3b19b8de2d1e",
+          "company": "Rillet",
+          "title": "Staff Applied AI Engineer, Agent Platform",
+          "lane": "agent-tooling-evals",
+          "reason": "near_duplicate_of_seen",
+          "note": "level twin of tracked Senior Applied AI Engineer, Agent Platform on the same board (21 of 31 JD sentences identical)"
+        },
+        {
+          "key": "ashby|Clark|7231f5a3-17a1-4b92-92f1-e0c6f057fdc6",
+          "company": "Clark",
+          "title": "Senior Forward Deployed Engineer",
+          "lane": "applied-ai-fde",
+          "reason": "fit_below_7",
+          "note": "LLM/agent work is only a nice-to-have; audit-software customer deployments; on-site NYC. Clark was a 12-09 vertical-lane drop"
+        },
+        {
+          "key": "greenhouse|pagaya|7855240003",
+          "company": "Pagaya",
+          "title": "Senior Applied AI Engineer",
+          "lane": "applied-ai-fde",
+          "reason": "fit_below_7",
+          "note": "core is internal BI/data-engineering automation (6+ yrs data engineering/BI line); saas lane scored it 6, fde lane 7; kept the lower reading. Also a required 2-minute video submission"
+        },
+        {
+          "key": "workday|nvidia/NVIDIAExternalCareerSite|JR2031697",
+          "company": "NVIDIA",
+          "title": "Senior Software Engineer, Agent Infrastructure",
+          "lane": "enterprise-ai-workday",
+          "reason": "experience_gap",
+          "note": "required deep Linux internals (PAM, namespaces, Landlock/seccomp/SELinux/eBPF) plus LDAP/AD/SPIFFE identity experience; same class as earlier sandbox-runtime drops"
+        },
+        {
+          "key": "workday|workday/Workday|JR-0111466",
+          "company": "Workday",
+          "title": "Senior Forward Deployed Engineer (FDE) - Developer Platform",
+          "lane": "enterprise-ai-workday",
+          "reason": "near_duplicate_of_seen",
+          "note": "level twin of the open feed row Principal Forward Deployed Engineer (FDE) - Developer Platform (29 of ~75 JD sentences identical, same team)"
+        },
+        {
+          "key": "workday|workday/Workday|JR-0110208",
+          "company": "Workday",
+          "title": "Senior Software Engineer - Context and Semantics (AI)",
+          "lane": "enterprise-ai-workday",
+          "reason": "fit_below_7",
+          "note": "core is query federation over data lakes (Trino), vector search and data engineering (8+ yrs backend/data eng; Java/Scala/Go); leans to the warehouse skip-stack"
+        },
+        {
+          "key": "greenhouse|robinhood|8488643",
+          "company": "Robinhood",
+          "title": "Senior Software Engineer, Agentic Trading.",
+          "lane": "saas-agent-products",
+          "reason": "near_duplicate_of_seen",
+          "note": "senior retitle of the tracked Software Engineer, Agentic Trading (same team; the tracked id is no longer on the board)"
+        },
+        {
+          "key": "ashby|nomic.ai|68ccd11e-bd9a-430a-b7b0-d70e9672a55b",
+          "company": "Nomic",
+          "title": "Senior Software Engineer",
+          "lane": "saas-agent-products",
+          "reason": "fit_below_7",
+          "note": "full-stack product role reporting to Head of Revenue; agent use is a workflow, not the product core; posting 6 months old"
+        }
+      ],
+      "failed_first_verification": [],
+      "closed_rows": [
+        {
+          "key": "greenhouse|machinifyinc|4212332009",
+          "company": "Machinify",
+          "title": "Forward Deployed Engineer",
+          "fail_reason": "ats_missing"
+        },
+        {
+          "key": "ashby|docker|7c5981e1-9dcf-41f1-a6bb-58e3cf4394af",
+          "company": "Docker",
+          "title": "Staff Software Engineer, Sandbox Secrets (West Coast)",
+          "fail_reason": "ats_missing"
+        },
+        {
+          "key": "ashby|beaconai|c81f550c-4825-40f6-92a8-5b578637df6a",
+          "company": "Beacon AI",
+          "title": "Staff Software Engineer, Cloud Infrastructure ",
+          "fail_reason": "ats_missing"
+        },
+        {
+          "key": "ashby|ellipsis-health|82e8815c-f42c-4f7c-b5f0-33d846bab5c8",
+          "company": "Ellipsis Health",
+          "title": "Senior Backend Engineer, Forward Deployed",
+          "fail_reason": "ats_missing"
+        },
+        {
+          "key": "lever|stackhawk|1ceb4a60-1aa2-4cb4-b508-a51d95a4c9ac",
+          "company": "StackHawk",
+          "title": "Senior Software Engineer, Agentic Systems",
+          "fail_reason": "ats_missing"
+        },
+        {
+          "key": "greenhouse|formationbio|8213738",
+          "company": "Formation Bio",
+          "title": "Senior Software Engineer",
+          "fail_reason": "ats_missing"
+        },
+        {
+          "key": "workday|nvidia/NVIDIAExternalCareerSite|JR2017340",
+          "company": "NVIDIA",
+          "title": "Senior Software Engineer, Agentic AI",
+          "fail_reason": "ats_missing"
+        },
+        {
+          "key": "workday|verizon/verizon-careers|R-1103670",
+          "company": "Verizon",
+          "title": "Principal Forward Deployed AI Engineer",
+          "fail_reason": "ats_missing"
+        },
+        {
+          "key": "greenhouse|nearform|7619114003",
+          "company": "Nearform",
+          "title": "Forward Deployed Engineer",
+          "fail_reason": "ats_missing"
+        },
+        {
+          "key": "greenhouse|banyansoftware|5293509007",
+          "company": "Banyan Software",
+          "title": "Forward Deployed Engineer",
+          "fail_reason": "ats_missing"
+        },
+        {
+          "key": "workday|cvshealth/CVS_Health_Careers|R1070115",
+          "company": "CVS Health",
+          "title": "Principal AI Engineer",
+          "fail_reason": "ats_missing"
+        },
+        {
+          "key": "ashby|gc-ai|d036dab4-1dd9-41d3-b551-8d53e2e54284",
+          "company": "GC AI",
+          "title": "Member of Technical Staff, Founding Forward Deployed Engineer",
+          "fail_reason": "ats_missing"
+        },
+        {
+          "key": "ashby|bridger|dc42d884-7b94-4e69-ad58-8176acc46abb",
+          "company": "Bridger",
+          "title": "Senior Software Engineer, Agent Platform",
+          "fail_reason": "ats_missing"
+        },
+        {
+          "key": "workday|att/ATTGeneral|R-129311",
+          "company": "AT&T",
+          "title": "Principal AI & Agentic Software Engineer",
+          "fail_reason": "ats_missing"
+        },
+        {
+          "key": "greenhouse|gusto|8417564",
+          "company": "Gusto",
+          "title": "Staff Software Engineer, Gustie Assist",
+          "fail_reason": "ats_missing"
+        },
+        {
+          "key": "greenhouse|steercrm|5271059007",
+          "company": "Steer",
+          "title": "Principal Full Stack Engineer",
+          "fail_reason": "ats_missing"
+        },
+        {
+          "key": "workday|guidewire/external|JR_15324",
+          "company": "Guidewire",
+          "title": "Senior AI Engineer",
+          "fail_reason": "ats_missing"
+        }
+      ],
+      "title_updates": [
+        {
+          "key": "ashby|plotly|b4996190-f3fd-4628-8cce-a858f52ed7ee",
+          "old": "Senior Software Engineer, Agentic Automation & Test | Ingénieur·e logiciel senior·e en automatisation agentique et test",
+          "new": "Senior/Staff Software Engineer, Agentic Automation & Test"
+        },
+        {
+          "key": "greenhouse|sapienceaicorporation|4539640009",
+          "old": "Senior Software Engineer, Internal Tools & Automation",
+          "new": "Senior Software Engineer, AI Integrations Agent Tooling"
+        },
+        {
+          "key": "greenhouse|zuora|8281559",
+          "old": "Sr Forward Deployed Engineer",
+          "new": "Principal Forward Deployed Engineer"
+        },
+        {
+          "key": "greenhouse|blinkhealth|8980946002",
+          "old": "Lead SRE, Partner AI Tooling",
+          "new": "Senior Software Engineer II, AI Automation"
+        }
+      ],
+      "stale_rows_reverified": {
+        "rule": "open rows whose last_verified is more than 3 days before this pass (on or before 2026-12-16)",
+        "eligible": 259,
+        "reverified": 259,
+        "passed": 242,
+        "closed": 17,
+        "inconclusive": 0,
+        "note": "last pass was 2026-12-11, so every open row (last verified 12-10 or 12-11) was stale"
+      },
+      "angle_skip_rule": "Last two runs were 2026-12-11 and 2026-12-10. ai-x-media (4 kept) and big-tech-agent-teams (4 kept) ran on 12-11 below 5 and were skipped. enterprise-ai-workday (8, 10) and agent-tooling-evals (8) repeated on yield; applied-ai-fde (6) and saas-agent-products (7) rested on 12-11 and were rotated back in. The agent-security pocket was folded into agent-tooling-evals rather than given a lane.",
+      "delta": {
+        "runner": "hosted",
+        "since": "2026-12-11",
+        "postings": 41366,
+        "new_since": 4065,
+        "not_seen": 3748,
+        "title_strict": 168,
+        "title_loose": 799,
+        "location_ok": 554,
+        "shortlist": 554,
+        "next_since": "2026-12-11",
+        "triaged": 24,
+        "mode": "seeds for angle lanes (no fixed delta lane; the session spec gives 4 angles)",
+        "note": "since set to the previous pass date (8-day gap), one day beyond the 7-day look-back cap; shortlist > 40, so next_since stays at this run since"
+      },
+      "new_keys": [
+        "greenhouse|terzo|4559879009",
+        "ashby|headway|cce5eb4c-3d4a-4833-a595-3d21db7ecdb3",
+        "ashby|nubank|b0e54e86-c328-47da-a930-0808c69fedab",
+        "ashby|amplitude|a3332f8c-ad59-4693-b517-697b5030d521",
+        "ashby|mimolabs|ce7536ee-fcbb-49ad-ac0b-117c4ed72514",
+        "ashby|sagecare|ff72deb8-047d-4f94-b09f-d5ada84d5701",
+        "ashby|sagecare|91ef00d3-f0f1-45bb-b26a-3164f0f68718",
+        "ashby|moxfive|651c1d03-087b-46f0-9c89-66171ea6913e",
+        "greenhouse|natera|6115020004",
+        "ashby|uipath|a6357dff-ac0e-4150-a939-050ec6bb5b81",
+        "ashby|insitro|4a51fc33-8153-408e-aa48-05fef4afd7b2",
+        "workday|fis/SearchJobs|JR0310117",
+        "workday|humana/Humana_External_Career_Site|R-435106",
+        "workday|cdw/Careers|R26_00003736",
+        "workday|crowdstrike/crowdstrikecareers|R30940",
+        "workday|factset/FactSetCareers|R33968",
+        "workday|workday/Workday|JR-0109720",
+        "workday|exelixis/Exel|JR7235",
+        "workday|crowdstrike/crowdstrikecareers|R29072",
+        "greenhouse|affirm|8223487003",
+        "ashby|matia|b7fc15f2-9ee4-4b18-869d-870cdb1552f0"
+      ],
+      "notes": [
+        "Sourcing: one round, 4 lanes. Verification: 13 job-verifier batches (11 stale, 2 new); no row was verified by the lane that sourced it.",
+        "Every jd_evidence quote on the 22 new rows was checked by the lead as a verbatim substring of the live JD; one citation (Headway Kubernetes/AWS) was re-pointed to the stack line.",
+        "Sluicebox row re-verified on its static careers page (mailto apply, no ATS id) as before.",
+        "Rows whose ATS lists a near endDate carry it in red_flags (Expedia 12-21, Humana and Workday 12-23, J&J 12-24).",
+        "Proposed readings by the lead: Headway Staff AI Platform and Humana Lead AI Engineer - NBA share only company boilerplate/team-intro sentences with tracked or feed siblings (23 and 11 sentences, none from responsibilities or requirements), so they were kept as distinct roles; MimoLabs auto-apply notice treated as a bot-trap record, not a no-AI pledge; Sage Care HQ-only Ashby location accepted on its Palo Alto, CA address."
+      ],
+      "lead_post_verify_holds": [
+        {
+          "key": "ashby|sagecare|a4e865c0-ce27-40a5-b2f7-33098a14a76e",
+          "company": "Sage Care",
+          "title": "MTS Software Factory",
+          "lane": "agent-tooling-evals",
+          "reason": "level_unsupported",
+          "note": "verified open, but the untitled MTS role's years line is '4 to 7+ years'; held for consistency with earlier 4+ years untitled drops; listed as a sibling of the Evals Platform row"
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }

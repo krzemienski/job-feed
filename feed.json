@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T08:58:00-05:00",
+ "generated_at": "2026-12-19T09:25:51-05:00",
  "run_id": "2026-12-19",
  "rows": [
   {
@@ -36,12 +36,12 @@
    "lane": "agent-tooling-evals",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-19T11:54:59Z",
+   "last_verified": "2026-12-19T14:01:12Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:54:59Z"
+    "checked_at": "2026-12-19T14:01:12Z"
    },
    "level_inferred": true
   },
@@ -820,12 +820,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-19T11:54:50Z",
+   "last_verified": "2026-12-19T14:00:51Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:54:50Z"
+    "checked_at": "2026-12-19T14:00:51Z"
    }
   },
   {
@@ -989,12 +989,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-19T11:55:05Z",
+   "last_verified": "2026-12-19T14:01:25Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:05Z"
+    "checked_at": "2026-12-19T14:01:25Z"
    }
   },
   {
@@ -3408,12 +3408,12 @@
    "lane": "devtools-data-infra",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-19T11:54:51Z",
+   "last_verified": "2026-12-19T14:00:52Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:54:51Z"
+    "checked_at": "2026-12-19T14:00:52Z"
    },
    "level_inferred": true,
    "level_quote": "Own the production bar on prototypes that graduate into Tailscale's product surface area"
@@ -3495,12 +3495,12 @@
    "lane": "remote-niche-boards",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-19T11:55:03Z",
+   "last_verified": "2026-12-19T14:01:18Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:03Z"
+    "checked_at": "2026-12-19T14:01:18Z"
    },
    "level_inferred": false
   },
@@ -3630,12 +3630,12 @@
    "lane": "remote-niche-boards",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-19T11:54:53Z",
+   "last_verified": "2026-12-19T14:00:59Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:54:53Z"
+    "checked_at": "2026-12-19T14:00:59Z"
    },
    "level_inferred": true,
    "level_quote": "Architect and implement a robust agentic framework that supports tool use, context retrieval, memory, and planning"
@@ -3763,12 +3763,12 @@
    "lane": "ai-x-media",
    "status": "open",
    "first_seen": "2026-12-03",
-   "last_verified": "2026-12-19T11:54:49Z",
+   "last_verified": "2026-12-19T14:00:46Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:54:49Z"
+    "checked_at": "2026-12-19T14:00:46Z"
    }
   },
   {
@@ -3806,12 +3806,12 @@
    "lane": "ai-x-media",
    "status": "open",
    "first_seen": "2026-12-03",
-   "last_verified": "2026-12-19T11:54:49Z",
+   "last_verified": "2026-12-19T14:00:48Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:54:49Z"
+    "checked_at": "2026-12-19T14:00:48Z"
    }
   },
   {
@@ -4072,12 +4072,12 @@
    "lane": "funding-90d",
    "status": "open",
    "first_seen": "2026-12-03",
-   "last_verified": "2026-12-19T11:55:02Z",
+   "last_verified": "2026-12-19T14:01:17Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:02Z"
+    "checked_at": "2026-12-19T14:01:17Z"
    },
    "level_inferred": true
   },
@@ -4534,12 +4534,12 @@
    "level_inferred": true,
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_verified": "2026-12-19T11:54:57Z",
+   "last_verified": "2026-12-19T14:01:09Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:54:57Z"
+    "checked_at": "2026-12-19T14:01:09Z"
    }
   },
   {
@@ -4573,12 +4573,12 @@
    "lane": "remote-niche-boards",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_verified": "2026-12-19T11:54:48Z",
+   "last_verified": "2026-12-19T14:00:45Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:54:48Z"
+    "checked_at": "2026-12-19T14:00:45Z"
    }
   },
   {
@@ -4836,12 +4836,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-05",
-   "last_verified": "2026-12-19T11:55:03Z",
+   "last_verified": "2026-12-19T14:01:20Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:03Z"
+    "checked_at": "2026-12-19T14:01:20Z"
    }
   },
   {
@@ -4925,12 +4925,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-05",
-   "last_verified": "2026-12-19T11:55:01Z",
+   "last_verified": "2026-12-19T14:01:14Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:01Z"
+    "checked_at": "2026-12-19T14:01:14Z"
    }
   },
   {
@@ -5621,12 +5621,12 @@
    "lane": "agent-tooling-evals",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_verified": "2026-12-19T11:54:58Z",
+   "last_verified": "2026-12-19T14:01:11Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:54:58Z"
+    "checked_at": "2026-12-19T14:01:11Z"
    },
    "level_inferred": true,
    "level_quote": "You build our agentic engineering org: the systems and ways of working that let a small team direct agents to build, review, and ship reliable software. You own how human judgment turns into clear tasks, how work runs in parallel, how results are verified"
@@ -5840,12 +5840,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_verified": "2026-12-19T11:55:04Z",
+   "last_verified": "2026-12-19T14:01:22Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:04Z"
+    "checked_at": "2026-12-19T14:01:22Z"
    },
    "level_inferred": false,
    "level_quote": "Typically 5+ years of professional software or ML engineering experience, including meaningful recent work with LLMs"
@@ -6003,12 +6003,12 @@
    "lane": "vertical-ai-agents",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_verified": "2026-12-19T11:54:54Z",
+   "last_verified": "2026-12-19T14:01:02Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:54:54Z"
+    "checked_at": "2026-12-19T14:01:02Z"
    },
    "level_inferred": false,
    "level_quote": "Staff/Principal title; 7-12 years experience as a software engineer building and shipping production quality code"
@@ -6054,12 +6054,12 @@
    "lane": "agent-tooling-evals",
    "status": "open",
    "first_seen": "2026-12-07",
-   "last_verified": "2026-12-19T11:55:04Z",
+   "last_verified": "2026-12-19T14:01:24Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:04Z"
+    "checked_at": "2026-12-19T14:01:24Z"
    },
    "level_inferred": false,
    "level_quote": "Title Senior AI Builder; '4+ years of full-time software engineering experience, with at least 2 years building tooling, platforms, or internal developer products'"
@@ -6452,12 +6452,12 @@
    "lane": "ai-devtools-qa",
    "status": "open",
    "first_seen": "2026-12-07",
-   "last_verified": "2026-12-19T11:54:51Z",
+   "last_verified": "2026-12-19T14:00:54Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:54:51Z"
+    "checked_at": "2026-12-19T14:00:54Z"
    },
    "level_inferred": false,
    "level_quote": "Senior Software Engineer; 5+ years of professional software engineering experience, including production software systems"
@@ -8249,12 +8249,12 @@
    "level_quote": "5+ years of software engineering or technical implementation experience, ideally in customer-facing contexts.",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_verified": "2026-12-19T11:55:05Z",
+   "last_verified": "2026-12-19T14:01:27Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:05Z"
+    "checked_at": "2026-12-19T14:01:27Z"
    }
   },
   {
@@ -8289,12 +8289,12 @@
    "level_quote": "Minimum of 5-7 years of progressive experience in software or solution engineering",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_verified": "2026-12-19T11:54:51Z",
+   "last_verified": "2026-12-19T14:00:55Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:54:51Z"
+    "checked_at": "2026-12-19T14:00:55Z"
    }
   },
   {
@@ -10301,12 +10301,12 @@
    "lane": "saas-agent-products",
    "status": "open",
    "first_seen": "2026-12-10",
-   "last_verified": "2026-12-19T11:54:52Z",
+   "last_verified": "2026-12-19T14:00:56Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:54:52Z"
+    "checked_at": "2026-12-19T14:00:56Z"
    },
    "level_inferred": false,
    "level_quote": "8+ years of professional software engineering experience building and shipping production-quality software"
@@ -10862,12 +10862,12 @@
    "lane": "saas-agent-products",
    "status": "open",
    "first_seen": "2026-12-10",
-   "last_verified": "2026-12-19T11:54:55Z",
+   "last_verified": "2026-12-19T14:01:04Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:54:55Z"
+    "checked_at": "2026-12-19T14:01:04Z"
    },
    "level_inferred": false,
    "level_quote": "Platform engineering depth: 5+ years as a platform engineer, DevOps engineer or SRE, with real ownership of production services, not just configuration."
@@ -11077,12 +11077,12 @@
    "lane": "vertical-ai-agents",
    "status": "open",
    "first_seen": "2026-12-10",
-   "last_verified": "2026-12-19T11:55:01Z",
+   "last_verified": "2026-12-19T14:01:15Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:01Z"
+    "checked_at": "2026-12-19T14:01:15Z"
    },
    "level_inferred": false,
    "level_quote": "5+ years as Software engineer working on product domain"
@@ -11305,12 +11305,12 @@
    "lane": "agent-tooling-evals",
    "status": "open",
    "first_seen": "2026-12-11",
-   "last_verified": "2026-12-19T11:55:03Z",
+   "last_verified": "2026-12-19T14:01:21Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:03Z"
+    "checked_at": "2026-12-19T14:01:21Z"
    },
    "level_inferred": false,
    "level_quote": "8+ years of software, platform, or infrastructure engineering experience, with a track record of leading ambiguous, cross-functional projects at Staff level or equivalent scope.",
@@ -11475,12 +11475,12 @@
    "lane": "ai-x-media",
    "status": "open",
    "first_seen": "2026-12-11",
-   "last_verified": "2026-12-19T11:54:49Z",
+   "last_verified": "2026-12-19T14:00:49Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:54:49Z"
+    "checked_at": "2026-12-19T14:00:49Z"
    },
    "level_inferred": false,
    "level_quote": "5+ years of software engineering experience, including full stack applications you built and shipped to production.",
@@ -13712,6 +13712,1157 @@
    "level_quote": "8+ years of experience in software engineering, design and development",
    "posted": "2026-09-15",
    "siblings": []
+  },
+  {
+   "key": "workday|wk/External|R0052280",
+   "company": "Wolters Kluwer",
+   "title": "Principal Full Stack Engineer, AI Platform & Agents (US/Canada Hybrid/Remote)",
+   "location": "US/Canada hybrid or remote (listed Chicago, IL; remote options IL, TX, CO, NY; also Austin, Waltham, Princeton, NYC)",
+   "url": "https://wk.wd3.myworkdayjobs.com/External/job/USA---Chicago-IL-West-Adams-St/Principal-Full-Stack-Engineer--AI-Platform---Agents_R0052280",
+   "ats": "workday",
+   "board": "wk/External",
+   "job_id": "R0052280",
+   "comp": "",
+   "fit": 8,
+   "why_fit": "Central GenAI Platform team at Wolters Kluwer: platform services for rapid development, validation and deployment of AI agents across hundreds of product teams, with evals, canaries, rollout/rollback and cost/quality telemetry, plus agents built on LangGraph and MCP/A2A. Direct match to agent platform, eval and validation-gate work; TypeScript/Python/AWS stack.",
+   "jd_evidence": [
+    [
+     "Our team is building a central GenAI Platform to empower hundreds of product teams across the organization with scalable capabilities for rapid development, validation, and deployment of AI agents.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Build developer tooling, CI/CD, and observability for safe, fast iteration",
+     "inputs/master_cv.md:23"
+    ],
+    [
+     "AI Agent development and evaluation",
+     "resume/site.md:171"
+    ]
+   ],
+   "red_flags": [
+    "Workday page is a JS shell: proof is cxs API (canApply true, startDate 2026-09-01)",
+    "Same-team level siblings on the tenant: Lead/Staff R0052613-1 (5+ yrs) and Senior R0052281 (5+ yrs), plus Europe-located copies; publish one",
+    "Tech stack list in the JD includes Rust among many items; core is TypeScript/Node/React/Python (LangChain/LangGraph, MCP/A2A) on AWS",
+    "Requires 9-11 AM CST overlap; hybrid (2 days/week) only if within commuting distance of an office",
+    "No salary stated in JD text",
+    "Interview section asks candidates not to use AI tools or external prompts during interviews, with AI-generated responses grounds for disqualification, and includes in-person interviews (interview-conduct statement, no checkbox; recorded per the TRM Labs precedent, not a no-AI pledge drop)"
+   ],
+   "us_eligibility_basis": "JD: 'Location: US/Canada, Hybrid or Remote'; Workday remoteType Remote, primary location USA - Chicago, IL with USA remote additional locations (USA-NY-Remote, USA-TX-Remote, USA-CO-Remote, USA-IL-Remote); 9-11 AM CST overlap required Verifier: structured+jd_text: cxs country United States of America, primary USA - Chicago IL with USA remote locations (IL, TX, CO, AZ, NY); JD 'Location: US/Canada, Hybrid or Remote', 9-11 AM CST overlap",
+   "lane": "ai-platform-llmops",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:21:42Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:21:42Z"
+   },
+   "level_inferred": false,
+   "level_quote": "Minimum qualifications 8+ years of professional software engineering experience.",
+   "posted": "2026-09-01",
+   "siblings": [
+    "R0052613-1 (Lead/Staff, same JD, 5+ yrs)",
+    "R0052281 (Senior, same JD)"
+   ]
+  },
+  {
+   "key": "workday|mymoose/careers|R12654",
+   "company": "Rapid7",
+   "title": "Principal AI Engineer - Agentic Platform",
+   "location": "San Francisco, CA",
+   "url": "https://mymoose.wd1.myworkdayjobs.com/careers/job/US---CA---San-Francisco/Principal-AI-Engineer_R12654",
+   "ats": "workday",
+   "board": "mymoose/careers",
+   "job_id": "R12654",
+   "comp": "California: $276,300-$373,800 USD base",
+   "fit": 8,
+   "why_fit": "Owns the runtime that executes AI agents safely in production (sandboxing, identity, lifecycle, tracing, evals as release gate): the agent verification/harness work Nick does, on a Kubernetes/AWS platform he has run.",
+   "jd_evidence": [
+    [
+     "Establish evals as the release gate for every agent we ship, including safety, policy compliance, and regression evals that run before any agent version reaches production",
+     "inputs/master_cv.md:39"
+    ],
+    [
+     "Design the secure runtime that executes agents and tools, including sandboxed code and tool execution, resource limits, and isolation between agents, tenants, and customer environments",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "experience building and operating platforms on Kubernetes and AWS, including networking controls, egress policy, secrets management, and multi-tenant isolation",
+     "inputs/master_cv.md:47"
+    ]
+   ],
+   "red_flags": [
+    "13+ years software engineering and 3+ years building agentic platforms/secure compute required (Nick has 12+)",
+    "Sandbox/isolation depth (gVisor, Firecracker, seccomp) is a stretch",
+    "No endDate; startDate 2026-12-09"
+   ],
+   "us_eligibility_basis": "cxs country United States of America; location US - CA - San Francisco Verifier: structured: cxs location 'US - CA - San Francisco', country United States of America; JD pay range for California",
+   "lane": "enterprise-ai-workday",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:21:54Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:21:54Z"
+   },
+   "level_inferred": false,
+   "level_quote": "As a Principal Engineer on the Agentic Platform, you will set the technical vision for how Rapid7 runs AI agents safely in production.",
+   "posted": "2026-12-09",
+   "siblings": []
+  },
+  {
+   "key": "workday|ovative/ovative|JR100346",
+   "company": "Ovative Group",
+   "title": "Lead AI Engineer",
+   "location": "Minneapolis, MN (hybrid; Minneapolis, Chicago or New York office)",
+   "url": "https://ovative.wd12.myworkdayjobs.com/ovative/job/Minneapolis/Lead-AI-Engineer_JR100346-1",
+   "ats": "workday",
+   "board": "ovative/ovative",
+   "job_id": "JR100346",
+   "comp": "$125,000-$175,000 annualized incl. up to 25% bonus",
+   "fit": 9,
+   "why_fit": "AI OS & Agentic Execution team: owns agent loop design, MCP tool exposure, kill switch, audit logging and an eval framework with sandbox regression before release; direct match to Nick's agent verification/harness work.",
+   "jd_evidence": [
+    [
+     "Define the evaluation framework the team uses for agent behavior: task success, tool selection, trajectory quality, safety, and regression testing in a sandbox before release",
+     "inputs/master_cv.md:23"
+    ],
+    [
+     "Shape how approved tools are exposed through MCP servers with scoped credentials, and lead technical work on the agent registry and observability layer",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "7+ years of software engineering experience, with backend or platform work as a core part of it",
+     "inputs/master_cv.md:10"
+    ]
+   ],
+   "red_flags": [
+    "Hybrid on set days in Minneapolis/Chicago/NY office",
+    "Role takes technical direction from another Lead AI Engineer",
+    "Company states no visa sponsorship (n/a for US citizen)",
+    "Comp band modest for Lead"
+   ],
+   "us_eligibility_basis": "Workday location Minneapolis; JD: work from Minneapolis, Chicago or New York office on set days; must be authorized to work in US Verifier: structured+jd_text: cxs location Minneapolis, country United States of America; JD hybrid with offices in MSP, NYC, CHI",
+   "lane": "enterprise-ai-workday",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:22:05Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:22:05Z"
+   },
+   "level_inferred": false,
+   "level_quote": "We are hiring a Lead AI Engineer to lead the design, build, and operation of agents and agentic workflows in production.",
+   "posted": "2026-11-16",
+   "siblings": []
+  },
+  {
+   "key": "workday|horizonmedia/CareerOpportunities|R0017316",
+   "company": "Horizon Media",
+   "title": "Senior AI Engineer, Applied AI Solutions",
+   "location": "New York, NY",
+   "url": "https://horizonmedia.wd1.myworkdayjobs.com/CareerOpportunities/job/New-York-New-York/Senior-AI-Engineer--Applied-AI-Solutions_R0017316",
+   "ats": "workday",
+   "board": "horizonmedia/CareerOpportunities",
+   "job_id": "R0017316",
+   "comp": "$195,000-$225,000 base",
+   "fit": 8,
+   "why_fit": "Builds multi-agent systems (Google ADK, MCP servers, A2A) with eval suites and CI evaluation gates in Python; applied-AI team at a media agency in Nick's home city.",
+   "jd_evidence": [
+    [
+     "Build evaluation suites with golden datasets, deterministic assertions, tool-trajectory checks and repeated runs to account for model non-determinism.",
+     "inputs/master_cv.md:23"
+    ],
+    [
+     "Build MCP servers and A2A services that expose enterprise systems to agents, with clear tool schemas, scoped permissions and errors the agent can act on.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "5+ years of software engineering experience, including 2+ years building and operating LLM-based applications in production.",
+     "inputs/master_cv.md:10"
+    ]
+   ],
+   "red_flags": [
+    "Stack is Google Cloud (ADK, Vertex AI Agent Engine, Cloud Run); Nick's cloud depth is AWS",
+    "Onsite/hybrid expectations not stated in JD"
+   ],
+   "us_eligibility_basis": "Workday location New York, New York Verifier: structured+jd_text: cxs location New York, New York, country United States of America; JD hybrid",
+   "lane": "enterprise-ai-workday",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:22:15Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:22:15Z"
+   },
+   "level_inferred": false,
+   "level_quote": "As a Senior AI Engineer, you will design, build and run multi-agent solutions on Google Cloud, from first prototype to a platform other teams build on.",
+   "posted": "2026-12-18",
+   "siblings": []
+  },
+  {
+   "key": "workday|prologis/Prologis_External_Careers|R6684",
+   "company": "Prologis",
+   "title": "Lead AI Engineer",
+   "location": "Denver, CO; also San Francisco, Chicago, Dallas, Phoenix",
+   "url": "https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers/job/Denver-Colorado/Lead-AI-Engineer_R6684",
+   "ats": "workday",
+   "board": "prologis/Prologis_External_Careers",
+   "job_id": "R6684",
+   "comp": "$147,000-$202,000",
+   "fit": 7,
+   "why_fit": "Lead IC building production AI platform capabilities: agents, RAG, tool calling, workflow orchestration, evaluation, human review; Python/TypeScript and AWS serverless.",
+   "jd_evidence": [
+    [
+     "Design and implement production AI platform capabilities, including agents, retrieval-augmented generation, tool calling, workflow orchestration, evaluation, and human review.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Programming or scripting capability in Python, TypeScript, JavaScript, or a comparable language.",
+     "inputs/master_cv.md:27"
+    ],
+    [
+     "Required: 6+ years of experience in software engineering, platform engineering, data engineering, applied AI, automation, technology consulting, or a related technical delivery role.",
+     "inputs/master_cv.md:10"
+    ]
+   ],
+   "red_flags": [
+    "Office-based in a listed city; remote not stated",
+    "endDate 2027-01-27",
+    "Domain is building/BIM data (Autodesk, digital twins)"
+   ],
+   "us_eligibility_basis": "Workday locations Denver CO plus SF, Chicago, Dallas, Phoenix Verifier: structured+jd_text: cxs location Denver, Colorado plus SF, Chicago, Dallas, Phoenix; JD 'Location: Denver, CO; San Francisco, CA; Phoenix, AZ; Chicago, IL; or Dallas, TX'",
+   "lane": "enterprise-ai-workday",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:22:26Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:22:26Z",
+    "end_date": "2027-01-27"
+   },
+   "level_inferred": false,
+   "level_quote": "As a lead individual contributor, this role provides technical leadership through architecture, hands-on implementation, pattern-setting, and ownership of production outcomes rather than people management.",
+   "posted": "2026-12-18",
+   "siblings": []
+  },
+  {
+   "key": "workday|prologis/Prologis_External_Careers|R6794",
+   "company": "Prologis",
+   "title": "Lead Forward Deployed Engineer",
+   "location": "Denver, CO; also SF, Atlanta, Dallas, Phoenix, Chicago, New York, Cerritos, Nashville, Seattle",
+   "url": "https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers/job/Denver-Colorado/Lead-Forward-Deployed-Engineer_R6794-1",
+   "ats": "workday",
+   "board": "prologis/Prologis_External_Careers",
+   "job_id": "R6794",
+   "comp": "$200,000-$285,000",
+   "fit": 7,
+   "why_fit": "First FDE hire leading business-embedded AI agent deployments while hands-on in architecture, code and evaluation; ties to Nick's agent harness/verification practice and team-lead history.",
+   "jd_evidence": [
+    [
+     "Architect, build, test and troubleshoot production-grade AI applications, agents, retrieval systems, integrations and workflow solutions.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Design representative test sets, acceptance thresholds, regression testing, observability, security, privacy, auditability and human controls into the solution.",
+     "inputs/master_cv.md:23"
+    ],
+    [
+     "Mentor Senior FDEs and raise the quality of technical discovery, engineering, evaluation and stakeholder communication.",
+     "inputs/master_cv.md:64"
+    ]
+   ],
+   "red_flags": [
+    "No years-of-experience line in the JD (level from Lead title + senior IC scope)",
+    "endDate 2027-02-17",
+    "Domain-embedded assignment 9-12 months; heavy stakeholder work",
+    "Separate team/req from Prologis Lead AI Engineer R6684"
+   ],
+   "us_eligibility_basis": "Workday locations all in US (Denver CO, New York NY, Seattle WA and others) Verifier: structured: cxs location Denver, Colorado plus 9 other US locations; country United States of America; JD periodic travel to Prologis offices",
+   "lane": "enterprise-ai-workday",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:22:37Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:22:37Z",
+    "end_date": "2027-02-17"
+   },
+   "level_inferred": false,
+   "level_quote": "This is a senior individual-contributor position and does not require direct people management.",
+   "posted": "2026-12-01",
+   "siblings": []
+  },
+  {
+   "key": "workday|theahsg/Careers|JR100333",
+   "company": "Trio Workforce Solutions (AHSG)",
+   "title": "Lead AI Engineer",
+   "location": "Remote (US); offices in Edmond, OK and Frisco, TX",
+   "url": "https://theahsg.wd5.myworkdayjobs.com/Careers/job/Edmond-OK/Lead-AI-Engineer_JR100333-1",
+   "ats": "workday",
+   "board": "theahsg/Careers",
+   "job_id": "JR100333",
+   "comp": "$150,000-$180,000 base",
+   "fit": 8,
+   "why_fit": "Senior technical authority for Trio's Digital Worker agent platform: evaluation harness that gates what ships, event-driven orchestrator, LLM gateway, observability; hands-on on a 3-person team.",
+   "jd_evidence": [
+    [
+     "Evaluation infrastructure, the harness that lets us quantitatively measure whether a change to a prompt, retrieval strategy, or model actually improved anything. This gates what ships.",
+     "inputs/master_cv.md:23"
+    ],
+    [
+     "Build reusable frameworks for agent orchestration, tool integration, workflow execution, and memory",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "7+ years in software engineering, data engineering, or a closely related technical field",
+     "inputs/master_cv.md:10"
+    ]
+   ],
+   "red_flags": [
+    "Parent AHS Group includes AHS Staffing; the role itself is Trio WFS's own AI engineering team, not a staffing placement",
+    "Role is expected to grow into formal people management",
+    "Preferred stack is Azure/.NET (Python required)"
+   ],
+   "us_eligibility_basis": "Workday remoteType Remote; JD: this role is fully remote; locations Edmond OK / Frisco TX Verifier: structured+jd_text: cxs remoteType Remote, location Edmond OK + Frisco TX, country United States of America; JD 'This role is fully remote'; US-based company (OK/TX offices)",
+   "lane": "enterprise-ai-workday",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:22:47Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:22:47Z"
+   },
+   "level_inferred": false,
+   "level_quote": "The Lead AI Engineer is the senior technical authority for this work, responsible for driving the architecture, technical direction, and engineering standards",
+   "posted": "2026-09-21",
+   "siblings": []
+  },
+  {
+   "key": "workday|allegion/careers|JR37633",
+   "company": "Allegion",
+   "title": "Lead Software Engineer, AI Agents & Orchestration",
+   "location": "Carmel, IN (hybrid); additional location Remote United States",
+   "url": "https://allegion.wd5.myworkdayjobs.com/careers/job/Carmel-IN/Lead-Software-Engineer--AI-Agents---Orchestration_JR37633",
+   "ats": "workday",
+   "board": "allegion/careers",
+   "job_id": "JR37633",
+   "comp": "$154,450-$205,000 base",
+   "fit": 7,
+   "why_fit": "Owns an AI workload orchestration platform: multi-agent frameworks, HITL workflows, context engineering, observability and evaluation.",
+   "jd_evidence": [
+    [
+     "Own the technical vision and architecture for major portions of the AI Workload Orchestration Platform",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Build AI observability, evaluation, telemetry, and performance measurement solutions.",
+     "inputs/master_cv.md:23"
+    ],
+    [
+     "Lead cross-team architecture reviews and drive alignment across infrastructure, SW Application and Enterprise teams.",
+     "inputs/master_cv.md:64"
+    ]
+   ],
+   "red_flags": [
+    "Hybrid work model; remote location listed but details deferred to recruiter",
+    "Role also requires data-engineering skills (data pipelines, MLOps)",
+    "Posted 2026-10-02"
+   ],
+   "us_eligibility_basis": "Workday location Carmel IN plus additionalLocations 'Remote Location United States' Verifier: structured+jd_text: cxs location Carmel, IN with additional location 'Remote Location United States'; JD describes a hybrid work model (Carmel IN hybrid; remote-US option only structured)",
+   "lane": "enterprise-ai-workday",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:22:58Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:22:58Z"
+   },
+   "level_inferred": false,
+   "level_quote": "We are seeking a Lead Software Engineer, AI Agents & Orchestration with strong software engineering skills and demonstrated experience building and operating production generative AI systems",
+   "posted": "2026-10-02",
+   "siblings": []
+  },
+  {
+   "key": "workday|fractal/Careers|SR-49081",
+   "company": "Fractal Analytics",
+   "title": "Lead GenAI Engineer",
+   "location": "Bay Area, CA (Sunnyvale preferred) or remote (Pacific time)",
+   "url": "https://fractal.wd1.myworkdayjobs.com/Careers/job/California/Lead-GenAI-Engineer_SR-49081-1",
+   "ats": "workday",
+   "board": "fractal/Careers",
+   "job_id": "SR-49081",
+   "comp": "",
+   "fit": 7,
+   "why_fit": "Hands-on technical lead for a GenAI product: LLM orchestration, agentic workflows, evals and guardrails; JD asks for Claude Code-style agentic coding harness experience.",
+   "jd_evidence": [
+    [
+     "Hands-on experience using agentic coding harnesses and AI-assisted development tools such as Claude Code, Cursor, or equivalent as part of the build workflow.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Establish evaluation, observability, and guardrails so system quality is measurable and defensible.",
+     "inputs/master_cv.md:23"
+    ],
+    [
+     "8+ years of overall engineering experience, including 4+ years of hands-on experience building, shipping, scaling, and maintaining production GenAI or LLM systems.",
+     "inputs/master_cv.md:10"
+    ]
+   ],
+   "red_flags": [
+    "Fractal is an AI services/consulting firm; the product team directs a distributed offshore engineering team",
+    "Not eligible for immigration sponsorship (n/a for US citizen)",
+    "endDate 2027-03-31",
+    "Pacific-time availability required"
+   ],
+   "us_eligibility_basis": "Workday location California; JD: Bay Area CA or Remote (PST/PT availability required) Verifier: jd_text+structured: JD 'Location: Bay Area, CA (Sunnyvale preferred) or Remote (PST/PT availability required)'; no immigration sponsorship; cxs country United States of America",
+   "lane": "enterprise-ai-workday",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:23:11Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:23:11Z",
+    "end_date": "2027-03-31"
+   },
+   "level_inferred": false,
+   "level_quote": "You will be the hands-on technical lead for a GenAI product at the intersection of large language models and enterprise analytics.",
+   "posted": "",
+   "siblings": []
+  },
+  {
+   "key": "workday|sands/sands_careers|R26_0141",
+   "company": "Las Vegas Sands",
+   "title": "Sr Software Engineer - AI-First Development",
+   "location": "Remote, United States",
+   "url": "https://sands.wd1.myworkdayjobs.com/sands_careers/job/Remote-United-States/Sr-Software-Engineer---AI-First-Development_R26_0141",
+   "ats": "workday",
+   "board": "sands/sands_careers",
+   "job_id": "R26_0141",
+   "comp": "",
+   "fit": 9,
+   "why_fit": "AI agents are the primary producers of code: the role designs subagent architectures, SKILL.md/CLAUDE.md toolchains, MCP servers, multi-layer verification pipelines and agent-drift detection, which is Nick's agentic engineering practice almost line for line.",
+   "jd_evidence": [
+    [
+     "Author and maintain the agent toolchain, including Skills (SKILL.md) for reusable domain knowledge, hooks for deterministic automation at defined workflow points, and project memory files (CLAUDE.md, AGENTS.md)",
+     "inputs/master_cv.md:26"
+    ],
+    [
+     "Identify and remediate patterns of agent drift, hallucination, or quality degradation across repeated workflow executions.",
+     "inputs/master_cv.md:39"
+    ],
+    [
+     "7+ years of professional software development experience, with demonstrated progression into senior or lead roles.",
+     "inputs/master_cv.md:10"
+    ]
+   ],
+   "red_flags": [
+    "No salary stated in the JD",
+    "Workday 'Remote, United States' but JD also mentions global team coordination; gaming-regulated employer (license/certification 'as required by law or policy')",
+    "Posted 2026-11-16"
+   ],
+   "us_eligibility_basis": "Workday location 'Remote, United States'; JD requires proof of authorization to work in the United States Verifier: structured: cxs location 'Remote, United States', country United States of America; JD has no location restriction beyond remote",
+   "lane": "enterprise-ai-workday",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:23:22Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:23:22Z"
+   },
+   "level_inferred": false,
+   "level_quote": "7+ years of professional software development experience, with demonstrated progression into senior or lead roles.",
+   "posted": "2026-11-16",
+   "siblings": []
+  },
+  {
+   "key": "ashby|CloudZero|eeac6aff-5b3c-4667-9c84-0db19445c651",
+   "company": "CloudZero",
+   "title": "Senior AI Enablement Engineer",
+   "location": "Boston, MA (hybrid; Ashby isRemote true)",
+   "url": "https://jobs.ashbyhq.com/CloudZero/eeac6aff-5b3c-4667-9c84-0db19445c651",
+   "ats": "ashby",
+   "board": "CloudZero",
+   "job_id": "eeac6aff-5b3c-4667-9c84-0db19445c651",
+   "comp": "$150K - $205K + equity",
+   "fit": 7,
+   "why_fit": "Internal AI platform enablement role in CloudZero's Office of the CTO: builds agents, MCP integrations, evaluation/monitoring, access controls and cost attribution so every team can ship agents safely, plus reusable templates/skills for internal agent builders. Matches agent tooling, evals and skill-system work; Python/TypeScript stack; Claude Code daily use is expected.",
+   "jd_evidence": [
+    [
+     "Set up evaluations and monitoring so the workflows you ship keep working as models and systems change.",
+     "resume/site.md:171"
+    ],
+    [
+     "Build the experience for internal agent builders: templates, deploy paths, docs, and office hours that turn one team's work into every team's capability.",
+     "inputs/master_cv.md:26"
+    ],
+    [
+     "You reach for Claude Code, Claude Desktop, or Cursor before solving a problem by hand",
+     "inputs/master_cv.md:27"
+    ]
+   ],
+   "red_flags": [
+    "Hybrid Boston-based (Ashby workplaceType Hybrid); JD has no remote-US statement",
+    "Role is IT & Security team embedded enablement (workshops, training, business-team partnering) rather than pure platform engineering",
+    "Ashby application questions not readable"
+   ],
+   "us_eligibility_basis": "Ashby location Boston, MA (workplaceType Hybrid, isRemote true); JD names Boston, MA as location; company offices Boston and San Francisco Verifier: structured: Ashby address Boston, MA, United States; workplaceType Hybrid; isRemote True; secondaryLocations none",
+   "lane": "ai-platform-llmops",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:23:48Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:23:48Z"
+   },
+   "level_inferred": false,
+   "level_quote": "5+ years in a technical role such as software engineering, IT or systems engineering, solutions/sales engineering, automation, or internal tools.",
+   "posted": "2026-11-04",
+   "siblings": []
+  },
+  {
+   "key": "ashby|maintainx|289ce763-d023-4829-acbe-9b07d5fcc4f2",
+   "company": "MaintainX",
+   "title": "Principal AI Engineer",
+   "location": "San Francisco, CA (hybrid; Ashby isRemote true)",
+   "url": "https://jobs.ashbyhq.com/maintainx/289ce763-d023-4829-acbe-9b07d5fcc4f2",
+   "ats": "ashby",
+   "board": "maintainx",
+   "job_id": "289ce763-d023-4829-acbe-9b07d5fcc4f2",
+   "comp": "$152K - $272K + equity + bonus",
+   "fit": 7,
+   "why_fit": "Builds MaintainX's shared AI platform: internal APIs/services standardizing how AI workloads and LLM tool execution run in production, with observability, alerting, cost/perf tuning. Matches AI-platform and agent-runtime reliability work; Python backend plus AWS/Terraform/K8s-style infra.",
+   "jd_evidence": [
+    [
+     "Integrate LLMs and AI tool execution into reliable, production-ready workflows.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Own production reliability for AI platform infrastructure through observability, alerting, and incident response.",
+     "inputs/master_cv.md:59"
+    ],
+    [
+     "Improve performance and cost efficiency of AI runtimes through profiling, tuning, and capacity planning.",
+     "inputs/master_cv.md:12"
+    ]
+   ],
+   "red_flags": [
+    "Hybrid San Francisco (Ashby workplaceType Hybrid); JD has no remote-US statement",
+    "Same-JD Senior sibling on board: Senior AI Platform Engineer 73ac20a1-a834-4988-b4e8-6f02b854d0ce",
+    "Ashby application questions not readable"
+   ],
+   "us_eligibility_basis": "Ashby location San Francisco (workplaceType Hybrid, isRemote true); US-benefits language in JD; company HQ San Francisco Verifier: structured: Ashby address San Francisco, California, United States; workplaceType Hybrid; isRemote True; secondaryLocations United States",
+   "lane": "ai-platform-llmops",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:23:48Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:23:48Z"
+   },
+   "level_inferred": false,
+   "level_quote": "5+ years of experience in Python backend development + systems design experience.",
+   "posted": "2026-12-04",
+   "siblings": [
+    "73ac20a1-a834-4988-b4e8-6f02b854d0ce (Senior AI Platform Engineer, same JD)"
+   ]
+  },
+  {
+   "key": "ashby|maintainx|350058bd-7a0e-4bfb-8090-8d7f292308d0",
+   "company": "MaintainX",
+   "title": "Principal Applied AI Engineer",
+   "location": "San Francisco, CA (hybrid; Ashby isRemote true)",
+   "url": "https://jobs.ashbyhq.com/maintainx/350058bd-7a0e-4bfb-8090-8d7f292308d0",
+   "ats": "ashby",
+   "board": "maintainx",
+   "job_id": "350058bd-7a0e-4bfb-8090-8d7f292308d0",
+   "comp": "$152K - $271K + equity + bonus",
+   "fit": 7,
+   "why_fit": "Owns the generation half of MaintainX's Document Intelligence: recipe prompts, schema validators, generation-quality eval datasets/rubrics on the LLMX eval pipeline, multimodal (video keyframes, transcripts, OCR) context assembly. Matches applied-AI evals/validation gates and video-understanding background.",
+   "jd_evidence": [
+    [
+     "Build generation-quality eval datasets and rubrics, offline and online, running on LLMX's eval pipeline, and close the loop when quality regresses",
+     "resume/site.md:171"
+    ],
+    [
+     "Define per-entity target schemas and domain validators (procedure step-type rules, field caps) that generated output has to pass",
+     "inputs/master_cv.md:23"
+    ],
+    [
+     "Comfort working with multimodal inputs - video, PDF, audio, image - converted to text or structured output",
+     "inputs/master_cv.md:12"
+    ]
+   ],
+   "red_flags": [
+    "Hybrid San Francisco (Ashby workplaceType Hybrid); JD has no remote-US statement",
+    "Title-level only (Principal); no years line",
+    "Prompt/generation-quality focus rather than platform infrastructure",
+    "Ashby application questions not readable"
+   ],
+   "us_eligibility_basis": "Ashby location San Francisco (workplaceType Hybrid, isRemote true); US-benefits language in JD; company HQ San Francisco Verifier: structured: Ashby address San Francisco, California, United States; workplaceType Hybrid; isRemote True; secondaryLocations Austin, New York, Seattle",
+   "lane": "ai-platform-llmops",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:23:48Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:23:48Z"
+   },
+   "level_inferred": false,
+   "level_quote": "Principal Applied AI Engineer (title level; the JD has no years line)",
+   "posted": "2026-12-09",
+   "siblings": []
+  },
+  {
+   "key": "paycor|recruitingbypaycor:8a7883d077592447017763c3f0f91146|8a7885a8a13c11b801a14235028161a7",
+   "company": "b.well Connected Health",
+   "title": "Staff Engineer, AI Developer Platform",
+   "location": "Remote (US)",
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d077592447017763c3f0f91146&id=8a7885a8a13c11b801a14235028161a7",
+   "ats": "paycor",
+   "board": "recruitingbypaycor:8a7883d077592447017763c3f0f91146",
+   "job_id": "8a7885a8a13c11b801a14235028161a7",
+   "comp": "$225,000 - $275,000 + stock options",
+   "fit": 9,
+   "why_fit": "Owns b.well's internal AI developer platform: orchestrated agentic workflows across the SDLC, MCP servers and reusable skills, eval suites and regression checks, guardrails/sandboxing/approval gates, token-cost controls. Near-exact match to agent harness, validation-gate, skill-system and eval work; stack is AWS/Kubernetes with Python/TypeScript.",
+   "jd_evidence": [
+    [
+     "Design and ship orchestrated agentic workflows across the SDLC, such as code review, test generation, migrations, dependency upgrades, and incident triage, and decide where a deterministic workflow beats an agent.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Build and govern the tools agents use, including MCP servers, tool schemas, and reusable skills, so they\u2019re reliable across teams.",
+     "inputs/master_cv.md:26"
+    ],
+    [
+     "Build evaluation into the platform: task-based eval suites drawn from our own codebase, regression checks when prompts, models, or tools change, and production monitoring that catches quality drift.",
+     "inputs/master_cv.md:23"
+    ],
+    [
+     "Implement guardrails for agents with real permissions: least-privilege access, sandboxed execution, approval gates for destructive actions, prompt injection defenses, and audit trails.",
+     "inputs/master_cv.md:24"
+    ]
+   ],
+   "red_flags": [
+    "ATS is Paycor Recruiting (custom, not GH/Ashby/Lever): the page is server-rendered with the full JD, but the Apply control is a form-submit div (onclick submit of the static #gravityApplyJob form), not an anchor",
+    "Posted date taken from aggregator (freehire.me: Oct 16, 2026); Paycor page shows no date",
+    "Senior Engineer, AI Developer Platform sibling (id 8a7885a8a13c11b801a14239930d61f8) is closed (\"no longer active\")",
+    "Job Id 439; polyglot backend includes Java alongside Python/TypeScript",
+    "Application questions not read"
+   ],
+   "us_eligibility_basis": "Page header 'Remote (US) \u00b7 Full-time'; Location: Remote; target salary in USD Verifier: jd_text: page header \"Remote (US) \u00b7 Full-time\", \"Location: Remote\", salary in USD",
+   "lane": "ai-platform-llmops",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:23:48Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:23:48Z"
+   },
+   "level_inferred": false,
+   "level_quote": "Staff-level influence. You\u2019ve driven adoption across teams without formal authority and written technical strategy that others followed.",
+   "posted": "2026-10-16",
+   "siblings": []
+  },
+  {
+   "key": "amazon|amazon.jobs|10590794",
+   "company": "Amazon",
+   "title": "Senior Software Development Engineer, Developer Experience",
+   "location": "NY, New York, US",
+   "url": "https://www.amazon.jobs/en/jobs/10590794/senior-software-development-engineer-developer-experience",
+   "ats": "amazon",
+   "board": "amazon.jobs",
+   "job_id": "10590794",
+   "comp": "$184,900-$250,200 USD annually (base, New York)",
+   "fit": 8,
+   "why_fit": "Owns Ads MCP server and agentic reporting apps (NYC); matches Nick's agent-tooling work and team leadership; gap: ads domain, Amazon-scale services.",
+   "jd_evidence": [
+    [
+     "Own the architectural direction for the Amazon Ads MCP server and API gateway, making foundational technical decisions that optimize for simplicity, maintainability, and performance",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Establish engineering best practices and mentor engineers across the team, serving as a technical resource peers seek out for guidance",
+     "inputs/master_cv.md:64"
+    ]
+   ],
+   "red_flags": [
+    "In-office at the listed Amazon site; no remote option stated in the posting"
+   ],
+   "us_eligibility_basis": "structured: amazon.jobs search.json country=USA, location US, NY, New York Verifier: structured: amazon.jobs search.json country_code USA, locations New York, New York, USA",
+   "lane": "big-tech-agent-teams",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:23:48Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:23:48Z"
+   },
+   "level_inferred": false,
+   "level_quote": "5+ years of non-internship professional software development experience",
+   "posted": "October 28, 2026",
+   "siblings": [
+    "10413785 (NYC twin)"
+   ]
+  },
+  {
+   "key": "amazon|amazon.jobs|10632613",
+   "company": "Amazon",
+   "title": "Senior Software Development Engineer, AWS Quick",
+   "location": "CA, San Francisco, US",
+   "url": "https://www.amazon.jobs/en/jobs/10632613/senior-software-development-engineer-aws-quick",
+   "ats": "amazon",
+   "board": "amazon.jobs",
+   "job_id": "10632613",
+   "comp": "$193,300-$261,500 USD annually (base, San Francisco)",
+   "fit": 8,
+   "why_fit": "Leads unattended/scheduled agent runtime, permissions and evaluation for AWS Quick; direct match to harness/validation-gate work; gap: AWS distributed-services depth.",
+   "jd_evidence": [
+    [
+     "Build and ship LLM-powered capabilities, such as agent orchestration, tool use and integrations, context and memory, and human-in-the-loop approvals.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Use AI coding agents in your daily work, and improve the quality and reliability of Quick's agents through evaluations, guardrails, and telemetry.",
+     "inputs/master_cv.md:23"
+    ]
+   ],
+   "red_flags": [
+    "In-office at the listed Amazon site; no remote option stated in the posting"
+   ],
+   "us_eligibility_basis": "structured: amazon.jobs search.json country=USA, location US, CA, San Francisco Verifier: structured: amazon.jobs search.json country_code USA, locations San Francisco, California, USA",
+   "lane": "big-tech-agent-teams",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:23:48Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:23:48Z"
+   },
+   "level_inferred": false,
+   "level_quote": "5+ years of non-internship professional software development experience",
+   "posted": "December 17, 2026",
+   "siblings": []
+  },
+  {
+   "key": "amazon|amazon.jobs|10443815",
+   "company": "Amazon",
+   "title": "Sr Software Dev Engineer, AI Agent Identity & Governance, AWS Applied AI Solution \u2013 Core Services",
+   "location": "WA, Seattle, US",
+   "url": "https://www.amazon.jobs/en/jobs/10443815/sr-software-dev-engineer-ai-agent-identity-governance-aws-applied-ai-solution-core-services",
+   "ats": "amazon",
+   "board": "amazon.jobs",
+   "job_id": "10443815",
+   "comp": "$168,100-$227,400 USD annually (base, Seattle)",
+   "fit": 7,
+   "why_fit": "Tech-lead of reusable agent building blocks (identity and governance) in AWS Applied AI; fits agent platform and team-lead history; gap: identity/governance specialty.",
+   "jd_evidence": [
+    [
+     "Own the technical architecture and strategy for a critical AI agent capability area setting the foundation for enterprise-scale AI solutions across AWS",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Mentor and coach other engineers fostering technical growth while creating an environment where your team thrives independently",
+     "inputs/master_cv.md:64"
+    ]
+   ],
+   "red_flags": [
+    "In-office at the listed Amazon site; no remote option stated in the posting",
+    "Posted June  9, 2026, more than 60 days before this run"
+   ],
+   "us_eligibility_basis": "structured: amazon.jobs search.json country=USA, location US, WA, Seattle Verifier: structured: amazon.jobs search.json country_code USA, locations Seattle, Washington, USA",
+   "lane": "big-tech-agent-teams",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:23:48Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:23:48Z"
+   },
+   "level_inferred": false,
+   "level_quote": "5+ years of non-internship professional software development experience",
+   "posted": "June  9, 2026",
+   "siblings": [
+    "10517792 (same Agentic WorkSpaces team)",
+    "10529793 (same team, client front-end)"
+   ]
+  },
+  {
+   "key": "amazon|amazon.jobs|10567398",
+   "company": "Amazon",
+   "title": "Sr. Software Development Engineer, Amazon Seller Assistant",
+   "location": "WA, Seattle, US",
+   "url": "https://www.amazon.jobs/en/jobs/10567398/sr-software-development-engineer-amazon-seller-assistant",
+   "ats": "amazon",
+   "board": "amazon.jobs",
+   "job_id": "10567398",
+   "comp": "$168,100-$227,400 USD annually (base, Seattle)",
+   "fit": 7,
+   "why_fit": "Production multi-agent seller assistant; matches multi-agent orchestration experience; gap: commerce domain, Amazon-scale services.",
+   "jd_evidence": [
+    [
+     "Own your team's architectural direction for multi-agent services, influence technical decisions in dependent systems, and guide technology choices by evaluating tradeoffs in scalability, extensibility, performance, and security.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Evaluate when and how to integrate generative AI tooling into development workflows, refine model outputs using responsible practices",
+     "inputs/master_cv.md:27"
+    ]
+   ],
+   "red_flags": [
+    "In-office at the listed Amazon site; no remote option stated in the posting",
+    "Posted October  1, 2026, more than 60 days before this run"
+   ],
+   "us_eligibility_basis": "structured: amazon.jobs search.json country=USA, location US, WA, Seattle Verifier: structured: amazon.jobs search.json country_code USA, locations Seattle, Washington, USA",
+   "lane": "big-tech-agent-teams",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:23:48Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:23:48Z"
+   },
+   "level_inferred": false,
+   "level_quote": "5+ years of non-internship professional software development experience",
+   "posted": "October  1, 2026",
+   "siblings": []
+  },
+  {
+   "key": "amazon|amazon.jobs|10612220",
+   "company": "Amazon",
+   "title": "Senior Software Development Engineer, Ads Agent Identity and Authorization Infrastructure",
+   "location": "NY, New York, US",
+   "url": "https://www.amazon.jobs/en/jobs/10612220/senior-software-development-engineer-ads-agent-identity-and-authorization-infrastructure",
+   "ats": "amazon",
+   "board": "amazon.jobs",
+   "job_id": "10612220",
+   "comp": "$184,900-$250,200 USD annually (base, New York)",
+   "fit": 7,
+   "why_fit": "Agent identity/authorization infrastructure for Ads agents (NYC); agent-platform work Nick targets; gap: authz/identity protocols not in CV.",
+   "jd_evidence": [
+    [
+     "Build the agent registry system that issues unique identities to 1P and 3P agents, captures declared capabilities, and integrates with downstream enforcement.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Use AI-powered development tools daily to accelerate your own engineering work.",
+     "inputs/master_cv.md:27"
+    ]
+   ],
+   "red_flags": [
+    "In-office at the listed Amazon site; no remote option stated in the posting"
+   ],
+   "us_eligibility_basis": "structured: amazon.jobs search.json country=USA, location US, NY, New York Verifier: structured: amazon.jobs search.json country_code USA, locations New York, New York, USA",
+   "lane": "big-tech-agent-teams",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:23:48Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:23:48Z"
+   },
+   "level_inferred": false,
+   "level_quote": "6+ years of non-internship professional software development experience",
+   "posted": "December 10, 2026",
+   "siblings": []
+  },
+  {
+   "key": "amazon|amazon.jobs|10449376",
+   "company": "Amazon",
+   "title": "Sr. Software Development Engineer, AWS Forward Deployed Engineering",
+   "location": "NY, New York, US",
+   "url": "https://www.amazon.jobs/en/jobs/10449376/sr-software-development-engineer-aws-forward-deployed-engineering",
+   "ats": "amazon",
+   "board": "amazon.jobs",
+   "job_id": "10449376",
+   "comp": "$184,900-$250,200 USD annually (base, New York)",
+   "fit": 7,
+   "why_fit": "Multi-agent orchestration and evaluation platform on AWS (NYC), hands-on lead scope; fits agent orchestration and AWS; React/CDK full-stack ownership is a partial gap.",
+   "jd_evidence": [
+    [
+     "Our platform is a multi-agent system that orchestrates enterprise cloud migrations end-to-end.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "This is a hands-on builder role with leadership expectations.",
+     "inputs/master_cv.md:64"
+    ]
+   ],
+   "red_flags": [
+    "In-office at the listed Amazon site; no remote option stated in the posting",
+    "Posted June 15, 2026, more than 60 days before this run"
+   ],
+   "us_eligibility_basis": "structured: amazon.jobs search.json country=USA, location US, NY, New York Verifier: structured: amazon.jobs search.json country_code USA, locations New York, New York, USA",
+   "lane": "big-tech-agent-teams",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:23:48Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:23:48Z"
+   },
+   "level_inferred": false,
+   "level_quote": "5+ years of non-internship professional software development experience",
+   "posted": "June 15, 2026",
+   "siblings": []
+  },
+  {
+   "key": "amazon|amazon.jobs|10563982",
+   "company": "Amazon",
+   "title": "Sr Software Development Engineer, Amazon Q",
+   "location": "CA, East Palo Alto, US",
+   "url": "https://www.amazon.jobs/en/jobs/10563982/sr-software-development-engineer-amazon-q",
+   "ats": "amazon",
+   "board": "amazon.jobs",
+   "job_id": "10563982",
+   "comp": "$193,300-$261,500 USD annually (base, East Palo Alto)",
+   "fit": 7,
+   "why_fit": "Amazon Q agentic assistant with AI-quality evaluation mechanisms; matches agent orchestration and verification; gap: Amazon-scale distributed services.",
+   "jd_evidence": [
+    [
+     "Tackle ambiguous engineering problems unique to production generative AI, including contextual grounding, agent orchestration, tool execution, retrieval, security boundaries, latency, reliability, and mechanisms for evaluating AI quality and effectiveness.",
+     "inputs/master_cv.md:23"
+    ],
+    [
+     "As a Senior SDE, you will provide technical leadership for complex and ambiguous initiatives.",
+     "inputs/master_cv.md:64"
+    ]
+   ],
+   "red_flags": [
+    "In-office at the listed Amazon site; no remote option stated in the posting",
+    "Posted September 29, 2026, more than 60 days before this run"
+   ],
+   "us_eligibility_basis": "structured: amazon.jobs search.json country=USA, location US, CA, East Palo Alto Verifier: structured: amazon.jobs search.json country_code USA, locations East Palo Alto, California, USA",
+   "lane": "big-tech-agent-teams",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:23:48Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:23:48Z"
+   },
+   "level_inferred": false,
+   "level_quote": "5+ years of non-internship professional software development experience",
+   "posted": "September 29, 2026",
+   "siblings": [
+    "10562342 (Arlington twin)"
+   ]
+  },
+  {
+   "key": "amazon|amazon.jobs|10631455",
+   "company": "Amazon",
+   "title": "Senior Software Development Engineer, Alexa Personal Agents",
+   "location": "WA, Seattle, US",
+   "url": "https://www.amazon.jobs/en/jobs/10631455/senior-software-development-engineer-alexa-personal-agents",
+   "ats": "amazon",
+   "board": "amazon.jobs",
+   "job_id": "10631455",
+   "comp": "$168,100-$227,400 USD annually (base, Seattle)",
+   "fit": 7,
+   "why_fit": "Alexa Personal Agents: agent runtime with resumable execution state and AI-native dev using coding agents; close to Nick's harness work; gap: device/Alexa context.",
+   "jd_evidence": [
+    [
+     "Build and evolve agent execution capabilities, model and tool integrations, and supporting services. Design interfaces that applications can depend on, with explicit execution state, bounded retries, cancellation, recovery, and useful diagnostics.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Break work into verifiable tasks, review generated changes critically, and improve team practices based on delivery outcomes, software quality, and engineering effort.",
+     "inputs/master_cv.md:23"
+    ]
+   ],
+   "red_flags": [
+    "In-office at the listed Amazon site; no remote option stated in the posting"
+   ],
+   "us_eligibility_basis": "structured: amazon.jobs search.json country=USA, location US, WA, Seattle Verifier: structured: amazon.jobs search.json country_code USA, locations Seattle, Washington, USA",
+   "lane": "big-tech-agent-teams",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:23:48Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:23:48Z"
+   },
+   "level_inferred": false,
+   "level_quote": "5+ years of non-internship professional software development experience",
+   "posted": "December 17, 2026",
+   "siblings": [
+    "10631454 (Irvine twin)"
+   ]
+  },
+  {
+   "key": "amazon|amazon.jobs|10467664",
+   "company": "Amazon",
+   "title": "Senior Software Engineer, AWS Agentic AI",
+   "location": "WA, Bellevue, US",
+   "url": "https://www.amazon.jobs/en/jobs/10467664/senior-software-engineer-aws-agentic-ai",
+   "ats": "amazon",
+   "board": "amazon.jobs",
+   "job_id": "10467664",
+   "comp": "$168,100-$227,400 USD annually (base, Bellevue)",
+   "fit": 7,
+   "why_fit": "Bedrock AgentCore runtime infra; agent platform plus pipeline reliability background; gap: control-plane/serverless internals and unstated language stack.",
+   "jd_evidence": [
+    [
+     "Collaborate with AWS Lambda, Bedrock, and open-source framework teams (LangChain, LangGraph, Strands) to integrate and optimize agent runtime capabilities",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Develop monitoring, observability, and operational tooling to ensure production reliability and enable rapid incident response",
+     "inputs/master_cv.md:59"
+    ]
+   ],
+   "red_flags": [
+    "In-office at the listed Amazon site; no remote option stated in the posting",
+    "Posted July  7, 2026, more than 60 days before this run"
+   ],
+   "us_eligibility_basis": "structured: amazon.jobs search.json country=USA, location US, WA, Bellevue Verifier: structured: amazon.jobs search.json country_code USA, locations Bellevue, Washington, USA",
+   "lane": "big-tech-agent-teams",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:23:48Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:23:48Z"
+   },
+   "level_inferred": false,
+   "level_quote": "5+ years of non-internship professional software development experience",
+   "posted": "July  7, 2026",
+   "siblings": []
+  },
+  {
+   "key": "amazon|amazon.jobs|10561448",
+   "company": "Amazon",
+   "title": "Sr. Software Development Engineer, AWS Transform",
+   "location": "MA, Boston, US",
+   "url": "https://www.amazon.jobs/en/jobs/10561448/sr-software-development-engineer-aws-transform",
+   "ats": "amazon",
+   "board": "amazon.jobs",
+   "job_id": "10561448",
+   "comp": "$168,100-$227,400 USD annually (base, Boston)",
+   "fit": 7,
+   "why_fit": "AWS Transform multi-agent migration platform; matches multi-agent orchestration and measured validation; gap: networking/migration domain.",
+   "jd_evidence": [
+    [
+     "Design, build, and own major components of our Agentic AI migration platform, where autonomous agents discover, plan, and execute data center migrations.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Improve the autonomy and accuracy of agentic orchestration for migration of servers, storage, networks, and applications through iterative development, testing, and measurement.",
+     "inputs/master_cv.md:23"
+    ]
+   ],
+   "red_flags": [
+    "In-office at the listed Amazon site; no remote option stated in the posting",
+    "Posted September 28, 2026, more than 60 days before this run"
+   ],
+   "us_eligibility_basis": "structured: amazon.jobs search.json country=USA, location US, MA, Boston Verifier: structured: amazon.jobs search.json country_code USA, locations Boston, Massachusetts, USA",
+   "lane": "big-tech-agent-teams",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:23:48Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:23:48Z"
+   },
+   "level_inferred": false,
+   "level_quote": "5+ years of non-internship professional software development experience",
+   "posted": "September 28, 2026",
+   "siblings": [
+    "10580484 (Dallas twin)",
+    "10581457 (Seattle twin)",
+    "10594922 (Seattle twin)"
+   ]
+  },
+  {
+   "key": "amazon|amazon.jobs|10421270",
+   "company": "Amazon",
+   "title": "Sr. Software Development Engineer, Amazon Shopping (Rufus)",
+   "location": "WA, Seattle, US",
+   "url": "https://www.amazon.jobs/en/jobs/10421270/sr-software-development-engineer-amazon-shopping-rufus",
+   "ats": "amazon",
+   "board": "amazon.jobs",
+   "job_id": "10421270",
+   "comp": "$168,100-$227,400 USD annually (base, Seattle)",
+   "fit": 7,
+   "why_fit": "Backend agentic services for Rufus with agent-evaluation preferred; matches agent services and evals; gap: shopping domain, LLM-fundamentals knowledge requirement.",
+   "jd_evidence": [
+    [
+     "architect, design, and develop agentic services and applications powered by large language model",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Experience with agent evaluation frameworks \u2013 offline evaluation, LLM-as-Judge, composite scoring, or quality measurement at scale.",
+     "inputs/master_cv.md:23"
+    ]
+   ],
+   "red_flags": [
+    "In-office at the listed Amazon site; no remote option stated in the posting",
+    "Posted May 15, 2026, more than 60 days before this run"
+   ],
+   "us_eligibility_basis": "structured: amazon.jobs search.json country=USA, location US, WA, Seattle Verifier: structured: amazon.jobs search.json country_code USA, locations Seattle, Washington, USA; Palo Alto, California, USA",
+   "lane": "big-tech-agent-teams",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:23:48Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:23:48Z"
+   },
+   "level_inferred": false,
+   "level_quote": "5+ years of non-internship professional software development experience",
+   "posted": "May 15, 2026",
+   "siblings": [
+    "10404387 (same-team twin)"
+   ]
   }
  ]
 }
