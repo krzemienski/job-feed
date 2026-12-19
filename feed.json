@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T09:25:51-05:00",
+ "generated_at": "2026-12-19T10:03:25-05:00",
  "run_id": "2026-12-19",
  "rows": [
   {
@@ -127,12 +127,12 @@
    "lane": "agent-tooling-evals",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-19T11:55:22Z",
+   "last_verified": "2026-12-19T14:39:26Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:22Z"
+    "checked_at": "2026-12-19T14:39:26Z"
    }
   },
   {
@@ -298,12 +298,12 @@
    "lane": "agent-tooling-evals",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-19T11:55:13Z",
+   "last_verified": "2026-12-19T14:39:10Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:13Z"
+    "checked_at": "2026-12-19T14:39:10Z"
    },
    "level_inferred": true
   },
@@ -2216,12 +2216,12 @@
    "lane": "funding-90d",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-19T11:55:07Z",
+   "last_verified": "2026-12-19T14:39:03Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:07Z"
+    "checked_at": "2026-12-19T14:39:03Z"
    }
   },
   {
@@ -2882,12 +2882,12 @@
    "lane": "vc-yc-boards",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-19T11:55:16Z",
+   "last_verified": "2026-12-19T14:39:16Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:16Z"
+    "checked_at": "2026-12-19T14:39:16Z"
    },
    "level_inferred": true
   },
@@ -3224,12 +3224,12 @@
    "lane": "applied-ai-fde",
    "status": "open",
    "first_seen": "2026-12-02",
-   "last_verified": "2026-12-19T11:55:09Z",
+   "last_verified": "2026-12-19T14:39:05Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:09Z"
+    "checked_at": "2026-12-19T14:39:05Z"
    },
    "level_inferred": true,
    "level_quote": "You have 5+ years as a Full-Stack Engineer, with a track record of shipping production code in complex environments"
@@ -4287,12 +4287,12 @@
    "lane": "agent-tooling-evals",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_verified": "2026-12-19T11:55:23Z",
+   "last_verified": "2026-12-19T14:39:28Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:23Z"
+    "checked_at": "2026-12-19T14:39:28Z"
    }
   },
   {
@@ -5017,12 +5017,12 @@
    "lane": "funding-90d",
    "status": "open",
    "first_seen": "2026-12-05",
-   "last_verified": "2026-12-19T11:55:20Z",
+   "last_verified": "2026-12-19T14:39:24Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:20Z"
+    "checked_at": "2026-12-19T14:39:24Z"
    }
   },
   {
@@ -5061,12 +5061,12 @@
    "lane": "tracked-boards-delta",
    "status": "open",
    "first_seen": "2026-12-05",
-   "last_verified": "2026-12-19T11:55:15Z",
+   "last_verified": "2026-12-19T14:39:13Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:15Z"
+    "checked_at": "2026-12-19T14:39:13Z"
    }
   },
   {
@@ -7645,12 +7645,12 @@
    "level_quote": "6+ years of backend engineering experience, with strong TypeScript/Node.js fundamentals",
    "status": "open",
    "first_seen": "2026-12-08",
-   "last_verified": "2026-12-19T11:55:12Z",
+   "last_verified": "2026-12-19T14:40:05Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:12Z"
+    "checked_at": "2026-12-19T14:40:05Z"
    }
   },
   {
@@ -7844,12 +7844,12 @@
    "level_quote": "you will own the shared infrastructure that product, data, research, and operations teams use to process and deliver data. You will set technical direction with those teams",
    "status": "open",
    "first_seen": "2026-12-08",
-   "last_verified": "2026-12-19T11:55:24Z",
+   "last_verified": "2026-12-19T14:39:30Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:24Z"
+    "checked_at": "2026-12-19T14:39:30Z"
    }
   },
   {
@@ -8006,12 +8006,12 @@
    "level_quote": "5+ years of software engineering experience building and operating backend systems in production.",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_verified": "2026-12-19T11:55:07Z",
+   "last_verified": "2026-12-19T14:39:03Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:07Z"
+    "checked_at": "2026-12-19T14:39:03Z"
    }
   },
   {
@@ -8792,12 +8792,12 @@
    "level_quote": "6+ years of professional, hands-on builder/software engineering experience.",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_verified": "2026-12-19T11:55:06Z",
+   "last_verified": "2026-12-19T14:39:02Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:06Z"
+    "checked_at": "2026-12-19T14:39:02Z"
    }
   },
   {
@@ -8922,12 +8922,12 @@
    "level_quote": "8+ years of professional software engineering experience.",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_verified": "2026-12-19T11:55:12Z",
+   "last_verified": "2026-12-19T14:39:08Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:12Z"
+    "checked_at": "2026-12-19T14:39:08Z"
    }
   },
   {
@@ -9247,12 +9247,12 @@
    "level_quote": "Minimum of 10+ years of professional software development experience",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_verified": "2026-12-19T11:55:14Z",
+   "last_verified": "2026-12-19T14:41:31Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:14Z"
+    "checked_at": "2026-12-19T14:41:31Z"
    }
   },
   {
@@ -9468,12 +9468,12 @@
    "level_quote": "7\u201310 years of software engineering experience",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_verified": "2026-12-19T11:55:12Z",
+   "last_verified": "2026-12-19T14:40:16Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:12Z"
+    "checked_at": "2026-12-19T14:40:16Z"
    }
   },
   {
@@ -9513,12 +9513,12 @@
    "level_quote": "10\u201315+ years of software engineering experience",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_verified": "2026-12-19T11:55:12Z",
+   "last_verified": "2026-12-19T14:40:27Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:12Z"
+    "checked_at": "2026-12-19T14:40:27Z"
    }
   },
   {
@@ -9554,12 +9554,12 @@
    "level_quote": "7+ years professional experience as an Engineer with at least 1+ years of hands-on experience building agentic systems",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_verified": "2026-12-19T11:55:19Z",
+   "last_verified": "2026-12-19T14:39:21Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:19Z"
+    "checked_at": "2026-12-19T14:39:21Z"
    }
   },
   {
@@ -9717,12 +9717,12 @@
    "level_quote": "We are seeking an Agentic Engineer with over 6 years of experience and a deep expertise in AI agents, LLMs, and autonomous system architectures",
    "status": "open",
    "first_seen": "2026-12-09",
-   "last_verified": "2026-12-19T11:55:26Z",
+   "last_verified": "2026-12-19T14:39:33Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:26Z"
+    "checked_at": "2026-12-19T14:39:33Z"
    }
   },
   {
@@ -10014,12 +10014,12 @@
    "lane": "enterprise-ai-workday",
    "status": "open",
    "first_seen": "2026-12-10",
-   "last_verified": "2026-12-19T11:55:12Z",
+   "last_verified": "2026-12-19T14:40:38Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:12Z"
+    "checked_at": "2026-12-19T14:40:38Z"
    },
    "level_inferred": false,
    "level_quote": "12+ years, hands-on"
@@ -10476,12 +10476,12 @@
    "lane": "vertical-ai-agents",
    "status": "open",
    "first_seen": "2026-12-10",
-   "last_verified": "2026-12-19T11:55:06Z",
+   "last_verified": "2026-12-19T14:39:03Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:06Z"
+    "checked_at": "2026-12-19T14:39:03Z"
    },
    "level_inferred": false,
    "level_quote": "5+ years of experience in software engineering, automation, systems engineering, or a related technical field."
@@ -11258,12 +11258,12 @@
    "lane": "agent-tooling-evals",
    "status": "open",
    "first_seen": "2026-12-11",
-   "last_verified": "2026-12-19T11:55:18Z",
+   "last_verified": "2026-12-19T14:39:18Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:18Z"
+    "checked_at": "2026-12-19T14:39:18Z"
    },
    "level_inferred": false,
    "level_quote": "5+ years of professional software engineering experience, including at least 2 years building and shipping production LLM or ML systems",
@@ -11863,12 +11863,12 @@
    "lane": "enterprise-ai-workday",
    "status": "open",
    "first_seen": "2026-12-11",
-   "last_verified": "2026-12-19T11:55:13Z",
+   "last_verified": "2026-12-19T14:41:09Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:13Z"
+    "checked_at": "2026-12-19T14:41:09Z"
    },
    "level_inferred": false,
    "level_quote": "10+ years of progressive software engineering experience, including delivery of production software used by real customers or employees",
@@ -11911,12 +11911,12 @@
    "lane": "enterprise-ai-workday",
    "status": "open",
    "first_seen": "2026-12-11",
-   "last_verified": "2026-12-19T11:55:13Z",
+   "last_verified": "2026-12-19T14:41:20Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:13Z"
+    "checked_at": "2026-12-19T14:41:20Z"
    },
    "level_inferred": false,
    "level_quote": "5 + years of experience designing, building and operating production systems at scale in the cloud",
@@ -11958,12 +11958,12 @@
    "lane": "enterprise-ai-workday",
    "status": "open",
    "first_seen": "2026-12-11",
-   "last_verified": "2026-12-19T11:55:12Z",
+   "last_verified": "2026-12-19T14:40:48Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:12Z"
+    "checked_at": "2026-12-19T14:40:48Z"
    },
    "level_inferred": false,
    "level_quote": "Typically 5-7 years of software, data, or machine learning engineering experience",
@@ -12055,12 +12055,12 @@
    "lane": "enterprise-ai-workday",
    "status": "open",
    "first_seen": "2026-12-11",
-   "last_verified": "2026-12-19T11:55:12Z",
+   "last_verified": "2026-12-19T14:40:58Z",
    "verify": {
     "ats_http": 200,
     "id_present": true,
     "apply_control": true,
-    "checked_at": "2026-12-19T11:55:12Z"
+    "checked_at": "2026-12-19T14:40:58Z"
    },
    "level_inferred": false,
    "level_quote": "7 + years of experience building enterprise-scale software platforms and applications",
@@ -14863,6 +14863,544 @@
    "siblings": [
     "10404387 (same-team twin)"
    ]
+  },
+  {
+   "key": "talentbrew|jobs.intuit.com|104363050432",
+   "company": "Intuit",
+   "title": "Senior Staff Agentic AI Engineer",
+   "location": "Mountain View, CA; San Diego, CA",
+   "url": "https://jobs.intuit.com/job/mountain-view/senior-staff-agentic-ai-engineer/27595/104363050432",
+   "ats": "talentbrew",
+   "board": "jobs.intuit.com",
+   "job_id": "104363050432",
+   "comp": "Mountain View $220,500 - $298,500 base",
+   "fit": 8,
+   "why_fit": "Senior Staff engineer owning Intuit's agents/copilots plus the evaluations and LLM judges that gate prompt, model and pipeline changes; direct match to Nick's agent harness and validation-gate work; gap: onsite hub, RAG/entity-resolution emphasis.",
+   "jd_evidence": [
+    [
+     "Design and Build AI Agents: Architect, develop, and deploy AI agents and copilots that augment Intuit employees\u2019 workflows, integrating with internal systems and tools.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Build gold datasets, extraction and retrieval evaluations, and LLM judges. Validate them against human labels, and use them to gate changes to prompts, models and pipelines.",
+     "inputs/master_cv.md:23"
+    ]
+   ],
+   "red_flags": [
+    "Static jobs.intuit.com page (200, JobPosting JSON-LD) has an 'Apply Now' anchor to intuit.avature.net/externalCareers/JobApplication; JSON-LD says directApply false",
+    "Mountain View / San Diego hub locations; no remote stated",
+    "Posted 2026-12-08"
+   ],
+   "us_eligibility_basis": "jd_text: JobPosting JSON-LD jobLocation addressCountry United States; Mountain View, CA; San Diego, CA Verifier: structured: JobPosting JSON-LD jobLocation Mountain View CA and San Diego CA, addressCountry United States (hub locations, no remote stated)",
+   "lane": "big-tech-agent-teams",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:58:14Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:58:14Z"
+   },
+   "level_inferred": false,
+   "level_quote": "8+ years of experience in software engineering, machine learning engineering, or related roles building large-scale, production systems.",
+   "posted": "2026-12-08"
+  },
+  {
+   "key": "talentbrew|jobs.intuit.com|102340338848",
+   "company": "Intuit",
+   "title": "Staff Forward Deployed Engineer, AI-Powered Work",
+   "location": "Mountain View, CA; San Diego, CA",
+   "url": "https://jobs.intuit.com/job/mountain-view/staff-forward-deployed-engineer-ai-powered-work/27595/102340338848",
+   "ats": "talentbrew",
+   "board": "jobs.intuit.com",
+   "job_id": "102340338848",
+   "comp": "Mountain View $202,500 - $274,000 base",
+   "fit": 7,
+   "why_fit": "Staff FDE building production agents and MCP integrations with task-level evaluations, regression tests and release criteria for Intuit's internal workflows; matches Nick's agent and eval work; gap: embedded business-partner delivery and onsite hub.",
+   "jd_evidence": [
+    [
+     "Create task-level evaluations with domain experts, including ambiguous inputs and failure cases. Establish regression tests and release criteria; add monitoring, recovery paths, and deployment controls.",
+     "inputs/master_cv.md:23"
+    ],
+    [
+     "Write production software across the needed layers: user experiences, services, agents, data access, and integrations.",
+     "inputs/master_cv.md:22"
+    ]
+   ],
+   "red_flags": [
+    "Static jobs.intuit.com page (200, JobPosting JSON-LD) has an 'Apply Now' anchor to intuit.avature.net/externalCareers/JobApplication; JSON-LD says directApply false",
+    "Mountain View / San Diego hub locations; no remote stated",
+    "Posted 2026-10-23 (57 days before this run)"
+   ],
+   "us_eligibility_basis": "jd_text: JobPosting JSON-LD jobLocation addressCountry United States; Mountain View, CA; San Diego, CA Verifier: structured: JobPosting JSON-LD jobLocation Mountain View CA and San Diego CA, addressCountry United States (hub locations, no remote stated)",
+   "lane": "big-tech-agent-teams",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:58:17Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:58:17Z"
+   },
+   "level_inferred": false,
+   "level_quote": "A record of independently delivering complex production software from an unclear problem through launch and iteration with 7+ years of experience, with strong technical ownership and measurable outcomes.",
+   "posted": "2026-10-23"
+  },
+  {
+   "key": "workday|datasite/datasite|R36297",
+   "company": "Datasite",
+   "title": "Staff Software Engineer, AI Agent Platform & Runtime",
+   "location": "New York, NY (hybrid, Mon/Tue/Thu in office); also Minneapolis, MN",
+   "url": "https://datasite.wd1.myworkdayjobs.com/datasite/job/USA---NY---New-York-City---BlueFlame-AI--Grata/Staff-Software-Engineer--AI-Agent-Platform---Runtime_R36297-1",
+   "ats": "workday",
+   "board": "datasite/datasite",
+   "job_id": "R36297",
+   "comp": "$170,000-$297,200 base",
+   "fit": 9,
+   "why_fit": "Owns the custom agent harness, subagent orchestration with resumability, MCP tool integrations and agent evals/tracing, which is Nick's WithAgents core; gap is that Nick's agent work is coding-agent tooling rather than a multi-tenant SaaS runtime.",
+   "jd_evidence": [
+    [
+     "Build resilient agent orchestration: asynchronous tasks, specialized subagents, delegation, checkpoints, resumability, retries, failure recovery, and human approvals.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Establish agent evaluation, tracing, observability, and regression testing to measure task quality, correctness, reliability, latency, and cost",
+     "inputs/master_cv.md:23"
+    ]
+   ],
+   "red_flags": [
+    "hybrid: in-office Mon, Tue, Thu at NYC/Minneapolis",
+    "no years-of-experience line (Staff level and 'leading complex technical initiatives' only)"
+   ],
+   "us_eligibility_basis": "structured: Workday location 'USA - NY - New York City', country United States of America; JD: 'We are hiring in New York City and Minneapolis.' Verifier: structured: cxs location 'USA - NY - New York City - BlueFlame AI / Grata' + additionalLocations 'USA - MN - Minneapolis', country United States of America; hybrid Mon/Tue/Thu in office",
+   "lane": "enterprise-ai-workday",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:56:41Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:56:41Z"
+   },
+   "level_inferred": false,
+   "level_quote": "hands-on Staff Software Engineer",
+   "posted": "2026-12-08"
+  },
+  {
+   "key": "workday|datasite/datasite|R36487",
+   "company": "Datasite",
+   "title": "Senior AI Engineer, Production & Integrations (NY Hybrid)",
+   "location": "New York, NY (hybrid, 3 days/week in office)",
+   "url": "https://datasite.wd1.myworkdayjobs.com/datasite/job/USA---NY---New-York-City/Senior-AI-Engineer--Production---Integrations--NY-Hybrid-_R36487",
+   "ats": "workday",
+   "board": "datasite/datasite",
+   "job_id": "R36487",
+   "comp": "$118,800-$207,200 base",
+   "fit": 8,
+   "why_fit": "Builds and ships production agents with LLM evals, tracing, MCP servers and reusable evaluation harnesses inside an AI Transformation team, matching Nick's agent-harness and validation tooling; it is an internal-automation role (Salesforce/Workday integrations) rather than a product platform.",
+   "jd_evidence": [
+    [
+     "Build in quality from the start: automated tests, LLM evaluations, tracing and observability, error handling, fallbacks and human-in-the-loop controls.",
+     "inputs/master_cv.md:23"
+    ],
+    [
+     "Leverage, extend and build reusable components such as approved connectors, agent tooling, MCP servers and evaluation harnesses",
+     "inputs/master_cv.md:22"
+    ]
+   ],
+   "red_flags": [
+    "hybrid: on-site minimum 3 days/week in NYC",
+    "some travel required",
+    "no visa sponsorship"
+   ],
+   "us_eligibility_basis": "structured: Workday location 'USA - NY - New York City', country United States of America; JD: 'Applicants must be authorized to work in the U.S.' Verifier: structured: cxs location 'USA - NY - New York City', country United States of America; hybrid 3 days/week",
+   "lane": "enterprise-ai-workday",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:56:52Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:56:52Z"
+   },
+   "level_inferred": false,
+   "level_quote": "6+ years of hands-on software engineering",
+   "posted": "2026-12-08"
+  },
+  {
+   "key": "workday|kcura/External_Career_Site|26-0436",
+   "company": "Relativity",
+   "title": "Staff AI Engineer",
+   "location": "Illinois (Chicago); posting type Hybrid/Remote",
+   "url": "https://kcura.wd1.myworkdayjobs.com/External_Career_Site/job/Illinois/Staff-Engineer_26-0436",
+   "ats": "workday",
+   "board": "kcura/External_Career_Site",
+   "job_id": "26-0436",
+   "comp": "$174,000-$262,000 base",
+   "fit": 8,
+   "why_fit": "Owns agent orchestration, MCP-skill interfaces and the eval bar (golden sets, CI regression gates) for legal-AI products, matching Nick's eval-harness and orchestration work; gap is the heavy RAG/retrieval and Azure multi-tenant SaaS emphasis and 7+ yrs distributed-systems ask.",
+   "jd_evidence": [
+    [
+     "Own the inference path end to end. Retrieval, context construction, model selection and routing, agent orchestration, tool interfaces, structured output, graceful degradation, and observability that makes non-deterministic failure debuggable at 2am.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Set the evaluation bar. Golden sets, offline suites, regression gates in CI, online quality telemetry.",
+     "inputs/master_cv.md:23"
+    ]
+   ],
+   "red_flags": [
+    "location shows Illinois; JD says 'Hybrid/Remote' without stating whether this req can be fully remote"
+   ],
+   "us_eligibility_basis": "structured: Workday location 'Illinois', US posting Verifier: structured: cxs location 'Illinois', country United States of America; posting type Hybrid/Remote (onsite/hybrid US is eligible)",
+   "lane": "enterprise-ai-workday",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:57:02Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:57:02Z"
+   },
+   "level_inferred": false,
+   "level_quote": "7+ years building and operating large-scale distributed cloud systems",
+   "posted": "2026-10-20"
+  },
+  {
+   "key": "workday|kcura/External_Career_Site|26-0441",
+   "company": "Relativity",
+   "title": "Senior Software Engineer - AI Surfaces",
+   "location": "Remote within the United States, Seattle, or Chicago",
+   "url": "https://kcura.wd1.myworkdayjobs.com/External_Career_Site/job/Illinois/Senior-Software-Engineer---AI-Surfaces_26-0441",
+   "ats": "workday",
+   "board": "kcura/External_Career_Site",
+   "job_id": "26-0441",
+   "comp": "$126,000-$190,000 base",
+   "fit": 8,
+   "why_fit": "Builds and owns production agents end to end (tools, context, structured outputs, guardrails) with evals, on Gavel's agentic Word surface; Nick's agent harness/eval work maps directly, gap is the React/Word full-stack frontend share.",
+   "jd_evidence": [
+    [
+     "Design, build, and ship agents and agent capabilities end to end, including tools, prompts, context assembly, structured outputs, guardrails, services, and the frontend experience in Word or on the web.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Build and maintain evaluations for the capabilities you own.",
+     "inputs/master_cv.md:23"
+    ]
+   ],
+   "red_flags": [
+    "full-stack: React frontend and Word add-in work part of the role"
+   ],
+   "us_eligibility_basis": "jd_text: 'Location: Remote within the United States, Seattle, or Chicago' Verifier: jd_text: 'Location: Remote within the United States, Seattle, or Chicago'; cxs location Illinois, country United States of America",
+   "lane": "enterprise-ai-workday",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:57:12Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:57:12Z"
+   },
+   "level_inferred": false,
+   "level_quote": "5+ years of experience building production software in service-oriented, continuously deployed teams",
+   "posted": "2026-09-30"
+  },
+  {
+   "key": "workday|iherb/Careers|R106998",
+   "company": "iHerb",
+   "title": "Principal Engineer - AI Platform",
+   "location": "Remote (Home Office, CA)",
+   "url": "https://iherb.wd5.myworkdayjobs.com/Careers/job/Home-Office-CA/Principal-Engineer---AI-Platform_R106998-1",
+   "ats": "workday",
+   "board": "iherb/Careers",
+   "job_id": "R106998",
+   "comp": "$204,000-$260,000 base",
+   "fit": 8,
+   "why_fit": "Principal owning the AI platform (evals framework, guardrails, RAG, agents) and the Claude Code skills-based AI-driven SDLC golden path, close to Nick's skill-system and validation-gate work; gap is the retrieval/MLOps emphasis and 10+ yr ask.",
+   "jd_evidence": [
+    [
+     "Establish and evolve iHerb's AI-driven SDLC golden path: shared standards, Claude Code skills, guardrails, and automation patterns.",
+     "inputs/master_cv.md:26"
+    ],
+    [
+     "Hands-on experience with LLM evaluation: building eval frameworks, defining quality metrics, and iterating on model and prompt quality using data.",
+     "inputs/master_cv.md:23"
+    ]
+   ],
+   "red_flags": [
+    "JD does not say remote is US-wide; location 'Home Office, CA'; mentions distributed teams across the US, China and Latin America",
+    "posted 2026-07-10, still open"
+   ],
+   "us_eligibility_basis": "structured: Workday remoteType Remote, location 'Home Office, CA', country United States of America Verifier: structured: cxs remoteType Remote, location 'Home Office, CA', country United States of America (JD does not state remote is US-wide; the Home Office is in California so US-eligible either way)",
+   "lane": "enterprise-ai-workday",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:57:23Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:57:23Z"
+   },
+   "level_inferred": false,
+   "level_quote": "Generally requires a minimum of 10+ years of software engineering experience, with a significant portion at senior, staff, or principal IC level.",
+   "posted": "2026-07-10"
+  },
+  {
+   "key": "workday|chathamfinancial/ChathamFinancial|R-100377",
+   "company": "Chatham Financial",
+   "title": "Engineering Manager, AI Platform and Evaluations",
+   "location": "Kennett Square, PA",
+   "url": "https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Kennett-Square/Engineering-Manager--AI-Platform-and-Evaluations_R-100377",
+   "ats": "workday",
+   "board": "chathamfinancial/ChathamFinancial",
+   "job_id": "R-100377",
+   "comp": "",
+   "fit": 9,
+   "why_fit": "Player-coach leading a new AI Agent Platform and Evaluations team (MCP tool gateways, eval harness, CI release gates) which is Nick's agent verification tooling plus hands-on team leadership; gap is Azure/C# lean and Kennett Square location.",
+   "jd_evidence": [
+    [
+     "Build the evaluation system: the eval harness, tooling for golden data sets, and LLM judges calibrated against them.",
+     "inputs/master_cv.md:23"
+    ],
+    [
+     "Own and evolve the AI Agent Platform: the runtime and the shared building blocks agents are built from, the registry and tool gateways, and the standard for connecting tools through MCP.",
+     "inputs/master_cv.md:22"
+    ]
+   ],
+   "red_flags": [
+    "JD states no remote or hybrid policy; office is Kennett Square, PA (relocation or commute from NYC likely)",
+    "no salary shown in JD"
+   ],
+   "us_eligibility_basis": "structured: Workday location 'Kennett Square', country United States of America Verifier: structured: cxs location 'Kennett Square' (PA), country United States of America; onsite US office, no remote policy stated (US-eligible)",
+   "lane": "enterprise-ai-workday",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:57:33Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:57:33Z"
+   },
+   "level_inferred": false,
+   "level_quote": "Lead as a player-coach: set priorities, review work, and stay hands-on in evaluation design and platform engineering.",
+   "posted": "2026-12-08"
+  },
+  {
+   "key": "workday|datainnovations/DIcareers|JR100013",
+   "company": "Data Innovations",
+   "title": "Lead AI Software Engineer",
+   "location": "Remote - USA",
+   "url": "https://datainnovations.wd504.myworkdayjobs.com/DIcareers/job/Remote---USA/Senior-AI-Engineer-IV_JR100013-1",
+   "ats": "workday",
+   "board": "datainnovations/DIcareers",
+   "job_id": "JR100013",
+   "comp": "$158,600-$200,400 base",
+   "fit": 8,
+   "why_fit": "Lead who sets AI-first engineering practice across teams: agentic coding pipelines with Claude Code, and release gating on evaluation of AI-generated code, which is Nick's agentic-engineering operating model; gap is a medical-lab middleware domain and an advisory rather than platform-building scope.",
+   "jd_evidence": [
+    [
+     "Proven ability to design and operate with an AI-first mindset including prompt engineering, context management and agentic coding pipelines",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Evaluate and test AI-enabled features and AI-generated code for accuracy, reliability, and quality before release, and use the results to inform release decisions.",
+     "inputs/master_cv.md:23"
+    ]
+   ],
+   "red_flags": [
+    "initial and recurring background check and drug screening required",
+    "after-hours on-call rotation for customer escalations",
+    "requisition ID shows as 'Senior-AI-Engineer-IV' in URL slug, title on posting is Lead AI Software Engineer"
+   ],
+   "us_eligibility_basis": "structured: Workday location 'Remote - USA', country United States of America; JD: 'Must have unrestricted work authorization in the United States' Verifier: structured: cxs location 'Remote - USA', country United States of America; JD 'Must have unrestricted work authorization in the United States'",
+   "lane": "enterprise-ai-workday",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:57:43Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:57:43Z"
+   },
+   "level_inferred": false,
+   "level_quote": "7+ years of proven hands-on software engineering experience",
+   "posted": "2026-12-04"
+  },
+  {
+   "key": "greenhouse|blinkhealth|8976743002",
+   "company": "Blink Health (BlinkRx)",
+   "title": "Senior Software Engineer, IT (AI Automation)",
+   "location": "New York, NY; Pittsburgh, PA; San Francisco, CA; Seattle, WA",
+   "url": "https://job-boards.greenhouse.io/blinkhealth/jobs/8976743002",
+   "ats": "greenhouse",
+   "board": "blinkhealth",
+   "job_id": "8976743002",
+   "comp": "not stated",
+   "fit": 8,
+   "why_fit": "Internal AI-automation engineer: embeds with business teams to build LLM agents, MCP/tool integrations, evals and guardrails for the company's own teams, matching the agent-harness and validation-gate work; gap: business-embedded consulting style and no healthcare background.",
+   "jd_evidence": [
+    [
+     "Design, build, and ship LLM-powered applications, agents, and automations, and integrate them with the systems teams already use.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Experience evaluating and monitoring LLM-based systems: defining what \"good\" looks like, testing for regressions, and catching failures before users do.",
+     "inputs/master_cv.md:23"
+    ]
+   ],
+   "red_flags": [
+    "Same team as feed row greenhouse|blinkhealth|8980946002 (Staff-level Senior SWE II AI Automation, Seattle); this NYC-eligible Senior posting has a different JD (embedded in business teams vs CEO-partner), 11 of 40 post-About sentences shared",
+    "No comp in JD"
+   ],
+   "us_eligibility_basis": "structured: Greenhouse offices list New York City, NY and other US cities; application asks US work authorization",
+   "lane": "ai-platform-llmops",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:56:46Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:56:46Z"
+   },
+   "level_inferred": false,
+   "level_quote": "5+ years of professional software engineering or applied ML experience, with a track record of shipping production systems and recent hands-on experience building with LLMs",
+   "posted": "2026-12-08"
+  },
+  {
+   "key": "ashby|Kingdom|dd7599cb-4e64-4bdf-97da-f7e9cb1f875e",
+   "company": "Kingdom",
+   "title": "Founding Engineer, AI",
+   "location": "Brooklyn, NY (in person, Brooklyn Navy Yard)",
+   "url": "https://jobs.ashbyhq.com/Kingdom/dd7599cb-4e64-4bdf-97da-f7e9cb1f875e",
+   "ats": "ashby",
+   "board": "Kingdom",
+   "job_id": "dd7599cb-4e64-4bdf-97da-f7e9cb1f875e",
+   "comp": "$200K \u2013 $250K + equity",
+   "fit": 9,
+   "why_fit": "First dedicated engineer owning Colony, an internal agentic AI operating system built on TypeScript, Claude Agent SDK and MCP with agent evals and regression checks, which is the same stack and agent-reliability work Nick does; NYC on-site is local to him.",
+   "jd_evidence": [
+    [
+     "Demonstrated experience delivering and operating AI functionality in production, including hands-on work with agent SDKs and MCP",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Raise the reliability of our AI systems through agent evaluations, trace logging, regression checks, monitoring, and failure handling",
+     "inputs/master_cv.md:23"
+    ]
+   ],
+   "red_flags": [
+    "On-site five days at Brooklyn Navy Yard (NYC)",
+    "Biotech ingredients company: AI platform is internal, users are scientists and commercial team"
+   ],
+   "us_eligibility_basis": "structured: Ashby location Brooklyn, NY; JD: All full-time roles are in person at our Brooklyn Navy Yard headquarters and lab.",
+   "lane": "ai-platform-llmops",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:57:15Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:57:15Z"
+   },
+   "level_inferred": false,
+   "level_quote": "As our Founding Engineer, AI, you will own Colony. You\u2019ll be the first engineer dedicated to Colony",
+   "posted": "2026-12-14"
+  },
+  {
+   "key": "ashby|forus|76ade715-6381-4d1f-bb54-7392710bb9a6",
+   "company": "Forus",
+   "title": "Software Engineer, Developer Productivity",
+   "location": "New York, NY (in-person, SoHo office)",
+   "url": "https://jobs.ashbyhq.com/forus/76ade715-6381-4d1f-bb54-7392710bb9a6",
+   "ats": "ashby",
+   "board": "forus",
+   "job_id": "76ade715-6381-4d1f-bb54-7392710bb9a6",
+   "comp": "$170K - $300K + equity",
+   "fit": 8,
+   "why_fit": "Builds the sandboxed execution, code-context systems, CI validation and eval/guardrail gates that let coding agents ship safely across the whole engineering org, which is the core of Nick's Claude Code harness and verification work; level is untitled but scope is owner of company-wide CI/CD and agentic-dev adoption.",
+   "jd_evidence": [
+    [
+     "Build the infrastructure that lets coding agents operate effectively in our codebase, including sandboxed execution, systems that give agents accurate context about our code, and CI that validates agent-generated changes",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Build the eval and guardrail systems that let us trust and measure what our agents ship",
+     "inputs/master_cv.md:24"
+    ]
+   ],
+   "red_flags": [
+    "In person NYC five days (SoHo)",
+    "Untitled level: no years line, level inferred from org-wide owner scope",
+    "Posted 2026-07-14 (5 months old, still listed)"
+   ],
+   "us_eligibility_basis": "structured: Ashby location New York office, addressCountry United States; JD: All full-time roles are in person in New York.",
+   "lane": "ai-platform-llmops",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:57:15Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:57:15Z"
+   },
+   "level_inferred": true,
+   "level_quote": "you will own the systems that determine how fast our entire engineering team ships",
+   "posted": "2026-07-14"
+  },
+  {
+   "key": "ashby|arca|9310f793-c4e3-4ac6-905a-1bd411cd8096",
+   "company": "Arca",
+   "title": "Member of Technical Staff, Platform Engineer",
+   "location": "New York, NY (on-site, Flatiron)",
+   "url": "https://jobs.ashbyhq.com/arca/9310f793-c4e3-4ac6-905a-1bd411cd8096",
+   "ats": "ashby",
+   "board": "arca",
+   "job_id": "9310f793-c4e3-4ac6-905a-1bd411cd8096",
+   "comp": "$200K - $300K + equity + bonus",
+   "fit": 8,
+   "why_fit": "Owns the agent platform for an AI-run wealth manager: agent code sandbox, scoped permissions and rate limits, and cloud agents that triage and fix bugs, matching Nick's agent-harness and validation work; MTS title with no years line but explicit own-the-foundation scope; on-site Flatiron is local to NYC.",
+   "jd_evidence": [
+    [
+     "Safe execution for agents. The sandbox where agents write and run code and take real actions, plus the controls that let them reach our backend and databases without doing damage\u2014versioned SDKs, scoped permissions, rate limits, isolation.",
+     "inputs/master_cv.md:22"
+    ],
+    [
+     "Cloud agents that triage and fix bugs.",
+     "inputs/master_cv.md:10"
+    ]
+   ],
+   "red_flags": [
+    "Fully in-office five days a week (Flatiron NYC)",
+    "Untitled level (Member of Technical Staff): no years line, level inferred from own-the-foundation scope",
+    "Posted 2026-07-23",
+    "Same team as feed row ashby|arca|214a5d9c MTS Agent Platform; different role (platform infra, sandbox, cost) - role-section sentence overlap 15 of 55, rest is shared company boilerplate"
+   ],
+   "us_eligibility_basis": "structured: Ashby location New York, workplaceType OnSite, addressCountry United States of America",
+   "lane": "ai-platform-llmops",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_verified": "2026-12-19T14:57:15Z",
+   "verify": {
+    "ats_http": 200,
+    "id_present": true,
+    "apply_control": true,
+    "checked_at": "2026-12-19T14:57:15Z"
+   },
+   "level_inferred": true,
+   "level_quote": "As a Member of Technical Staff focused on Platform, you'll own the foundation everything else runs on.",
+   "posted": "2026-07-23"
   }
  ]
 }
